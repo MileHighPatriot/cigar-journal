@@ -1,11 +1,11 @@
 import type { Smoke } from '../data/types'
-import { computeScore, sheetProgress, verdictFor } from '../domain/scoring'
+import { scoreOf, sheetProgress, verdictFor } from '../domain/scoring'
 import { useCountUp } from './hooks'
 import { ScoreRing } from './ScoreRing'
 
 /** The running score. It stays in view while the sheet scrolls under it, unless static. */
 export function ScoreReadout({ smoke, fixed = false }: { smoke: Smoke; fixed?: boolean }) {
-  const score = computeScore(smoke.ratings)
+  const score = scoreOf(smoke)
   const counted = useCountUp(score?.shown ?? null)
   const { done, total } = sheetProgress(smoke.marks)
   return (
@@ -26,7 +26,7 @@ export function ScoreReadout({ smoke, fixed = false }: { smoke: Smoke; fixed?: b
             <span className="readout-verdict">Grade it</span>
             <span className="muted num">
               {done === 0
-                ? 'Tap the line that fits. The score builds as you go.'
+                ? 'Tap the points for each trait. They add up to 100.'
                 : `${done} of ${total} answered`}
             </span>
           </>

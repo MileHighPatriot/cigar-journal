@@ -5,7 +5,7 @@ import { IdbRepository, nowIso } from '../data/repository'
 import { getRepo, getState, reloadFromDisk } from '../data/store'
 import type { Cigar, Lot, Photo, PhotoKind, Smoke } from '../data/types'
 import { newLoungeEntry } from '../domain/lounge'
-import { computeScore } from '../domain/scoring'
+import { computeScore, convertToBook } from '../domain/scoring'
 import { TAG_FAMILIES } from '../domain/tags'
 import { processPhoto } from '../photos/pipeline'
 
@@ -244,27 +244,27 @@ export async function addFakeSmokes(count: number, withPhotos: number): Promise<
     const tags = [...new Set(Array.from({ length: tagCount }, () => pick(random, words)))]
     const [pairingType, pairingName] = pick(random, PAIRINGS)
     const smokedAt = new Date(now - i * 86_400_000 * (0.6 + random())).toISOString()
-    smokes.push(
-      newSmoke(cigar.id, {
-        id: fakeId(),
-        status: 'complete',
-        lotId: i === 1 || i === 4 ? (lots[0]?.id ?? null) : i === 2 ? (lots[1]?.id ?? null) : null,
-        vitola,
-        lengthIn,
-        ringGauge,
-        smokedAt,
-        createdAt: smokedAt,
-        ratings,
-        score: computeScore(ratings)?.exact ?? null,
-        rubricVersion: 1,
-        quickTags: tags,
-        durationMin: 40 + Math.floor(random() * 60),
-        pricePaid: fromLot || random() < 0.35 ? null : 8 + Math.floor(random() * 19),
-        summary: pick(random, NOTES),
-        pairingType,
-        pairingName,
-      }),
-    )
+    // Scored on the 1 to 10 scales first, then spread over the sheet as the journal would.
+    const scored = newSmoke(cigar.id, {
+      id: fakeId(),
+      status: 'complete',
+      lotId: i === 1 || i === 4 ? (lots[0]?.id ?? null) : i === 2 ? (lots[1]?.id ?? null) : null,
+      vitola,
+      lengthIn,
+      ringGauge,
+      smokedAt,
+      createdAt: smokedAt,
+      ratings,
+      score: computeScore(ratings)?.exact ?? null,
+      rubricVersion: 1,
+      quickTags: tags,
+      durationMin: 40 + Math.floor(random() * 60),
+      pricePaid: fromLot || random() < 0.35 ? null : 8 + Math.floor(random() * 19),
+      summary: pick(random, NOTES),
+      pairingType,
+      pairingName,
+    })
+    smokes.push({ ...scored, ...convertToBook(scored), oldRatings: null, oldScore: null })
   }
 
   const kinds: PhotoKind[] = ['band', 'ash', 'foot', 'setting']

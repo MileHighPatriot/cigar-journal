@@ -227,11 +227,11 @@ describe('old scores when the journal opens', () => {
     await initStore({ repository: repo })
     await whenSaved()
     const after = getState().smokes.get(scored.id)
-    expect(after?.rubricVersion).toBe(2)
-    expect(Object.keys(after?.marks ?? {})).toHaveLength(10)
+    expect(after?.rubricVersion).toBe(3)
+    expect(Object.keys(after?.marks ?? {})).toHaveLength(15)
     expect(after?.oldScore).toBe(90.875)
     expect(after?.oldRatings).toEqual(ratings)
-    expect(Math.abs((after?.score ?? 0) - 90.875)).toBeLessThanOrEqual(2)
+    expect(after?.score).toBe(91)
     expect(getState().smokes.get(unscored.id)?.updatedAt).toBe(unscored.updatedAt)
     const onDisk = (await repo.getAll('smokes')).find((s) => s.id === scored.id)
     expect(onDisk?.oldScore).toBe(90.875)
@@ -253,6 +253,91 @@ describe('old scores when the journal opens', () => {
     expect(getState().smokes.get(scored.id)?.score).toBe(90.875)
 
     expect(await convertKeptScores()).toBe(1)
-    expect(getState().smokes.get(scored.id)?.rubricVersion).toBe(2)
+    expect(getState().smokes.get(scored.id)?.rubricVersion).toBe(3)
+  })
+})
+
+describe('giving points on the sheet', () => {
+  it('saves each tap, and scores the smoke when all 15 traits are in', async () => {
+    const { markSmoke } = await import('../src/data/store')
+    const { SHEET } = await import('../src/domain/scoring')
+    const repo = await device()
+    const smoke = newSmoke(cigar.id, { status: 'draft' })
+    await repo.putMany({ cigars: [cigar], smokes: [smoke] })
+    await repo.setMeta('seedVersion', Number.MAX_SAFE_INTEGER)
+    await initStore({ repository: repo })
+
+    for (const item of SHEET.slice(0, 14)) void markSmoke(smoke.id, item.key, item.max - 1)
+    expect(getState().smokes.get(smoke.id)?.score).toBeNull()
+    void markSmoke(smoke.id, 'price', 5)
+    await whenSaved()
+    const done = (await repo.getAll('smokes')).find((s) => s.id === smoke.id)
+    expect(done?.score).toBe(100 - 14)
+    expect(done?.rubricVersion).toBe(3)
+    expect(done?.wouldBuyAgain).toBe('few')
+    expect(done?.ratings.appearance).toBe(7.33)
+  })
+
+  it('holds a kept 1 to 10 score until the whole sheet is answered', async () => {
+    const { markSmoke } = await import('../src/data/store')
+    const { SHEET } = await import('../src/domain/scoring')
+    const repo = await device()
+    const ratings = { appearance: 7, smoking: 7, flavor: 7, overall: 7 }
+    const kept = newSmoke(cigar.id, {
+      status: 'complete',
+      ratings,
+      score: 85,
+      rubricVersion: 1,
+      scoreKept: true,
+    })
+    await repo.putMany({ cigars: [cigar], smokes: [kept] })
+    await repo.setMeta('seedVersion', Number.MAX_SAFE_INTEGER)
+    await initStore({ repository: repo })
+
+    void markSmoke(kept.id, 'wrapper', 5)
+    expect(getState().smokes.get(kept.id)?.score).toBe(85)
+    expect(getState().smokes.get(kept.id)?.rubricVersion).toBe(1)
+    for (const item of SHEET) void markSmoke(kept.id, item.key, item.max)
+    await whenSaved()
+    expect(getState().smokes.get(kept.id)?.score).toBe(100)
+    expect(getState().smokes.get(kept.id)?.rubricVersion).toBe(3)
+  })
+})
+
+describe('the move to a new lounge', () => {
+  it('empties the old list once and keeps what is added after', async () => {
+    const { newLoungeEntry, OLD_LOUNGE_BEFORE } = await import('../src/domain/lounge')
+    const repo = await device()
+    const old = newCigar({
+      id: 'old-lounge',
+      brand: 'CAO',
+      line: 'Gold',
+      lounge: newLoungeEntry({ shelf: 'Top' }, new Date('2026-11-02T18:00:00.000Z')),
+    })
+    const fresh = newCigar({
+      id: 'new-lounge',
+      brand: 'Oliva',
+      line: 'Serie V',
+      lounge: newLoungeEntry({}, new Date('2026-12-08T18:00:00.000Z')),
+    })
+    await repo.putMany({ cigars: [cigar, old, fresh] })
+    await repo.setMeta('seedVersion', Number.MAX_SAFE_INTEGER)
+
+    await initStore({ repository: repo })
+    await whenSaved()
+    expect(old.lounge && old.lounge.addedAt < OLD_LOUNGE_BEFORE).toBe(true)
+    const cleared = getState().cigars.get(old.id)
+    expect(cleared?.lounge).toBeNull()
+    expect(cleared?.brand).toBe('CAO')
+    expect(getState().cigars.get(fresh.id)?.lounge?.addedAt).toBe('2026-12-08T18:00:00.000Z')
+    expect((await repo.getAll('cigars')).find((c) => c.id === old.id)?.lounge).toBeNull()
+    // The newer copy is what sync sends to his other devices.
+    expect((cleared?.updatedAt ?? '') > old.updatedAt).toBe(true)
+
+    const stamp = cleared?.updatedAt
+    await initStore({ repository: repo })
+    await whenSaved()
+    expect(getState().cigars.get(old.id)?.updatedAt).toBe(stamp)
+    expect(getState().cigars.get(fresh.id)?.lounge).not.toBeNull()
   })
 })

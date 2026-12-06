@@ -8,7 +8,6 @@ import {
   Factory,
   Plus,
   Settings,
-  ThumbsUp,
 } from 'lucide-react'
 import { type ComponentType, useState } from 'react'
 import { Link, useLocation } from 'wouter'
@@ -49,12 +48,6 @@ const lounge: NavItem = {
   icon: Armchair,
   match: (path) => path.startsWith('/lounge'),
 }
-const picks: NavItem = {
-  href: '/picks',
-  label: 'Picks',
-  icon: ThumbsUp,
-  match: (path) => path.startsWith('/picks'),
-}
 const makers: NavItem = {
   href: '/makers',
   label: 'Makers',
@@ -92,23 +85,13 @@ const settings: NavItem = {
   match: (path) => path.startsWith('/settings'),
 }
 /** The laptop sidebar lists every tab. */
-const ITEMS = [
-  home,
-  journal,
-  cigars,
-  humidor,
-  lounge,
-  picks,
-  makers,
-  wishlist,
-  stats,
-  compare,
-  settings,
-]
+const ITEMS = [home, journal, cigars, humidor, lounge, makers, wishlist, stats, compare, settings]
 /** A phone has room for four tabs and the Log button. The rest sit one tap away under More. */
-const BAR_LEFT = [home, picks]
+// Picks is put away while he has no list for his new lounge (2026-12-05). Its screen and
+// its pool are still in the code.
+const BAR_LEFT = [home, journal]
 const BAR_RIGHT = [cigars, lounge]
-const MORE = [journal, makers, humidor, wishlist, stats, compare, settings]
+const MORE = [makers, humidor, wishlist, stats, compare, settings]
 
 function TabLink({ item, path }: { item: NavItem; path: string }) {
   const active = item.match(path)
@@ -120,7 +103,7 @@ function TabLink({ item, path }: { item: NavItem; path: string }) {
   )
 }
 
-/** Phone and tablet: four tabs, Log in the middle, and More for the other seven. */
+/** Phone and tablet: four tabs, Log in the middle, and More for the other six. */
 export function TabBar() {
   const [path] = useLocation()
   const [more, setMore] = useState(false)

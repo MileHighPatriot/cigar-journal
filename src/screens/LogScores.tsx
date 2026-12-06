@@ -6,9 +6,9 @@ import { ScoreSheet } from '../components/ScoreSheet'
 import { showToast } from '../components/toast'
 import { patchSmoke, useStore } from '../data/store'
 import { cigarTitle } from '../domain/format'
-import { computeScore, sheetProgress } from '../domain/scoring'
+import { scoreOf, sheetProgress } from '../domain/scoring'
 
-/** Quick log, step one: the scoresheet. Ten taps and the score is in. */
+/** Quick log, step one: the scoresheet. Fifteen taps and the score is in. */
 export function LogScores({ id }: { id: string }) {
   const state = useStore()
   const [, navigate] = useLocation()
@@ -26,7 +26,7 @@ export function LogScores({ id }: { id: string }) {
   }
 
   const cigar = state.cigars.get(smoke.cigarId)
-  const score = computeScore(smoke.ratings)
+  const score = scoreOf(smoke)
   const { done, total } = sheetProgress(smoke.marks)
 
   function close() {

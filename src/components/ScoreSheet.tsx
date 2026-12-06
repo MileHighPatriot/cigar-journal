@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { markSmoke } from '../data/store'
 import type { RatingKey, Smoke } from '../data/types'
 import { formatRating } from '../domain/format'
-import { categoryRating, RUBRIC, sheetItems } from '../domain/scoring'
+import { pointsFor, RUBRIC, sectionPoints, sheetItems } from '../domain/scoring'
 
 interface Props {
   smoke: Smoke
@@ -11,12 +11,12 @@ interface Props {
 }
 
 /**
- * The scoresheet: things you can see, feel, and taste, each answered by tapping the line
- * that fits. Tap the picked line again to clear it. Every answer saves at once.
+ * The scoresheet: the 15 traits from his review book, each given points by tapping a
+ * number from 0 to its max. Every tap saves at once.
  */
 export function ScoreSheet({ smoke, categories }: Props) {
   const shown = RUBRIC.filter((category) => !categories || categories.includes(category.key))
-  // A smoke scored on the old 1 to 10 scales keeps that score. The sheet only opens for it
+  // A smoke kept on the old 1 to 10 scales keeps that score. The sheet only opens for it
   // when asked, so a stray tap can never change a score already in the journal.
   const [regrading, setRegrading] = useState(false)
   const scoredOldWay =
@@ -37,7 +37,7 @@ export function ScoreSheet({ smoke, categories }: Props) {
             Scored on the old 1 to 10 scales. That score stays unless you grade it again.
           </p>
           <button type="button" className="btn btn-quiet" onClick={() => setRegrading(true)}>
-            Grade it again on the new sheet
+            Grade it again on the scoresheet
           </button>
         </section>
       </div>
@@ -46,40 +46,38 @@ export function ScoreSheet({ smoke, categories }: Props) {
   return (
     <div className="marksheet">
       {shown.map((category) => {
-        const fromSheet = categoryRating(category.key, smoke.marks)
-        const rating = fromSheet ?? smoke.ratings[category.key]
+        const section = sectionPoints(category.key, smoke.marks)
         return (
           <section key={category.key} className="marksheet-part">
             <div className="marksheet-head">
               <h2 className="eyebrow">{category.label}</h2>
               <span className="marksheet-rating num" aria-live="polite">
-                {rating === null ? '' : `${formatRating(rating)} of 10`}
+                {section.earned} of {section.max}
               </span>
             </div>
-            {fromSheet === null && rating !== null && (
-              <p className="muted marksheet-note">
-                Scored on the old 1 to 10 scale. Answer these to grade it the new way.
-              </p>
-            )}
             {sheetItems(category.key).map((item) => {
-              const picked = smoke.marks[item.key]
+              const picked = pointsFor(item, smoke.marks)
               return (
                 <fieldset key={item.key} className="scale mark">
                   <legend className="scale-legend">
-                    <span className="scale-label">{item.label}</span>
+                    <span className="scale-label">
+                      {item.label} <span className="mark-max num">of {item.max}</span>
+                    </span>
                     <span className="scale-covers">{item.ask}</span>
                   </legend>
                   <div className="mark-levels" role="radiogroup" aria-label={item.label}>
-                    {item.levels.map((level, index) => (
+                    {Array.from({ length: item.max + 1 }, (_, points) => (
                       <button
-                        key={level.label}
+                        // biome-ignore lint/suspicious/noArrayIndexKey: the chips are the numbers 0 to max
+                        key={points}
                         type="button"
-                        className="chip mark-level"
+                        className="chip mark-level num"
                         role="radio"
-                        aria-checked={picked === index}
-                        onClick={() => void markSmoke(smoke.id, item.key, index)}
+                        aria-checked={picked === points}
+                        aria-label={`${points} of ${item.max}`}
+                        onClick={() => void markSmoke(smoke.id, item.key, points)}
                       >
-                        {level.label}
+                        {points}
                       </button>
                     ))}
                   </div>

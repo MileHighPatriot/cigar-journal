@@ -208,6 +208,16 @@ export function addedInSheetBatch(cigar: Cigar): boolean {
   return cigar.lounge?.addedAt === SHEET_BATCH_ADDED_AT
 }
 
+/**
+ * He moved to a different lounge on 2026-12-07. Everything put on the list before this
+ * moment was the last lounge's stock and comes off. Anything added after it stays.
+ */
+export const OLD_LOUNGE_BEFORE = '2026-12-06T03:17:22.000Z'
+
+export function fromOldLounge(cigar: Cigar): boolean {
+  return cigar.lounge != null && cigar.lounge.addedAt < OLD_LOUNGE_BEFORE
+}
+
 /** The lounge sheet's cigars that are not on the lounge list yet. */
 export function sheetNotListed(cigars: Iterable<Cigar>, sheetIds: Iterable<string>): Cigar[] {
   const wanted = new Set(sheetIds)

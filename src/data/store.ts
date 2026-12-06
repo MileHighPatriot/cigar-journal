@@ -1,13 +1,14 @@
 import { useEffect, useSyncExternalStore } from 'react'
 import { showToast } from '../components/toast'
-import { addedInSheetBatch, newLoungeEntry } from '../domain/lounge'
+import { addedInSheetBatch, fromOldLounge, newLoungeEntry } from '../domain/lounge'
 import {
-  buyAgainFromMarks,
+  buyAgainFromScore,
   computeScore,
-  convertOldScore,
+  convertToBook,
+  emptyRatings,
   ratingsFromMarks,
   restoreOldScore,
-  sheetProgress,
+  scoreFromMarks,
 } from '../domain/scoring'
 import { processPhoto } from '../photos/pipeline'
 import { requestPersist } from '../pwa/storage'
@@ -132,12 +133,13 @@ export async function initStore(options: { repository?: Repository } = {}) {
     }
     await Promise.all([reloadFromDisk(), primeMeta(repo)])
     await clearLoungeSheetBatch()
+    await clearOldLounge()
     const converted = await convertOldScores()
     setState({ ready: true })
     if (converted > 0) {
       showToast(
         {
-          message: `${converted} old ${converted === 1 ? 'score' : 'scores'} moved to the new sheet. Undo in Settings.`,
+          message: `${converted} old ${converted === 1 ? 'score' : 'scores'} moved to the new sheet. Each kept its score.`,
         },
         6000,
       )
@@ -368,43 +370,52 @@ export function patchSmoke(id: string, patch: Partial<Smoke>): Promise<void> {
   const current = state.smokes.get(id)
   if (!current) return Promise.resolve()
   const next = { ...current, ...patch }
-  if (patch.ratings) next.score = computeScore(next.ratings)?.exact ?? null
+  // Only a smoke still on the old 1 to 10 scales takes its score from its ratings.
+  if (patch.ratings && next.rubricVersion !== 3) {
+    next.score = computeScore(next.ratings)?.exact ?? null
+  }
   return saveRecord('smokes', next)
 }
 
 /**
- * Answers one line of the scoresheet. Tapping the picked answer again clears it. The four
- * ratings and the score follow from the sheet in the same save.
+ * Gives one trait on the scoresheet its points. The four section ratings and the score
+ * follow in the same save. A smoke whose old 1 to 10 score was kept holds that score until
+ * all 15 traits are answered, so a stray tap never changes it.
  */
-export function markSmoke(id: string, key: string, level: number): Promise<void> {
+export function markSmoke(id: string, key: string, points: number): Promise<void> {
   const current = state.smokes.get(id)
-  if (!current) return Promise.resolve()
-  const marks = { ...current.marks }
-  if (marks[key] === level) delete marks[key]
-  else marks[key] = level
-  const ratings = ratingsFromMarks(current.ratings, marks)
-  const { done, total } = sheetProgress(marks)
-  return patchSmoke(id, {
+  if (!current || current.marks[key] === points) return Promise.resolve()
+  // Answers from the ten-item sheet were positions, not points. They never carry over.
+  const marks = { ...(current.rubricVersion === 2 ? {} : current.marks), [key]: points }
+  const score = scoreFromMarks(marks)
+  const keepsOldScore = current.rubricVersion === 1 && current.score !== null
+  if (keepsOldScore && !score) return saveRecord('smokes', { ...current, marks })
+  const before = current.rubricVersion === 3 ? current.ratings : emptyRatings()
+  return saveRecord('smokes', {
+    ...current,
     marks,
-    ratings,
-    rubricVersion: done === total ? 2 : current.rubricVersion,
-    wouldBuyAgain: buyAgainFromMarks(marks) ?? current.wouldBuyAgain,
+    ratings: ratingsFromMarks(before, marks),
+    score: score?.exact ?? null,
+    rubricVersion: 3,
+    wouldBuyAgain: score ? buyAgainFromScore(score.shown) : current.wouldBuyAgain,
   })
 }
 
 /**
- * Brings every smoke scored on the old 1 to 10 scales onto the scoresheet. Runs when the
- * journal opens. Each smoke keeps its old ratings and score, so it can be undone. Doing it
- * again finds nothing.
+ * Brings every smoke scored an older way onto the 15-trait sheet. Runs when the journal
+ * opens. Each smoke keeps the score it shows. Doing it again finds nothing.
  */
 export async function convertOldScores(): Promise<number> {
   const changed: Smoke[] = []
+  let scored = 0
   for (const smoke of state.smokes.values()) {
-    const patch = convertOldScore(smoke)
-    if (patch) changed.push({ ...smoke, ...patch })
+    const patch = convertToBook(smoke)
+    if (!patch) continue
+    changed.push({ ...smoke, ...patch })
+    if (smoke.score !== null) scored += 1
   }
   if (changed.length > 0) await saveBatch({ smokes: changed })
-  return changed.length
+  return scored
 }
 
 /** Puts every converted smoke back to the score it was given. Returns how many. */
@@ -423,7 +434,7 @@ export async function convertKeptScores(): Promise<number> {
   const changed: Smoke[] = []
   for (const smoke of state.smokes.values()) {
     if (!smoke.scoreKept) continue
-    const patch = convertOldScore({ ...smoke, scoreKept: false })
+    const patch = convertToBook({ ...smoke, scoreKept: false })
     if (patch) changed.push({ ...smoke, ...patch, scoreKept: false })
   }
   if (changed.length > 0) await saveBatch({ smokes: changed })
@@ -548,6 +559,18 @@ export function addManyToLounge(
  */
 export async function clearLoungeSheetBatch(): Promise<number> {
   const clearing = [...state.cigars.values()].filter(addedInSheetBatch)
+  if (clearing.length === 0) return 0
+  await saveBatch({ cigars: clearing.map((cigar) => ({ ...cigar, lounge: null })) })
+  return clearing.length
+}
+
+/**
+ * Empties the list he kept at his last lounge, for the move on 2026-12-07. Runs at startup,
+ * before sync, so the cleared copies are the newer ones. A stick added since stays, and
+ * doing it again finds nothing.
+ */
+export async function clearOldLounge(): Promise<number> {
+  const clearing = [...state.cigars.values()].filter(fromOldLounge)
   if (clearing.length === 0) return 0
   await saveBatch({ cigars: clearing.map((cigar) => ({ ...cigar, lounge: null })) })
   return clearing.length

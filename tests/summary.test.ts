@@ -32,7 +32,7 @@ describe('copy summary', () => {
     expect(smokeSummary(smoke, cigar)).toBe(
       [
         'Padron 1964 Anniversary Exclusivo (5.5 x 50)',
-        'Oct 10, 2026 · Stanley Pappas lounge · 1 hr 8 min',
+        'Oct 10, 2026 · Lounge · 1 hr 8 min',
         'Lounge 100: 91 · Box-worthy',
         'First third: cedar, cocoa, white pepper',
         'Second third: espresso, leather',

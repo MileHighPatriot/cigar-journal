@@ -139,7 +139,7 @@ export type ThirdKey = 'first' | 'second' | 'final'
 
 export type RatingKey = 'appearance' | 'smoking' | 'flavor' | 'overall'
 export type Ratings = Record<RatingKey, number | null>
-/** Scoresheet item key to the position of the picked level. */
+/** Scoresheet trait key to the points it was given. */
 export type Marks = Record<string, number>
 
 export type PairingType =
@@ -199,14 +199,13 @@ export interface Smoke extends SyncFields {
   mood: string
   ratings: Ratings
   /**
-   * The scoresheet: one answer per item, as the position of the picked level. The four
-   * ratings above are worked out from these. Empty on smokes scored on the old 1 to 10
-   * scales, which keep the ratings they were given.
+   * The scoresheet: the points given to each of the 15 traits. The four ratings above are
+   * each section's share out of 10. Empty on a smoke whose old 1 to 10 score was kept.
    */
   marks: Marks
   /**
    * The ratings and score a smoke had on the old 1 to 10 scales, kept when it was converted
-   * to the scoresheet so the conversion can be undone. Null on a smoke that was never
+   * to a scoresheet so the conversion can be undone. Null on a smoke that was never
    * converted.
    */
   oldRatings: Ratings | null
@@ -214,8 +213,8 @@ export interface Smoke extends SyncFields {
   /** True when the old score was put back on purpose. The conversion then leaves it alone. */
   scoreKept: boolean
   score: number | null
-  /** 1: four 1 to 10 scales. 2: the scoresheet. Both land on the same 100-point scale. */
-  rubricVersion: 1 | 2
+  /** 1: four 1 to 10 scales. 2: the ten-item sheet (converted at open). 3: the 15 traits. */
+  rubricVersion: 1 | 2 | 3
   wouldBuyAgain: BuyAgain | null
   summary: string
   constructionNote: string

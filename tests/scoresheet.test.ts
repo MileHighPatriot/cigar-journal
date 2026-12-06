@@ -2,95 +2,129 @@ import { describe, expect, it } from 'vitest'
 import { newCigar, newSmoke, withSmokeDefaults } from '../src/data/factories'
 import type { Marks, Smoke } from '../src/data/types'
 import {
-  buyAgainFromMarks,
+  buyAgainFromScore,
   categoryRating,
   computeScore,
+  convertToBook,
   emptyRatings,
+  RUBRIC,
   ratingsFromMarks,
+  restoreOldScore,
   SHEET,
+  scoreFromMarks,
+  scoreOf,
+  sectionPoints,
+  sheetItems,
   sheetProgress,
-  verdictFor,
+  shownScore,
 } from '../src/domain/scoring'
 import { standing } from '../src/domain/standing'
 
-/** Every item answered at the same distance from the top (0 is the best line). */
-function sheet(fromTop: number, call: number): Marks {
-  const marks: Marks = {}
-  for (const item of SHEET) marks[item.key] = Math.max(0, item.levels.length - 1 - fromTop)
-  marks.call = call
-  return marks
+/** Every trait given its full points. */
+const full = (): Marks => Object.fromEntries(SHEET.map((item) => [item.key, item.max]))
+
+/** The filled-in example page from his review book. */
+const BOOK_EXAMPLE: Marks = {
+  wrapper: 5,
+  band: 2,
+  firmness: 3,
+  oils: 3,
+  light: 5,
+  burn: 8,
+  draw: 7,
+  consistency: 9,
+  quantity: 8,
+  smooth: 6,
+  blend: 10,
+  progression: 7,
+  finish: 6,
+  speed: 5,
+  price: 5,
 }
-const scoreOf = (marks: Marks) => computeScore(ratingsFromMarks(emptyRatings(), marks))
 
 describe('the scoresheet', () => {
-  it('has ten items and every category has at least one', () => {
-    expect(SHEET).toHaveLength(10)
-    expect(new Set(SHEET.map((item) => item.key)).size).toBe(10)
-    for (const category of ['appearance', 'smoking', 'flavor', 'overall'] as const) {
-      expect(SHEET.some((item) => item.category === category)).toBe(true)
-    }
-  })
-
-  it('lists each item worst to best, ending on full marks', () => {
-    for (const item of SHEET) {
-      const points = item.levels.map((level) => level.points)
-      expect([...points].sort((a, b) => a - b)).toEqual(points)
-      expect(points.at(-1)).toBe(100)
-    }
-  })
-
-  it('gives no rating until every item in the category is answered', () => {
-    expect(categoryRating('smoking', { draw: 4, burn: 4 })).toBeNull()
-    expect(categoryRating('smoking', { draw: 4, burn: 4, smoke: 3 })).toBe(10)
-    expect(scoreOf({ draw: 4, burn: 4, smoke: 3 })).toBeNull()
-  })
-
-  it('scores a flawless all-time great at 100 and the worst of everything in the 50s', () => {
-    expect(scoreOf(sheet(0, 5))).toEqual({ exact: 100, shown: 100 })
-    const worst: Marks = {}
-    for (const item of SHEET) worst[item.key] = 0
-    expect(scoreOf(worst)?.shown).toBeLessThan(60)
-  })
-
-  it('lands a good cigar on the verdict that matches the call', () => {
-    // Good across the board, one step under the top line on every item.
-    expect(verdictFor(scoreOf(sheet(1, 2))?.shown ?? 0)).toBe('Worth a single')
-    expect(verdictFor(scoreOf(sheet(1, 3))?.shown ?? 0)).toBe('Buy a few')
-    expect(verdictFor(scoreOf(sheet(1, 4))?.shown ?? 0)).toBe('Box-worthy')
-    expect(verdictFor(scoreOf(sheet(1, 1))?.shown ?? 0)).toBe('Pass')
-  })
-
-  it('moves the score when one thing goes wrong', () => {
-    const good = sheet(1, 3)
-    const badBurn = { ...good, burn: 0 }
-    expect(scoreOf(badBurn)?.exact ?? 0).toBeLessThan((scoreOf(good)?.exact ?? 0) - 2)
-  })
-
-  it('keeps a rating given the old way until its category is fully re-answered', () => {
-    const old = { appearance: 8, smoking: 7, flavor: 9, overall: 8.5 }
-    expect(ratingsFromMarks(old, {})).toEqual(old)
-    expect(ratingsFromMarks(old, { draw: 4 })).toEqual(old)
-    expect(ratingsFromMarks(old, { call: 5 })).toEqual({ ...old, overall: 10 })
-  })
-
-  it('still scores the old 1 to 10 ratings exactly as before', () => {
-    expect(computeScore({ appearance: 8, smoking: 7, flavor: 9, overall: 8.5 })).toEqual({
-      exact: 90.875,
-      shown: 91,
+  it('has the 15 traits of the book in four sections worth 15, 23, 26, and 36', () => {
+    expect(SHEET).toHaveLength(15)
+    expect(new Set(SHEET.map((item) => item.key)).size).toBe(15)
+    expect(SHEET.reduce((sum, item) => sum + item.max, 0)).toBe(100)
+    const worth = (key: (typeof RUBRIC)[number]['key']) =>
+      sheetItems(key).reduce((sum, item) => sum + item.max, 0)
+    expect(RUBRIC.map((category) => worth(category.key))).toEqual([15, 23, 26, 36])
+    expect(RUBRIC.map((category) => category.weight)).toEqual([15, 23, 26, 36])
+    expect(Object.fromEntries(SHEET.map((item) => [item.key, item.max]))).toEqual({
+      wrapper: 5,
+      band: 4,
+      firmness: 3,
+      oils: 3,
+      light: 5,
+      burn: 10,
+      draw: 8,
+      consistency: 9,
+      quantity: 9,
+      smooth: 8,
+      blend: 12,
+      progression: 8,
+      finish: 6,
+      speed: 5,
+      price: 5,
     })
   })
 
-  it('counts answers and reads buy-again off the call', () => {
-    expect(sheetProgress({ draw: 2, call: 3 })).toEqual({ done: 2, total: 10 })
-    expect(buyAgainFromMarks({})).toBeNull()
-    expect([0, 1, 2, 3, 4, 5].map((call) => buyAgainFromMarks({ call }))).toEqual([
-      'no',
+  it('adds the points up, and has no score until all 15 are in', () => {
+    expect(scoreFromMarks(full())).toEqual({ exact: 100, shown: 100 })
+    expect(scoreFromMarks(Object.fromEntries(SHEET.map((item) => [item.key, 0])))).toEqual({
+      exact: 0,
+      shown: 0,
+    })
+    const { price: _price, ...missingOne } = full()
+    expect(scoreFromMarks(missingOne)).toBeNull()
+    expect(scoreFromMarks({})).toBeNull()
+  })
+
+  it('scores the example page in the book at 89', () => {
+    expect(scoreFromMarks(BOOK_EXAMPLE)?.shown).toBe(89)
+    expect(sectionPoints('appearance', BOOK_EXAMPLE)).toEqual({
+      earned: 13,
+      max: 15,
+      complete: true,
+    })
+    expect(sectionPoints('smoking', BOOK_EXAMPLE).earned).toBe(20)
+    expect(sectionPoints('flavor', BOOK_EXAMPLE).earned).toBe(23)
+    expect(sectionPoints('overall', BOOK_EXAMPLE).earned).toBe(33)
+  })
+
+  it('gives each section a share out of 10 once it is complete', () => {
+    expect(categoryRating('smoking', { light: 5, burn: 10 })).toBeNull()
+    expect(categoryRating('smoking', { light: 5, burn: 10, draw: 8 })).toBe(10)
+    expect(categoryRating('appearance', BOOK_EXAMPLE)).toBe(8.67)
+    const kept = ratingsFromMarks({ ...emptyRatings(), flavor: 7 }, { light: 5, burn: 10, draw: 8 })
+    expect(kept).toEqual({ appearance: null, smoking: 10, flavor: 7, overall: null })
+  })
+
+  it('never counts more than a trait can earn', () => {
+    expect(scoreFromMarks({ ...full(), band: 40 })?.shown).toBe(100)
+  })
+
+  it('counts what is answered', () => {
+    expect(sheetProgress({ wrapper: 0, draw: 3 })).toEqual({ done: 2, total: 15 })
+  })
+
+  it('reads buy again off the verdict', () => {
+    expect([83, 84, 85, 86, 87, 88, 100].map(buyAgainFromScore)).toEqual([
       'no',
       'single',
+      'single',
+      'few',
       'few',
       'box',
       'box',
     ])
+  })
+
+  it('scores a smoke off the sheet when it is on it, and by the old formula when it is not', () => {
+    const ratings = { appearance: 7, smoking: 7, flavor: 7, overall: 7 }
+    expect(scoreOf({ rubricVersion: 3, marks: BOOK_EXAMPLE, ratings })?.shown).toBe(89)
+    expect(scoreOf({ rubricVersion: 1, marks: {}, ratings })?.shown).toBe(85)
   })
 
   it('opens a smoke saved before the sheet existed with its score untouched', () => {
@@ -154,7 +188,7 @@ describe('where a smoke stands', () => {
   })
 })
 
-describe('bringing old scores onto the sheet', () => {
+describe('bringing older scores onto the sheet', () => {
   const old = (ratings: [number, number, number, number], fields: Partial<Smoke> = {}) => {
     const [appearance, smoking, flavor, overall] = ratings
     const all = { appearance, smoking, flavor, overall }
@@ -166,57 +200,127 @@ describe('bringing old scores onto the sheet', () => {
       ...fields,
     })
   }
+  /** A smoke as the ten-item sheet saved it: answers stored as positions. */
+  const tenItem = (marks: Marks, score: number, fields: Partial<Smoke> = {}) =>
+    newSmoke('c1', {
+      status: 'complete',
+      marks,
+      ratings: { appearance: 8, smoking: 7.5, flavor: 8, overall: 8.38 },
+      score,
+      rubricVersion: 2,
+      ...fields,
+    })
+  const inRange = (marks: Marks) =>
+    SHEET.every((item) => {
+      const points = marks[item.key]
+      return points !== undefined && Number.isInteger(points) && points >= 0 && points <= item.max
+    })
 
-  it('stays within two points of the old score across the whole range', async () => {
-    const { convertOldScore, shownScore } = await import('../src/domain/scoring')
-    let worst = 0
-    for (let a = 4; a <= 10; a += 0.5) {
-      for (let s = 4; s <= 10; s += 1.5) {
-        for (let f = 4; f <= 10; f += 1.5) {
-          for (let o = 4; o <= 10; o += 0.5) {
+  it('keeps the score a smoke shows, across the whole range of the old scales', () => {
+    for (let a = 1; a <= 10; a += 1.5) {
+      for (let s = 1; s <= 10; s += 1.5) {
+        for (let f = 1; f <= 10; f += 1.5) {
+          for (let o = 1; o <= 10; o += 0.5) {
             const smoke = old([a, s, f, o])
-            const patch = convertOldScore(smoke)
-            expect(patch).not.toBeNull()
-            const gap = Math.abs(shownScore(patch?.score ?? 0) - shownScore(smoke.score ?? 0))
-            worst = Math.max(worst, gap)
+            const patch = convertToBook(smoke)
+            const marks = patch?.marks ?? {}
+            expect(inRange(marks)).toBe(true)
+            expect(scoreFromMarks(marks)?.shown).toBe(shownScore(smoke.score ?? 0))
+            expect(patch?.score).toBe(shownScore(smoke.score ?? 0))
           }
         }
       }
     }
-    expect(worst).toBeLessThanOrEqual(2)
   })
 
-  it('fills in every item, keeps the old numbers, and reads an even rating as even answers', async () => {
-    const { convertOldScore, marksForRating } = await import('../src/domain/scoring')
+  it('keeps the old 1 to 10 numbers so they can be put back', () => {
     const smoke = old([8, 7, 9, 8.5])
-    const patch = convertOldScore(smoke)
-    expect(Object.keys(patch?.marks ?? {})).toHaveLength(10)
-    expect(patch?.rubricVersion).toBe(2)
+    const patch = convertToBook(smoke)
+    expect(patch?.rubricVersion).toBe(3)
+    expect(patch?.score).toBe(91)
     expect(patch?.oldRatings).toEqual(smoke.ratings)
-    expect(patch?.oldScore).toBe(smoke.score)
-    expect(marksForRating('smoking', 10)).toEqual({ draw: 4, burn: 4, smoke: 3 })
-    expect(marksForRating('smoking', 7.5)).toEqual({ draw: 3, burn: 3, smoke: 2 })
-    expect(marksForRating('overall', 7)).toEqual({ call: 3 })
+    expect(patch?.oldScore).toBe(90.875)
+    expect(patch?.ratings?.flavor).toBe(categoryRating('flavor', patch?.marks ?? {}))
   })
 
-  it('leaves alone a smoke with no score, one already on the sheet, and one put back', async () => {
-    const { convertOldScore } = await import('../src/domain/scoring')
-    expect(convertOldScore(newSmoke('c1', { rubricVersion: 1 }))).toBeNull()
-    expect(convertOldScore(old([7, 7, 7, 7], { rubricVersion: 2 }))).toBeNull()
-    expect(convertOldScore(old([7, 7, 7, 7], { marks: { draw: 2 } }))).toBeNull()
-    expect(convertOldScore(old([7, 7, 7, 7], { scoreKept: true }))).toBeNull()
+  it('reads a ten-item sheet answer by answer and keeps its score', () => {
+    const marks = {
+      wrapper: 4,
+      build: 1,
+      draw: 4,
+      burn: 1,
+      smoke: 3,
+      richness: 3,
+      complexity: 2,
+      smooth: 3,
+      finish: 2,
+      call: 4,
+    }
+    const smoke = tenItem(marks, 88.4, { oldScore: 90, oldRatings: emptyRatings() })
+    const patch = convertToBook(smoke)
+    const points = patch?.marks ?? {}
+    expect(inRange(points)).toBe(true)
+    expect(patch?.score).toBe(88)
+    expect(scoreFromMarks(points)?.shown).toBe(88)
+    // A flawless wrapper and an ideal draw read as full points. A poor burn reads low.
+    expect(points.wrapper).toBe(5)
+    expect(points.draw).toBe(8)
+    expect(points.burn).toBeLessThan(10)
+    // The 1 to 10 originals from the first conversion are not overwritten.
+    expect(patch?.oldScore).toBe(90)
+    expect(Object.keys(points)).not.toContain('call')
   })
 
-  it('goes back to exactly the old score, and stays there', async () => {
-    const { convertOldScore, restoreOldScore } = await import('../src/domain/scoring')
+  it('keeps the score for every set of ten-item answers it is given', () => {
+    const levels = [5, 4, 5, 5, 4, 5, 4, 5, 4, 6]
+    const keys = [
+      'wrapper',
+      'build',
+      'draw',
+      'burn',
+      'smoke',
+      'richness',
+      'complexity',
+      'smooth',
+      'finish',
+      'call',
+    ]
+    for (let seed = 0; seed < 300; seed++) {
+      const marks: Marks = {}
+      keys.forEach((key, i) => {
+        marks[key] = (seed * (i + 3) + i * 7) % (levels[i] ?? 1)
+      })
+      const score = 55 + ((seed * 37) % 46)
+      const patch = convertToBook(tenItem(marks, score))
+      expect(inRange(patch?.marks ?? {})).toBe(true)
+      expect(scoreFromMarks(patch?.marks ?? {})?.shown).toBe(score)
+    }
+  })
+
+  it('clears a ten-item sheet that was only half filled in', () => {
+    const draft = newSmoke('c1', { status: 'draft', marks: { draw: 2 }, rubricVersion: 2 })
+    expect(convertToBook(draft)).toEqual({ marks: {}, rubricVersion: 3, ratings: emptyRatings() })
+  })
+
+  it('leaves alone one on the sheet, one never scored, one deleted, and one put back', () => {
+    expect(convertToBook(newSmoke('c1', { rubricVersion: 1 }))).toBeNull()
+    expect(convertToBook(newSmoke('c1'))).toBeNull()
+    expect(convertToBook(old([7, 7, 7, 7], { scoreKept: true }))).toBeNull()
+    expect(convertToBook(old([7, 7, 7, 7], { deletedAt: '2026-12-01T00:00:00.000Z' }))).toBeNull()
+    const smoke = old([7, 7, 7, 7])
+    const converted = { ...smoke, ...convertToBook(smoke) }
+    expect(convertToBook(converted)).toBeNull()
+  })
+
+  it('goes back to exactly the old score, and stays there', () => {
     const smoke = old([8, 7, 9, 8.5])
-    const converted = { ...smoke, ...convertOldScore(smoke) }
+    const converted = { ...smoke, ...convertToBook(smoke) }
     const back = { ...converted, ...restoreOldScore(converted) }
     expect(back.ratings).toEqual(smoke.ratings)
     expect(back.score).toBe(smoke.score)
     expect(back.marks).toEqual({})
     expect(back.rubricVersion).toBe(1)
-    expect(convertOldScore(back)).toBeNull()
+    expect(convertToBook(back)).toBeNull()
     expect(restoreOldScore(smoke)).toBeNull()
   })
 })

@@ -3980,18 +3980,23 @@ h1::after {
   font-size: var(--text-sm);
 }
 
-/* The answers run worst to best and wrap, so every line is a full-size target. */
+/* The points run 0 to the trait's max and wrap, so every number is a full-size target. */
 .mark-levels {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(48px, 1fr));
   gap: var(--s2);
 }
 
 .mark-level {
-  flex: 1 1 auto;
-  padding: 0 var(--s3);
-  font-size: var(--text-sm);
-  white-space: nowrap;
+  min-width: 48px;
+  padding: 0;
+  justify-content: center;
+  font-size: var(--text-md);
+}
+
+.mark-max {
+  font-weight: 400;
+  color: var(--text-2);
 }
 
 /* ---------- Where a smoke stands ---------- */

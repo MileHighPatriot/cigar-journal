@@ -3,7 +3,7 @@ import { usePending } from './hooks'
 import { showToast } from './toast'
 
 /**
- * Smokes scored before the scoresheet were moved onto it when the journal opened. This card
+ * Smokes scored on the 1 to 10 scales were moved onto the scoresheet when the journal opened. This card
  * says how many, and puts the old scores back, or converts them again, in one tap.
  */
 export function OldScoresCard() {
@@ -27,9 +27,8 @@ export function OldScoresCard() {
         <>
           <p className="muted">
             <span className="num">{count(converted)}</span> scored on the old 1 to 10 scales{' '}
-            {converted === 1 ? 'was' : 'were'} moved to the new sheet. Each got the closest answers
-            to the numbers you gave, so a score may have moved a point or two. The original numbers
-            are kept.
+            {converted === 1 ? 'was' : 'were'} moved to the scoresheet. The points were spread to
+            fit the numbers you gave. The original numbers are kept.
           </p>
           <button
             type="button"

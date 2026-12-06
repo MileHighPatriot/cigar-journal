@@ -168,7 +168,7 @@ export function newLot(cigarId: string, fields: Partial<Lot> = {}): Lot {
     quantityRemoved: 0,
     purchaseDate: date,
     priceEach: null,
-    boughtAt: 'Stanley Pappas',
+    boughtAt: '',
     boxDate: null,
     boxCode: '',
     restUntil: null,

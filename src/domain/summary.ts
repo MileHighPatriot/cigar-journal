@@ -2,7 +2,7 @@ import type { Cigar, Smoke } from '../data/types'
 import { formatDateLong, formatMinutes } from './format'
 import { shownScore, verdictFor } from './scoring'
 
-const SETTINGS = { lounge: 'Stanley Pappas lounge', home: 'Home', patio: 'Patio', other: '' }
+const SETTINGS = { lounge: 'Lounge', home: 'Home', patio: 'Patio', other: '' }
 
 function plainSize(smoke: Smoke, cigar: Cigar | undefined): string {
   const source = smoke.vitola || smoke.lengthIn || smoke.ringGauge ? smoke : cigar

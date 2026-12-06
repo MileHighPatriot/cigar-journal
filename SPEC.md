@@ -159,14 +159,15 @@ Two cigars are the same line when brand and line match after trimming and lowerc
 | quickTags | string[] (the smoke's flavors; starts as the cigar's published notes) |
 | pairingType | coffee, espresso, tea, bourbon, rye, scotch, rum, tequila, cognac, beer, wine, port, soda, water, other, or null |
 | pairingName | string |
-| setting | "lounge" (default, shown as "Stanley Pappas lounge"), "home", "patio", "other" |
+| setting | "lounge" (default, shown as "Lounge" since 2026-12-05), "home", "patio", "other" |
 | settingOther | string |
 | company | string |
 | environment | "indoor", "outdoor", or null |
 | conditions, mood | string |
 | ratings | `{ appearance, smoking, flavor, overall }`, each 1 to 10 in half steps, or null |
 | score | number or null (exact, 3 decimals) |
-| rubricVersion | 1 |
+| rubricVersion | 1 (four 1 to 10 scales), 2 (the ten-item sheet), or 3 (the 15 traits). New smokes are 3. |
+| marks | trait key to points given, for a smoke on the sheet (section 23) |
 | wouldBuyAgain | "no", "single", "few", "box", or null |
 | summary | string |
 
@@ -184,7 +185,7 @@ Worked-out values, never stored:
 | quantityRemoved | number (given away or tossed; default 0) |
 | purchaseDate | string (date) |
 | priceEach | number or null |
-| boughtAt | string (default "Stanley Pappas") |
+| boughtAt | string (blank by default since 2026-12-05) |
 | boxDate | string (date) or null |
 | boxCode | string |
 | restUntil | string (date) or null |
@@ -227,6 +228,8 @@ UI  ->  store (in-memory cache, useSyncExternalStore)  ->  Repository interface 
 - Schema changes after the first deploy must bump the database version with a forward-only migration and a unit test. Never drop a store. Real data will be on the phone.
 
 ## 5. Lounge 100 scoring
+
+**Since 2026-12-05 a smoke is scored on the 15 traits of his paper review book, and the score is the points added up (section 23, "Scoring by the book").** What follows is the first formula. It still scores the few smokes whose 1 to 10 numbers he chose to keep. The verdict cutoffs below apply to both.
 
 Cigar Aficionado's four categories and weights, collected on a 1 to 10 tap scale with half points, converted to the 100-point range the magazines use.
 
@@ -917,6 +920,28 @@ Scripts to define in `package.json`:
   - **Where the research changed the grouping:** Tabacalera de Garcia and Flor de Copan belong to Allied Cigar since the 2020 sale, and Altadis U.S.A. is their customer, so Montecristo, Romeo y Julieta, and H. Upmann show as made for someone else. Tabadom is Davidoff's production company, not a third factory. El Paraiso is owned by Plasencia and leased to and run by Rocky Patel, so it sits under Rocky Patel. Agio Caribbean is STG's since 2020. Mina del Rey is ADVentura's own factory.
   - **Honest limits.** The web search allowance ran out partway through, so about 50 small brands have no owner on file, about 20 small factories are a name only, and the hunt for lines beyond his list reached 43 of a hoped-for 80 (34 kept; the rest named no factory). A second sweep can fill these. "Its own" and "made for others" follow the maker's sourced house brands; where a maker's list is incomplete a brand may show as made for others.
   - **Data file.** `makersData.ts` was generated once from the research and is now edited by hand. `tests/makers.test.ts` holds it to sourced entries, no em dash, house brands spelled as the cigar list spells them, every cigar with a factory placed, and the video's connections showing up.
+
+### Scoring by the book, and the move to a new lounge (2026-12-05)
+
+He starts at a different lounge on Monday 2026-12-07 and asked for two things: the old lounge's sticks off the Lounge list, and smokes scored on the criteria in his paper review journal.
+
+- **The sheet.** `SHEET` in `src/domain/scoring.ts` is now the book's 15 traits in its four sections. Each trait is given points by tapping a number from 0 to its max. The score is the points added up, 0 to 100, and there is no score until all 15 are answered.
+
+  | Section (key) | Traits and max points | Total |
+  |---|---|---|
+  | Presentation (`appearance`) | Wrapper 5, Band 4, Firmness 3, Oils 3 | 15 |
+  | Smoking character (`smoking`) | Light 5, Burn and ash 10, Draw 8 | 23 |
+  | Flavor (`flavor`) | Consistency 9, Flavor quantity 9, Smoothness 8 | 26 |
+  | Overall impression (`overall`) | Quality of blend 12, Flavor progression 8, Finish 6, Speed of burn 5, Price 5 | 36 |
+
+  The one-line prompt under each trait is written for the app, not copied from the book. Fixture: the book's own example page (5, 2, 3, 3 / 5, 8, 7 / 9, 8, 6 / 10, 7, 6, 5, 5) scores 89.
+- **Data.** No database change. `marks` now holds points per trait, and `rubricVersion` 3 says so (on version 2, `marks` were positions on the ten-item sheet). `ratings` is still saved, as each section's share out of 10 to two decimals, so Compare and the four CSV columns keep working. `score` is the whole-number sum. Verdict cutoffs are unchanged (88, 86, 84). There is no "call" trait, so `wouldBuyAgain` is set from the verdict band when the sheet is complete. Tapping the picked number again does nothing; 0 is a number of its own.
+- **Old smokes are converted when the journal opens** (`convertToBook`, his choice over keeping them as they were). **Every smoke keeps the score it shows.** The points are spread over the traits the way its old answers point (Wrapper from wrapper, Firmness from feel in the hand, Burn and ash from burn and smoke, Flavor quantity from how much flavor, Flavor progression from did it change, Quality of blend and Price from the call, and so on; a trait the old sheet never asked takes its old section's average), on the old scale's 50-point floor, then nudged by ones until they add up to the shown score. The exact score drops its decimals (90.875 becomes 91). A half-filled ten-item sheet on a draft is cleared. A smoke whose 1 to 10 score he put back (`scoreKept`) is left alone and still has "Grade it again"; it holds its old score until all 15 traits are answered. The 1 to 10 originals (`oldRatings`, `oldScore`) stay on the record and the Settings "Old scores" card still puts them back. Running it twice finds nothing, and it syncs like any edit.
+- **Screens.** Full log: Presentation in "Before you light", Smoking character in "The smoke", Flavor and Overall impression in "The verdict". Quick log: all 15 on one screen. The smoke page shows each section as "13 of 15" with its traits under it. The CSV gains 15 columns at the end (`pts_wrapper` to `pts_price`), empty for a smoke not on the sheet.
+- **Scores under 55 are now possible.** The ring and the Stats bins already cope (the ring bottoms out, the lowest bin is "Under 80").
+- **The Lounge list is emptied once.** `clearOldLounge` runs at startup next to `clearLoungeSheetBatch`: every cigar whose `lounge.addedAt` is before `OLD_LOUNGE_BEFORE` (2026-12-06T03:17:22Z) has its entry cleared. Anything added after that stays, so it is safe on a device that opens late, and the cleared copies reach the other devices through sync. The cigars, smokes, and humidor are untouched. The Lounge tab, its add form, Select mode, finder, and flashcards are unchanged. Restoring a backup from before the move brings the sticks back only until the next open.
+- **The old lounge's name is off the labels.** The "lounge" setting reads "Lounge" (it was "Stanley Pappas lounge"), and a new humidor lot's "Bought at" starts blank. The Stanley Pappas house-brand cigars stay in the catalog.
+- **Picks is put away.** It dealt from the old lounge's 240 sticks. It is off the nav and `#/picks` falls through to Home. `PICKS`, `weekSet`, and the screen stay in the code for when he has a new list. The Diamond Crown switch and `DIAMOND_CROWN` are removed. The phone bar is Home, Journal, Log, Cigars, Lounge, More; More holds the other six.
 
 ## 24. Ideas noticed during planning (not in Phase 1)
 

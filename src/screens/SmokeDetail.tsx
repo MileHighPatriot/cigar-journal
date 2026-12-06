@@ -20,13 +20,21 @@ import {
   formatTime,
 } from '../domain/format'
 import { earlierSmoke, hitAndMiss, noteDelta } from '../domain/journal'
-import { levelLabel, RUBRIC, sheetItems, shownScore, verdictFor } from '../domain/scoring'
+import {
+  levelLabel,
+  pointsFor,
+  RUBRIC,
+  sectionPoints,
+  sheetItems,
+  shownScore,
+  verdictFor,
+} from '../domain/scoring'
 import { smokeSize } from '../domain/sizes'
 import { smokeSummary } from '../domain/summary'
 import { usePhotoUrl } from '../photos/usePhotoUrl'
 
 const SETTING_LABELS = {
-  lounge: 'Stanley Pappas lounge',
+  lounge: 'Lounge',
   home: 'Home',
   patio: 'Patio',
   other: 'Other',
@@ -346,24 +354,37 @@ export function SmokeDetail({ id }: { id: string }) {
             <dl className="ratings">
               {RUBRIC.map((category) => {
                 const rating = smoke.ratings[category.key]
+                const onSheet = smoke.rubricVersion === 3
+                const section = sectionPoints(category.key, smoke.marks)
+                const told = onSheet
+                  ? section.complete
+                    ? `${section.earned} of ${section.max}`
+                    : 'Not rated'
+                  : rating === null
+                    ? 'Not rated'
+                    : formatRating(rating)
+                const share = onSheet ? section.earned / section.max : (rating ?? 0) / 10
                 return (
                   <div key={category.key} className="rating-row">
                     <dt>{category.label}</dt>
-                    <dd className="num">{rating === null ? 'Not rated' : formatRating(rating)}</dd>
+                    <dd className="num">{told}</dd>
                     <span className="rating-bar" aria-hidden="true">
-                      <span style={{ width: `${((rating ?? 0) / 10) * 100}%` }} />
+                      <span style={{ width: `${share * 100}%` }} />
                     </span>
                     {/* What was answered on the scoresheet, when it was scored that way. */}
-                    {sheetItems(category.key).some((item) => item.key in smoke.marks) && (
-                      <span className="rating-marks muted">
-                        {sheetItems(category.key)
-                          .flatMap((item) => {
-                            const level = item.levels[smoke.marks[item.key] ?? -1]
-                            return level ? [`${item.label}: ${level.label}`] : []
-                          })
-                          .join(' \u00B7 ')}
-                      </span>
-                    )}
+                    {onSheet &&
+                      sheetItems(category.key).some((item) => item.key in smoke.marks) && (
+                        <span className="rating-marks muted num">
+                          {sheetItems(category.key)
+                            .flatMap((item) => {
+                              const points = pointsFor(item, smoke.marks)
+                              return points === undefined
+                                ? []
+                                : [`${item.label} ${points} of ${item.max}`]
+                            })
+                            .join(' \u00B7 ')}
+                        </span>
+                      )}
                   </div>
                 )
               })}
@@ -371,8 +392,8 @@ export function SmokeDetail({ id }: { id: string }) {
             {smoke.oldScore !== null && (
               <p className="muted rating-marks">
                 Converted from your old 1 to 10 scores. It was a{' '}
-                <span className="num">{shownScore(smoke.oldScore)}</span>. The answers above are the
-                closest fit, not ones you tapped.
+                <span className="num">{shownScore(smoke.oldScore)}</span>. The points above were
+                spread to fit, not ones you tapped.
               </p>
             )}
             {smoke.scoreNote && <p className="detail-note">{smoke.scoreNote}</p>}

@@ -73,7 +73,7 @@ const PAIRINGS = opts<PairingType>(
   ['other', 'Other'],
 )
 const SETTINGS = opts<Setting>(
-  ['lounge', 'Stanley Pappas lounge'],
+  ['lounge', 'Lounge'],
   ['home', 'Home'],
   ['patio', 'Patio'],
   ['other', 'Other'],

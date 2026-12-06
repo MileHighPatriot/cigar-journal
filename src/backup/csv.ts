@@ -1,5 +1,5 @@
 import type { Cigar, Smoke } from '../data/types'
-import { levelLabel, shownScore, verdictFor } from '../domain/scoring'
+import { levelLabel, pointsFor, SHEET, shownScore, verdictFor } from '../domain/scoring'
 
 /** Wraps a field in quotes when it has a comma, a quote, or a line break. Quotes are doubled. */
 export function csvField(value: string | number | null | undefined): string {
@@ -54,7 +54,9 @@ const COLUMNS = [
   'construction_note',
   'pairing_note',
   'score_note',
-] as const
+  // The points for each of the 15 traits, for a smoke on the scoresheet.
+  ...SHEET.map((item) => `pts_${item.key}`),
+]
 
 /** Picked flavors, then anything typed. */
 const both = (tags: string[], typed: string) => [tags.join('; '), typed].filter(Boolean).join('; ')
@@ -114,6 +116,7 @@ export function smokesToCsv(smokes: Iterable<Smoke>, cigars: Map<string, Cigar>)
       smoke.constructionNote,
       smoke.pairingNote,
       smoke.scoreNote,
+      ...SHEET.map((item) => (smoke.rubricVersion === 3 ? pointsFor(item, smoke.marks) : null)),
     ]
     rows.push(values.map(csvField).join(','))
   }

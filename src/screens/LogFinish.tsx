@@ -10,7 +10,7 @@ import { Standing } from '../components/Standing'
 import { showToast } from '../components/toast'
 import { patchSmoke, useStore, whenSaved } from '../data/store'
 import { cigarTitle } from '../domain/format'
-import { computeScore } from '../domain/scoring'
+import { scoreOf } from '../domain/scoring'
 
 export function LogFinish({ id }: { id: string }) {
   const state = useStore()
@@ -38,7 +38,7 @@ export function LogFinish({ id }: { id: string }) {
   }
 
   const cigar = state.cigars.get(smoke.cigarId)
-  const score = computeScore(smoke.ratings)
+  const score = scoreOf(smoke)
   async function save() {
     flushPendingSaves()
     price.onBlur()

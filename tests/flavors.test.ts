@@ -3,6 +3,7 @@ import { smokesToCsv } from '../src/backup/csv'
 import { AROMA_TAGS, STARTER_TAGS, suggestedTags } from '../src/components/FlavorField'
 import { newCigar, newSmoke, withSmokeDefaults } from '../src/data/factories'
 import type { Smoke } from '../src/data/types'
+import { SHEET } from '../src/domain/scoring'
 import { buildRows, searchRows } from '../src/domain/search'
 import {
   cigarFlavorTags,
@@ -100,10 +101,12 @@ describe('flavors and notes at every stage', () => {
       'construction_note',
       'pairing_note',
       'score_note',
+      ...SHEET.map((item) => `pts_${item.key}`),
     ])
+    // The 15 trait columns come last. This smoke was never graded, so they are empty.
     expect(
       row.endsWith(
-        'barnyard,,tight pack,,white pepper,,razor burn line,the rye fought it,fell apart late',
+        `barnyard,,tight pack,,white pepper,,razor burn line,the rye fought it,fell apart late${','.repeat(15)}`,
       ),
     ).toBe(true)
   })
