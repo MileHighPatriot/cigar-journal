@@ -1,6 +1,8 @@
 import { lazy, Suspense, useEffect } from 'react'
+import { flushSync } from 'react-dom'
 import { Route, Router, Switch, useLocation } from 'wouter'
 import { useHashLocation } from 'wouter/use-hash-location'
+import { CommandBar, openCommandBar } from './components/CommandBar'
 import { flushPendingSaves } from './components/hooks'
 import { Logo } from './components/Logo'
 import { Sidebar, TabBar } from './components/Nav'
@@ -22,6 +24,7 @@ const Humidor = lazy(() => import('./screens/Humidor').then((m) => ({ default: m
 const LogFull = lazy(() => import('./screens/LogFull').then((m) => ({ default: m.LogFull })))
 const Lounge = lazy(() => import('./screens/Lounge').then((m) => ({ default: m.Lounge })))
 const Makers = lazy(() => import('./screens/Makers').then((m) => ({ default: m.Makers })))
+const Session = lazy(() => import('./screens/Session').then((m) => ({ default: m.Session })))
 const Settings = lazy(() => import('./screens/Settings').then((m) => ({ default: m.Settings })))
 const Stats = lazy(() => import('./screens/Stats').then((m) => ({ default: m.Stats })))
 const Wishlist = lazy(() => import('./screens/Wishlist').then((m) => ({ default: m.Wishlist })))
@@ -32,20 +35,6 @@ const DevScreen = import.meta.env.DEV ? lazy(() => import('./dev/DevScreen')) : 
 function isTyping(target: EventTarget | null): boolean {
   if (!(target instanceof HTMLElement)) return false
   return target.isContentEditable || ['INPUT', 'TEXTAREA', 'SELECT'].includes(target.tagName)
-}
-
-/** Which lithograph fills the page behind this screen. */
-function groundFor(path: string): string {
-  if (path.startsWith('/journal') || path.startsWith('/smokes')) return 'salon'
-  if (path.startsWith('/cigars')) return 'cigar'
-  if (path.startsWith('/humidor')) return 'humidor'
-  if (path.startsWith('/lounge')) return 'salon'
-  if (path.startsWith('/makers')) return 'salon'
-  if (path.startsWith('/wishlist')) return 'cigar'
-  if (path.startsWith('/stats')) return 'medal'
-  if (path.startsWith('/compare')) return 'pair'
-  if (path.startsWith('/log')) return 'cigar'
-  return 'villa'
 }
 
 function Shell() {
@@ -88,7 +77,11 @@ function Shell() {
             '#journal-search, #cigar-list-search, #lounge-search, #makers-search',
           )
         if (!find()) navigate('/journal')
+        // The journal may arrive a moment later when the screen change is animated.
         requestAnimationFrame(() => find()?.focus())
+        setTimeout(() => {
+          if (!isTyping(document.activeElement)) find()?.focus()
+        }, 150)
       } else if (event.key === 'n') {
         event.preventDefault()
         navigate('/log')
@@ -125,8 +118,8 @@ function Shell() {
   }
 
   return (
-    <div className={inFlow ? 'app in-flow' : 'app'} data-ground={groundFor(path)}>
-      <Sidebar />
+    <div className={inFlow ? 'app in-flow' : 'app'}>
+      <Sidebar onJump={openCommandBar} />
       <main className="app-main">
         <UpdatePrompt />
         <Suspense fallback={<div className="page" aria-busy="true" />}>
@@ -143,6 +136,7 @@ function Shell() {
             </Route>
             <Route path="/log/:id/scores">{(params) => <LogScores id={params.id} />}</Route>
             <Route path="/log/:id/finish">{(params) => <LogFinish id={params.id} />}</Route>
+            <Route path="/log/:id/session">{(params) => <Session id={params.id} />}</Route>
             <Route path="/log/:id/full/:step">
               {(params) => <LogFull id={params.id} step={params.step} />}
             </Route>
@@ -185,14 +179,37 @@ function Shell() {
         </Suspense>
       </main>
       {!inFlow && <TabBar />}
+      <CommandBar />
       <Toaster />
     </div>
   )
 }
 
+type Navigate = (to: string, options?: { replace?: boolean; state?: unknown }) => void
+
+/**
+ * Screens change with a short cross-fade where the browser can do it (View Transitions).
+ * A save is never behind this: taps save first, then move. Corrections to the address
+ * (replace) and reduced motion skip it.
+ */
+function aroundNav(navigate: Navigate, to: string, options?: { replace?: boolean }) {
+  const plain =
+    typeof document.startViewTransition !== 'function' ||
+    options?.replace ||
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  if (plain) {
+    navigate(to, options)
+    return
+  }
+  document.startViewTransition(() => {
+    flushSync(() => navigate(to, options))
+    window.scrollTo(0, 0)
+  })
+}
+
 export function App() {
   return (
-    <Router hook={useHashLocation}>
+    <Router hook={useHashLocation} aroundNav={aroundNav}>
       <Shell />
     </Router>
   )

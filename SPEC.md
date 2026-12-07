@@ -52,7 +52,8 @@ Static single-page app. No server in Phase 1. Node on this Mac is v22.23.1, whic
 | idb | 8.0 | Thin promise wrapper over IndexedDB (about 1 kB). All we need is transactions and indexes. Dexie is larger and its extras are not needed at 500 entries. |
 | fflate | 0.8 | Builds and reads the backup zip in the browser, streaming, without recompressing photos. |
 | lucide-react | 1.55 | One outline icon set. Tree-shaken, and `strokeWidth={1.5}` matches the design. |
-| @fontsource-variable/fraunces | 5.3 | Self-hosted woff2 for titles and the score numeral. Replaced Libre Caslon Display on 2026-10-24. |
+| @fontsource-variable/space-grotesk | 5.3 | Self-hosted woff2 for titles. Replaced Fraunces on 2026-12-06 with the instrument panel look (free, SIL Open Font License). |
+| @fontsource/ibm-plex-mono | 5.3 | Self-hosted woff2, weights 400 and 600, for scores, counts, and panel labels. Added 2026-12-06 (free, SIL Open Font License). |
 | @fontsource-variable/ibm-plex-sans | 5.3 | Self-hosted woff2, one file for all weights. |
 | @supabase/supabase-js | 2.117 | Added 2026-10-10 for automatic sync: sign-in with token refresh, the database call, and photo storage. Loaded as its own chunk (55 kB gzipped) only when sync is configured. |
 
@@ -506,57 +507,64 @@ Empty lines are left out.
 ### Tablet (768 to 1023 px)
 Phone layout with wider content: bottom tab bar, single pane, a two-column card grid. Compare is laptop only; under 1024 px its route shows one line, "Compare needs a wider screen. Open it on your laptop." No broken in-between states.
 
-## 12. Design: Havana label
+## 12. Design: instrument panel
 
-A wordless lithograph, the kind printed on a cigar label: a villa, royal palms, a tobacco field, and the harbor, inside a crimson and gold frame. It sits on Home and, cropped, at the top of the journal. The page around it is a dark mount, actions are the label's red, and "ready" is palm green. Each smoke card keeps a rail in that cigar's wrapper shade. His own photos carry the rest. Dark only. No skyline drawing, neon, or pastel street. See section 23.
+Since 2026-12-06 (Kohlton's request: a complete redesign, futuristic, bold but smooth). The app reads like the panel of a precise instrument. The page is graphite black with a faint grid. One ice-cyan accent marks what can be pressed and what is selected. Amber is for readouts only: scores, counts, charts. A score is a lit gauge. There are no pictures other than his own photos. Dark only. The Havana label finish this replaces is described in section 23.
 
-Tokens live in `src/styles/tokens.css` as CSS custom properties. Nothing else hard-codes a color, radius, or font.
+Tokens live in `src/styles/tokens.css` as CSS custom properties. Nothing else hard-codes a color, radius, or font. A lighter tint of a token is written from the token (`rgb(from var(--bone) r g b / 0.35)`), so a browser that cannot read it falls back to the flat color.
 
 | Token | Value | Use |
 |---|---|---|
-| --bg | #140E0C | The mount behind the label |
-| --surface | #241814 | Cards |
-| --raised | #32241E | Sheets, selected rows |
-| --hairline | #4A3A32 | Dividers and card outlines (decorative) |
-| --control-border | #C4B09A | Input and unselected chip outlines. |
-| --text | #F6EFE4 | Cream paper. Primary text |
-| --text-2 | #D4C3B0 | Secondary text, placeholders |
-| --brass | #EE6A58 | Label red. Primary buttons, selected chips, focus ring, the rule under a title. The name stayed so older rules pick up the new color. |
-| --on-brass | #1A100C | Text on the red |
-| --ember | #EE6A58 | Same red, on Log |
-| --on-ember | #1A100C | Text on Log |
-| --cedar | #6FBF78 | Palm green. "Ready" and success |
-| --bone | #F0D7A4 | Warm paper. Scores and charts |
-| --error | #E07060 | Error text |
-| --destructive | #8E332C | Destructive button fill, with --text on it |
+| --bg | #07090C | The page |
+| --surface | #0E1217 | Panels (cards) |
+| --raised | #161C24 | Sheets, selected rows, monograms |
+| --hairline | #232C37 | Dividers and panel outlines (decorative) |
+| --control-border | #5F6F80 | Input and unselected chip outlines |
+| --text | #E9EFF5 | Primary text |
+| --text-2 | #9DACBB | Secondary text, placeholders |
+| --accent | #4FD8FF | Ice cyan. Primary buttons, selected chips, focus ring, the active tab, the rule under a title, progress strips |
+| --on-accent | #02131B | Text on the accent |
+| --brass, --ember | var(--accent) | Older names. Rules written against them follow the accent. |
+| --bone | #FFB547 | Amber. Scores, counts, and charts. A readout, never an action. The name stayed. |
+| --cedar | #4BE3A0 | "Ready" and success |
+| --error | #FF7A7A | Error text |
+| --destructive | #A3262E | Destructive button fill, with --text on it |
+| --glow-accent, --glow-accent-soft | shadows | The light on the Log button, primary buttons, and selected chips |
+| --glow-score, --glow-score-hot | drop shadows | The light on the gauge arc, by verdict |
+| --panel-edge, --grid | tints | The lit corner of a panel, and the page grid |
 
-Contrast ratios, computed during planning:
+Wrapper, strength, and flavor-family colors are data, not decoration, and did not change.
+
+Contrast ratios, computed on 2026-12-06:
 
 | Text | on --bg | on --surface | on --raised |
 |---|---|---|---|
-| --text | 16.75 | 15.12 | 13.07 |
-| --text-2 | 11.14 | 10.06 | 8.70 |
-| --brass | 6.23 | 5.62 | 4.86 |
-| --bone | 13.63 | 12.31 | 10.64 |
-| --cedar | 8.56 | 7.73 | 6.68 |
-| --error | 6.06 | 5.47 | 4.73 |
+| --text | 17.21 | 16.22 | 14.79 |
+| --text-2 | 8.59 | 8.10 | 7.39 |
+| --accent | 11.96 | 11.27 | 10.28 |
+| --bone | 11.35 | 10.70 | 9.75 |
+| --cedar | 12.15 | 11.45 | 10.44 |
+| --error | 7.90 | 7.44 | 6.79 |
 
---on-brass on --brass is 6.09. --text on --destructive is 6.91. --control-border against the three surfaces is 9.13, 8.24, and 7.13. All pass AA for body text. The control outline stays above 3 to 1.
-
-**Added pairing.** The hairline is 1.77, 1.60, and 1.38 to 1 against the three surfaces, which is right for a quiet divider but too faint to mark the edge of an input or an unselected chip. `--control-border` stays above the 3 to 1 needed for control outlines. The build must re-check any other new pairing.
+--on-accent on --accent is 11.33. --text on --destructive is 6.31. --control-border against the three surfaces is 3.87, 3.64, and 3.32, above the 3 to 1 needed for a control outline. The hairline (1.41, 1.33, 1.21) is a quiet divider only and never marks a control. The build must re-check any new pairing.
 
 **Type**
-- Fraunces: page titles and the big score numeral, 24 px and up only.
-- IBM Plex Sans: everything else. `font-variant-numeric: tabular-nums` on scores, dates, and counts. Check in the build that tabular figures really apply in the self-hosted file (measure "111" against "000"). If not, load the non-variable `@fontsource/ibm-plex-sans` files.
+- Space Grotesk: page and section titles.
+- IBM Plex Mono: scores, counts, money, chart figures, and the small capital labels on panels.
+- IBM Plex Sans: everything else. `font-variant-numeric: tabular-nums` on scores, dates, and counts.
 - Body 16 px minimum on phone. Nothing under 12 px.
 
-**Shape and spacing.** 4 px spacing base. 6 px radius on cards and chips, 12 px on bottom sheets. Hairline borders, no drop shadows. Icons at 1.5 px stroke.
+**Shape and spacing.** 4 px spacing base. Corners are nearly square: 3 px on panels and chips, 2 px on small marks, 10 px on bottom sheets. A panel is a hairline box whose top-left corner is lit (a gradient border drawn inside the box). Icons at 1.5 px stroke.
 
-**Signature detail.** The lithographs (`LabelArt`) are the artwork, all in one cigar-label style. Home shows the villa. The journal and the lounge show the salon, Cigars and the log show a single cigar, the humidor shows the open box, Compare shows two cigars, and Stats shows the medal. Each one stays inside its own box. Behind the page, a different and quieter plate in the same style sits low and see-through (`ground-*.jpg`), so the dark mount stays the page. Under each title, a short rule in the label's red. A rail down the left of each smoke card uses that cigar's wrapper shade. A cigar with no wrapper on file gets a quiet line. The brand stays in small caps above the name. The rail belongs on smoke cards only. The picture stays inside its own box.
+**Light.** Glow means something: the Log button, a primary action, a selected chip, the active tab, a score. A glow is a `box-shadow`, `text-shadow`, or `drop-shadow` on the element itself. Nothing is positioned or animated outside its own box, even inside an `overflow: hidden` parent (section 23 has the iPhone bug that rule comes from). Gradients are allowed on panel edges, title rules, bars, and strips, always from a token. No glow on body text, and nothing glows on a loop.
 
-**Motion.** 150 to 200 ms ease-out for sheets and state changes. With `prefers-reduced-motion`, changes are instant, including the scale auto-scroll.
+**Signature detail.** The gauge (`ScoreRing`): a ring of tick marks with an amber arc that sweeps in once and is lit brighter on a better verdict (`data-heat`). Home opens on a console panel with the average on the gauge and four live readouts. Each smoke card keeps a strip in that cigar's wrapper shade down its left edge. That strip belongs on smoke cards only.
 
-**Avoid.** Cream or off-white backgrounds, wood-grain or leather textures, gold-foil gradients, stock cigar or smoke-wisp imagery, purple or blue gradients, glassmorphism, pill-shaped buttons, emoji as icons, italic accent words in headings, "01 / 02 / 03" section labels, Inter, Roboto, or Arial, tiny low-contrast gray text, a marketing landing page, confetti or gamified badges.
+**Charts.** Hand-drawn, in amber, on a dashed grid. Bars fade from a lit cap. Dots and the score line carry a soft glow. One hue for magnitude. Text always wears text colors.
+
+**Motion.** Short and once: the gauge sweeps, bars grow, a line draws, all under a second and never looping. A change of screen is a 180 ms cross-fade drawn by the browser (View Transitions, through wouter's `aroundNav` in `src/App.tsx`), opacity only. Browsers without it show the page's own 160 ms fade. A save never waits for a transition. With `prefers-reduced-motion`, every animation and transition is off, the screen change included.
+
+**Avoid.** Paintings, illustrations, or stock imagery. Cream or off-white backgrounds, textures. More than one accent hue, or amber on a control. Purple gradients, glassmorphism, blur behind panels. Pill-shaped buttons, emoji as icons, italic accent words in headings, "01 / 02 / 03" section labels. Inter, Roboto, or Arial. Tiny low-contrast gray text. Anything that pulses, scans, flickers, or loops. A marketing landing page, confetti, or gamified badges. Drag sliders.
 
 **Copy.** Short, plain, friendly. No em dashes in any visible text.
 
@@ -942,6 +950,25 @@ He starts at a different lounge on Monday 2026-12-07 and asked for two things: t
 - **The Lounge list is emptied once.** `clearOldLounge` runs at startup next to `clearLoungeSheetBatch`: every cigar whose `lounge.addedAt` is before `OLD_LOUNGE_BEFORE` (2026-12-06T03:17:22Z) has its entry cleared. Anything added after that stays, so it is safe on a device that opens late, and the cleared copies reach the other devices through sync. The cigars, smokes, and humidor are untouched. The Lounge tab, its add form, Select mode, finder, and flashcards are unchanged. Restoring a backup from before the move brings the sticks back only until the next open.
 - **The old lounge's name is off the labels.** The "lounge" setting reads "Lounge" (it was "Stanley Pappas lounge"), and a new humidor lot's "Bought at" starts blank. The Stanley Pappas house-brand cigars stay in the catalog.
 - **Picks is put away.** It dealt from the old lounge's 240 sticks. It is off the nav and `#/picks` falls through to Home. `PICKS`, `weekSet`, and the screen stay in the code for when he has a new list. The Diamond Crown switch and `DIAMOND_CROWN` are removed. The phone bar is Home, Journal, Log, Cigars, Lounge, More; More holds the other six.
+
+### The instrument panel redesign (2026-12-06)
+
+Kohlton asked for a complete redesign: new colors, a futuristic look, and advanced features, "bold but smooth". He chose the instrument panel direction and asked for every painting to go. Section 12 is rewritten to the new rules. Nothing in the data, saves, sync, or scoring changed.
+
+- **Tokens.** Graphite surfaces, ice cyan (`--accent`) for actions, amber (`--bone`) for readouts. `--brass` and `--ember` are now aliases of `--accent`, so older rules follow it. `--on-ember` is gone. New: the glow, `--panel-edge`, and `--grid` tokens, and `--font-mono`.
+- **Fonts.** Space Grotesk for titles and IBM Plex Mono for readouts, both self-hosted. Fraunces and its package are removed.
+- **The paintings are gone.** `LabelArt`, the six lithographs and six ground plates in `src/assets/`, and the `data-ground` attribute are deleted. The originals stay in `art/` with `scripts/art.mjs`, unused. The precache went from 48 entries (about 6.9 MB) to 37 (about 6.0 MB), with the new screens counted.
+- **Home** opens on a console: the average on the gauge and four readouts (smokes logged, best score, in the humidor, want to try) in place of the villa and the four tiles.
+- **The gauge.** `ScoreRing` has a tick track and sets `data-heat` (hot from 88, warm from 84) for the glow.
+- **Every other screen** took the look from the tokens, plus one block of rules at the end of `app.css`: mono readouts and panel labels, lit chart marks on a dashed grid, gradient progress strips, square monograms, a lit corner on each page-top panel.
+- **Screen changes** cross-fade with View Transitions (`aroundNav` in `src/App.tsx`). A navigation that only corrects the address (`replace`) and reduced motion skip it. The "/" shortcut waits a moment longer for the journal's search box because the new screen now arrives a frame later.
+- **App icon and theme color** recolored (`public/icon.svg`, then `npm run icons`; `#07090c` in `index.html`, `vite.config.ts`, `pwa-assets.config.ts`).
+- **Touch feel** (`src/components/haptic.ts`). A light tick on a tab, a scoresheet number, a counter, and the session buttons. Android vibrates for 8 ms. An iPhone has no vibrate call, so a hidden switch control kept in the document head (outside the page) is toggled, which ticks the Taptic Engine on WebKit 17.4 and up. The save always goes first. Not yet confirmed on his phone.
+- **Radar charts** (`Radar.tsx`, `src/domain/radar.ts`), hand-drawn SVG. A smoke page: one spoke per trait as the share of its points, the four sections named around the edge (a smoke scored the old way gets four spokes). A cigar page: his average in the four sections. Compare: up to three shapes overlaid in amber, cyan, and green, with a legend. Stats: "Your flavor wheel", how often each flavor family shows up, off notes and his own tags left out.
+- **Smoke session mode** (`#/log/:id/session`, `Session.tsx`). A live screen for the smoke itself: a large clock, one-tap Relights and Touch-ups with a take-one-off button under each, and Start, Stop, and "Keep counting from where it stopped". It uses the fields the log already had (`timerStartedAt`, `timerStoppedAt`, `durationMin`, `relights`, `touchUps`), so there is no new field and no migration. The clock is worked out from the saved start time, so it survives a reload or a closed app. The screen is kept awake with the Wake Lock API while the timer runs and the screen is showing, and the app says so, or says the phone may dim when the browser refuses. It opens from the timer in the full log and from "Time this smoke" on the quick scoresheet. Marking thirds by time was planned and left out: nothing on file says how long a given cigar lasts.
+- **Command bar** (`CommandBar.tsx`, `src/domain/commands.ts`). Cmd+K or Ctrl+K, or "Jump to" in the laptop sidebar: jump to any screen, start a log, or find a cigar by name (two letters and up, eight shown). Arrow keys and Enter work. It reads the store only while open, so a save still does not redraw the shell.
+- **Voice notes are not built.** Browser speech-to-text is not in Chrome on iPhone, and on a laptop it sends audio to a third party, which the no-third-party rule forbids. The microphone key on the iPhone keyboard already dictates into any note. He chose to skip it and keep the rule (2026-12-06).
+- **Tests:** `tests/panel.test.ts` covers the radar geometry, a smoke's shape, the flavor families, the session state, and the command matching.
 
 ## 24. Ideas noticed during planning (not in Phase 1)
 

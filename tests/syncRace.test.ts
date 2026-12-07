@@ -314,6 +314,9 @@ describe('the move to a new lounge', () => {
       line: 'Gold',
       lounge: newLoungeEntry({ shelf: 'Top' }, new Date('2026-11-02T18:00:00.000Z')),
     })
+    // Dated when it was added, so the check below does not turn on two stamps in one millisecond.
+    old.createdAt = '2026-11-02T18:00:00.000Z'
+    old.updatedAt = '2026-11-02T18:00:00.000Z'
     const fresh = newCigar({
       id: 'new-lounge',
       brand: 'Oliva',

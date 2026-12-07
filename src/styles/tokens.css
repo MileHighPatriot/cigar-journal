@@ -1,26 +1,37 @@
-/* Design tokens: a dark mount for the Havana label. Cream paper, label red,
-   palm green. Nothing else hard-codes a color, radius, or font. */
+/* Design tokens: the instrument panel. Graphite, one ice-cyan accent, amber for
+   scores. Nothing else hard-codes a color, radius, or font. */
 :root {
   color-scheme: dark;
 
-  --bg: #140e0c;
-  --surface: #241814;
-  --raised: #32241e;
-  --hairline: #4a3a32;
+  --bg: #07090c;
+  --surface: #0e1217;
+  --raised: #161c24;
+  --hairline: #232c37;
   /* Edges of inputs and unselected chips. The hairline is too faint for a control. */
-  --control-border: #c4b09a;
-  --text: #f6efe4;
-  --text-2: #d4c3b0;
-  /* Warm paper for scores and charts. The name --brass stays so existing accent
-     rules pick up the red of the label frame. */
-  --bone: #f0d7a4;
-  --brass: #ee6a58;
-  --on-brass: #1a100c;
-  --ember: #ee6a58;
-  --on-ember: #1a100c;
-  --cedar: #6fbf78;
-  --error: #e07060;
-  --destructive: #8e332c;
+  --control-border: #5f6f80;
+  --text: #e9eff5;
+  --text-2: #9dacbb;
+  /* The one accent: actions, focus, the active tab. */
+  --accent: #4fd8ff;
+  --on-accent: #02131b;
+  /* Amber, for scores and charts: a readout, never an action. The name --bone stays. */
+  --bone: #ffb547;
+  /* Older names for the accent. Rules written against them follow it. */
+  --brass: var(--accent);
+  --on-brass: var(--on-accent);
+  --ember: var(--accent);
+  --cedar: #4be3a0;
+  --error: #ff7a7a;
+  --destructive: #a3262e;
+
+  /* Light. A glow stays inside or right at the edge of its own box. */
+  --glow-accent: 0 0 0 1px var(--accent), 0 0 16px -2px rgb(79 216 255 / 0.55);
+  --glow-accent-soft: 0 0 12px -2px rgb(79 216 255 / 0.45);
+  --glow-score: drop-shadow(0 0 4px rgb(255 181 71 / 0.6));
+  --glow-score-hot: drop-shadow(0 0 6px rgb(255 181 71 / 0.95));
+  /* The lit corner of a panel, and the faint grid behind the page. */
+  --panel-edge: rgb(79 216 255 / 0.55);
+  --grid: rgb(120 150 180 / 0.045);
 
   /* Flavor families: a dot of color beside each tag. Decorative, never the only cue. */
   --fam-wood: #b08355;
@@ -66,7 +77,9 @@
   --strength-4: #84552d;
   --strength-5: #5c3a20;
 
-  --font-display: "Fraunces Variable", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --font-display: "Space Grotesk Variable", "IBM Plex Sans Variable", system-ui, sans-serif;
+  /* Readouts: scores, counts, small labels. */
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
   --font-body: "IBM Plex Sans Variable", system-ui, -apple-system, sans-serif;
 
   /* Nothing on screen is smaller than --text-xs. */
@@ -90,12 +103,12 @@
   --s10: 40px;
   --s12: 48px;
 
-  --radius: 6px;
-  --radius-sm: 3px;
-  --radius-sheet: 12px;
+  --radius: 3px;
+  --radius-sm: 2px;
+  --radius-sheet: 10px;
   --tap: 48px;
   /* Dims the page behind a sheet. */
-  --backdrop: rgb(0 0 0 / 0.62);
+  --backdrop: rgb(2 6 10 / 0.72);
 
   --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
   --dur: 180ms;

@@ -1,7 +1,6 @@
 import { ChevronDown } from 'lucide-react'
 import { Fragment, useMemo, useState } from 'react'
 import { Link } from 'wouter'
-import { LabelArt } from '../components/LabelArt'
 import { Monogram, WrapperDot } from '../components/Monogram'
 import { setShelfPrice, useStore } from '../data/store'
 import type { PriceTier } from '../data/types'
@@ -42,7 +41,6 @@ export function Picks() {
   return (
     <div className="page">
       <header className="hero">
-        <LabelArt compact scene="salon" />
         <div className="hero-top">
           <h1>Picks</h1>
         </div>

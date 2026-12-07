@@ -14,17 +14,18 @@ import { Link, useLocation } from 'wouter'
 import { CigarForm } from '../components/CigarForm'
 import { FlavorTags } from '../components/FlavorTags'
 import { usePending } from '../components/hooks'
-import { LabelArt } from '../components/LabelArt'
 import { LevelMeter } from '../components/LevelMeter'
 import { LotForm } from '../components/LotForm'
 import { LoungeForm } from '../components/LoungeForm'
 import { WrapperDot, WrapperSwatch } from '../components/Monogram'
+import { Radar } from '../components/Radar'
 import { ScoreRing } from '../components/ScoreRing'
 import { Sparkline } from '../components/Sparkline'
 import { showToast } from '../components/toast'
 import { WishForm } from '../components/WishForm'
 import { restoreRecord, saveRecord, softDelete, startLog, useStore } from '../data/store'
 import { priceLabel, wrapperOptions, wrapperText } from '../domain/cigars'
+import { cigarColumn } from '../domain/compare'
 import {
   cigarSubtitle,
   cigarTitle,
@@ -34,6 +35,7 @@ import {
   hostOf,
 } from '../domain/format'
 import { remaining, smokedCountByLot } from '../domain/humidor'
+import { sectionRadar } from '../domain/radar'
 import { levelLabel, shownScore, verdictFor } from '../domain/scoring'
 import { smokeSize } from '../domain/sizes'
 import { cigarFlavorTags, effectiveTags, normalizeTag } from '../domain/tags'
@@ -89,6 +91,7 @@ export function CigarPage({ id, backHref = '/cigars' }: Props) {
   const average =
     scores.length > 0 ? Math.round(scores.reduce((sum, n) => sum + n, 0) / scores.length) : null
   const trend = [...scores].reverse()
+  const shape = sectionRadar(cigarColumn(cigar, smokes).ratings)
   const myTags = [...new Set(smokes.flatMap((s) => effectiveTags(s)))].slice(0, 12)
   const publishedNotes = cigar.flavors.length > 0
   const taste = cigarFlavorTags(cigar)
@@ -161,8 +164,6 @@ export function CigarPage({ id, backHref = '/cigars' }: Props) {
           <ChevronLeft size={24} strokeWidth={1.5} aria-hidden="true" />
         </Link>
       </div>
-
-      <LabelArt compact scene="cigar" />
 
       <header className="detail-head">
         <div>
@@ -373,6 +374,17 @@ export function CigarPage({ id, backHref = '/cigars' }: Props) {
         <section className="detail-section">
           <h2>Your notes</h2>
           <p className="detail-note">{cigar.notes}</p>
+        </section>
+      )}
+
+      {shape && (
+        <section className="detail-section">
+          <h2>How it scores for you</h2>
+          <Radar
+            axes={shape.axes}
+            series={[{ key: 'cigar', label: 'Your average', shares: shape.shares, tone: 'score' }]}
+            label="Your average in each of the four sections for this cigar"
+          />
         </section>
       )}
 

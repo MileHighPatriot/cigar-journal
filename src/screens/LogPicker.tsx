@@ -111,7 +111,6 @@ export function LogPicker() {
 
   return (
     <FlowLayout
-      art
       lead={
         <button type="button" className="icon-btn" aria-label="Close" onClick={() => navigate('/')}>
           <X size={24} strokeWidth={1.5} aria-hidden="true" />

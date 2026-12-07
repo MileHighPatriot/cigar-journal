@@ -1,6 +1,6 @@
 /**
  * The mark: a C and a J. The C is a crescent. The J is a cigar, and the curve under the C
- * is the J's tail. Bone on ink, with the band and the lit foot in ember.
+ * is the J's tail. Light on graphite, the band in the accent and the lit foot in amber.
  */
 export function Logo({ className }: { className?: string }) {
   return (
@@ -26,7 +26,7 @@ export function Logo({ className }: { className?: string }) {
       <rect className="logo-ember" x="342" y="138" width="46" height="44" />
       <path className="logo-band-edge" d="M342 138H388M342 182H388" />
       <path className="logo-ink" d="M365 149l11 11-11 11-11-11Z" />
-      <rect className="logo-ember" x="342" y="324" width="46" height="16" />
+      <rect className="logo-foot" x="342" y="324" width="46" height="16" />
     </svg>
   )
 }

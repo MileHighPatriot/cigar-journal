@@ -2,6 +2,7 @@ import { Minus, Plus } from 'lucide-react'
 import { useId } from 'react'
 import type { Level } from '../data/types'
 import { LEVEL_LABELS } from '../domain/scoring'
+import { haptic } from './haptic'
 import { useAutosaveText } from './hooks'
 
 interface Option<T extends string> {
@@ -116,7 +117,10 @@ export function Counter({
           className="btn btn-quiet"
           aria-label={`One fewer: ${label}`}
           disabled={value <= 0}
-          onClick={() => onChange(Math.max(0, value - 1))}
+          onClick={() => {
+            onChange(Math.max(0, value - 1))
+            haptic()
+          }}
         >
           <Minus size={20} strokeWidth={1.5} aria-hidden="true" />
         </button>
@@ -127,7 +131,10 @@ export function Counter({
           type="button"
           className="btn btn-quiet"
           aria-label={`One more: ${label}`}
-          onClick={() => onChange(value + 1)}
+          onClick={() => {
+            onChange(value + 1)
+            haptic()
+          }}
         >
           <Plus size={20} strokeWidth={1.5} aria-hidden="true" />
         </button>

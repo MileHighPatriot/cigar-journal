@@ -17,7 +17,6 @@ import {
   inspectBackup,
   summaryText,
 } from '../backup/importBackup'
-import { LabelArt } from '../components/LabelArt'
 import { OldScoresCard } from '../components/OldScoresCard'
 import { Sheet } from '../components/Sheet'
 import { SyncCard } from '../components/SyncCard'
@@ -174,7 +173,6 @@ export function Settings() {
   return (
     <div className="page settings">
       <header className="hero">
-        <LabelArt compact scene="villa" />
         <div className="hero-top">
           <h1>Settings</h1>
         </div>

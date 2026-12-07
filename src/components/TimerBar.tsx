@@ -1,5 +1,6 @@
-import { Play, Square } from 'lucide-react'
+import { Maximize2, Play, Square } from 'lucide-react'
 import { useEffect, useState } from 'react'
+import { Link } from 'wouter'
 import { nowIso } from '../data/repository'
 import { patchSmoke } from '../data/store'
 import type { Smoke } from '../data/types'
@@ -51,6 +52,13 @@ export function TimerBar({ smoke }: { smoke: Smoke }) {
           </span>
           <span className="muted">Smoking now</span>
         </span>
+        <Link
+          href={`/log/${smoke.id}/session`}
+          className="btn btn-quiet"
+          aria-label="Open the session screen"
+        >
+          <Maximize2 size={18} strokeWidth={1.5} aria-hidden="true" />
+        </Link>
         <button type="button" className="btn btn-quiet" onClick={stop}>
           <Square size={18} strokeWidth={1.5} aria-hidden="true" />
           Stop
@@ -76,6 +84,13 @@ export function TimerBar({ smoke }: { smoke: Smoke }) {
         <Play size={18} strokeWidth={1.5} aria-hidden="true" />
         {smoke.timerStartedAt ? 'Restart timer' : 'Start timer'}
       </button>
+      <Link
+        href={`/log/${smoke.id}/session`}
+        className="btn btn-quiet"
+        aria-label="Open the session screen"
+      >
+        <Maximize2 size={18} strokeWidth={1.5} aria-hidden="true" />
+      </Link>
     </div>
   )
 }

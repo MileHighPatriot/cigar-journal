@@ -3,9 +3,9 @@ import { useState } from 'react'
 import { Link, useLocation } from 'wouter'
 import { FlavorTags } from '../components/FlavorTags'
 import { useCountUp } from '../components/hooks'
-import { LabelArt } from '../components/LabelArt'
 import { WrapperDot } from '../components/Monogram'
 import { PHOTO_KINDS } from '../components/PhotoSection'
+import { Radar } from '../components/Radar'
 import { ScoreRing } from '../components/ScoreRing'
 import { Standing } from '../components/Standing'
 import { showToast } from '../components/toast'
@@ -20,6 +20,7 @@ import {
   formatTime,
 } from '../domain/format'
 import { earlierSmoke, hitAndMiss, noteDelta } from '../domain/journal'
+import { smokeRadar } from '../domain/radar'
 import {
   levelLabel,
   pointsFor,
@@ -162,6 +163,7 @@ export function SmokeDetail({ id }: { id: string }) {
     )
   })
   const taste = hitAndMiss(smoke, cigar)
+  const shape = smokeRadar(smoke)
   const hasTaste = taste.hit.length + taste.missed.length + taste.added.length > 0
   const earlier = earlierSmoke(smoke, state.smokes.values())
   const delta = earlier ? noteDelta(smoke, earlier) : null
@@ -236,8 +238,6 @@ export function SmokeDetail({ id }: { id: string }) {
           <ChevronLeft size={24} strokeWidth={1.5} aria-hidden="true" />
         </Link>
       </div>
-
-      <LabelArt compact scene="salon" />
 
       <header className="detail-head">
         <div>
@@ -351,6 +351,16 @@ export function SmokeDetail({ id }: { id: string }) {
 
           <section className="detail-section">
             <h2>Lounge 100</h2>
+            {shape && (
+              <Radar
+                axes={shape.axes}
+                groups={shape.groups}
+                series={[
+                  { key: 'smoke', label: 'This smoke', shares: shape.shares, tone: 'score' },
+                ]}
+                label="The shape of this smoke: how much of each trait's points it earned, by section"
+              />
+            )}
             <dl className="ratings">
               {RUBRIC.map((category) => {
                 const rating = smoke.ratings[category.key]

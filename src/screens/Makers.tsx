@@ -1,7 +1,6 @@
 import { ChevronDown, Search } from 'lucide-react'
 import { useMemo, useState } from 'react'
 import { Link } from 'wouter'
-import { LabelArt } from '../components/LabelArt'
 import { Monogram } from '../components/Monogram'
 import { useStore } from '../data/store'
 import { cigarTitle, fold, hostOf } from '../domain/format'
@@ -62,7 +61,6 @@ export function Makers() {
   return (
     <div className="page">
       <header className="hero">
-        <LabelArt compact scene="salon" />
         <div className="hero-top">
           <h1>Makers</h1>
         </div>

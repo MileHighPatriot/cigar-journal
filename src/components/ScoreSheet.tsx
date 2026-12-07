@@ -3,6 +3,7 @@ import { markSmoke } from '../data/store'
 import type { RatingKey, Smoke } from '../data/types'
 import { formatRating } from '../domain/format'
 import { pointsFor, RUBRIC, sectionPoints, sheetItems } from '../domain/scoring'
+import { haptic } from './haptic'
 
 interface Props {
   smoke: Smoke
@@ -75,7 +76,11 @@ export function ScoreSheet({ smoke, categories }: Props) {
                         role="radio"
                         aria-checked={picked === points}
                         aria-label={`${points} of ${item.max}`}
-                        onClick={() => void markSmoke(smoke.id, item.key, points)}
+                        onClick={() => {
+                          // The save goes first, in the same tick as the tap.
+                          void markSmoke(smoke.id, item.key, points)
+                          haptic()
+                        }}
                       >
                         {points}
                       </button>

@@ -3,11 +3,12 @@ import { useMemo, useState } from 'react'
 import { Link } from 'wouter'
 import { BarList, ColumnChart, DotPlot } from '../components/charts'
 import { EmptyState } from '../components/EmptyState'
-import { LabelArt } from '../components/LabelArt'
+import { Radar } from '../components/Radar'
 import { ScoreRing } from '../components/ScoreRing'
 import { useStore } from '../data/store'
 import { cigarTitle, formatDate, formatMinutes, formatMoney, plural } from '../domain/format'
 import { humidorTotals, smokedCountByLot } from '../domain/humidor'
+import { familyCounts } from '../domain/radar'
 import { verdictFor } from '../domain/scoring'
 import { smokeSize } from '../domain/sizes'
 import {
@@ -48,6 +49,7 @@ export function Stats() {
       bins: scoreBins(scores),
       top: [...scored].sort((a, b) => b.score - a.score).slice(0, 5),
       tags: topTags(smokes),
+      families: familyCounts(smokes),
       minutes: totalMinutes(smokes),
       spend,
       spent: spend.reduce((sum, month) => sum + month.total, 0),
@@ -63,7 +65,6 @@ export function Stats() {
   return (
     <div className="page stats">
       <header className="hero">
-        <LabelArt compact scene="medal" />
         <div className="hero-top">
           <h1>Stats</h1>
         </div>
@@ -215,6 +216,32 @@ export function Stats() {
               />
             )}
           </section>
+
+          {data.families.length >= 3 && (
+            <section className="card stat-card">
+              <h2>Your flavor wheel</h2>
+              <p className="muted stat-sub">
+                Which flavor families your smokes lean toward. The farther out, the more often.
+              </p>
+              <Radar
+                axes={data.families.map((family) => family.label.split(' & ')[0] ?? family.label)}
+                series={[
+                  {
+                    key: 'families',
+                    label: 'Flavor families',
+                    shares: data.families.map(
+                      (family) => family.count / Math.max(...data.families.map((f) => f.count)),
+                    ),
+                    tone: 'accent',
+                  },
+                ]}
+                label={`Flavor families, most to least: ${[...data.families]
+                  .sort((a, b) => b.count - a.count)
+                  .map((family) => `${family.label} ${family.count}`)
+                  .join(', ')}`}
+              />
+            </section>
+          )}
 
           <section className="card stat-card stat-card-wide">
             <h2>Spend by month</h2>

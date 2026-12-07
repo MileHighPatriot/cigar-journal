@@ -1,4 +1,4 @@
-import { ChevronLeft } from 'lucide-react'
+import { ChevronLeft, Timer } from 'lucide-react'
 import { Link, useLocation } from 'wouter'
 import { FlowLayout } from '../components/FlowLayout'
 import { ScoreReadout } from '../components/ScoreReadout'
@@ -71,6 +71,10 @@ export function LogScores({ id }: { id: string }) {
         </>
       }
     >
+      <Link href={`/log/${id}/session`} className="btn btn-quiet session-open">
+        <Timer size={20} strokeWidth={1.5} aria-hidden="true" />
+        Time this smoke
+      </Link>
       <ScoreReadout smoke={smoke} />
       <ScoreSheet smoke={smoke} />
     </FlowLayout>

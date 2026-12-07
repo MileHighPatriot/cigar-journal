@@ -4,8 +4,8 @@ import { Link } from 'wouter'
 import { EmptyState } from '../components/EmptyState'
 import { InstallHint } from '../components/InstallHint'
 import { HumidorIcon } from '../components/icons'
-import { LabelArt } from '../components/LabelArt'
 import { Monogram, WrapperDot } from '../components/Monogram'
+import { ScoreRing } from '../components/ScoreRing'
 import { SmokeCard } from '../components/SmokeCard'
 import { useStore } from '../data/store'
 import { cigarTitle, plural } from '../domain/format'
@@ -66,22 +66,42 @@ export function Home() {
     (wish) => !wish.deletedAt && wish.status === 'open',
   ).length
 
-  const tiles = [
+  const best = scores.length > 0 ? Math.max(...scores) : null
+  const readouts = [
     { href: '/journal', label: 'Smokes logged', value: String(complete.length) },
-    { href: '/stats', label: 'Average score', value: average === null ? 'None' : String(average) },
+    { href: '/journal', label: 'Best score', value: best === null ? 'None' : String(best) },
     { href: '/humidor', label: 'In the humidor', value: String(onHand) },
     { href: '/wishlist', label: 'Want to try', value: String(wishes) },
   ]
 
   return (
     <div className="page home">
-      <LabelArt />
       <header className="home-top">
         <div className="home-words">
-          <p className="home-kicker">{greeting(now.getHours())}</p>
+          <p className="home-kicker">
+            {greeting(now.getHours())} <span aria-hidden="true">/</span> {dateLine.format(now)}
+          </p>
           <h1>Cigar Journal</h1>
-          <p className="muted">{dateLine.format(now)}</p>
         </div>
+        {/* The console: the average on the gauge, and the four counts beside it. */}
+        <section className="card console" aria-label="Your numbers">
+          <Link href="/stats" className="console-gauge">
+            <ScoreRing shown={average} size={112} stroke={5}>
+              <span className="numeral num">{average ?? ''}</span>
+            </ScoreRing>
+            <span className="console-label">{average === null ? 'No scores yet' : 'Average'}</span>
+          </Link>
+          <ul className="console-readouts">
+            {readouts.map((item) => (
+              <li key={item.label}>
+                <Link href={item.href} className="console-readout">
+                  <span className="console-label">{item.label}</span>
+                  <span className="console-value num">{item.value}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
         <div className="home-actions">
           <Link href="/log" className="btn btn-primary btn-log">
             <Plus size={20} strokeWidth={1.5} aria-hidden="true" />
@@ -118,17 +138,6 @@ export function Home() {
           </EmptyState>
         )}
       </section>
-
-      <ul className="home-tiles">
-        {tiles.map((tile) => (
-          <li key={tile.href}>
-            <Link href={tile.href} className="home-tile">
-              <span className="numeral numeral-md num">{tile.value}</span>
-              <span className="home-tile-label">{tile.label}</span>
-            </Link>
-          </li>
-        ))}
-      </ul>
 
       <div className="home-columns">
         <section className="home-section" aria-labelledby="home-ready">

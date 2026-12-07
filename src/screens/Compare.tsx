@@ -11,8 +11,8 @@ import { Link } from 'wouter'
 import { EmptyState } from '../components/EmptyState'
 import { FlavorTags } from '../components/FlavorTags'
 import { CompareIcon } from '../components/icons'
-import { LabelArt } from '../components/LabelArt'
 import { Monogram } from '../components/Monogram'
+import { Radar, type RadarSeries } from '../components/Radar'
 import { ScoreRing } from '../components/ScoreRing'
 import { Sheet } from '../components/Sheet'
 import { useStore } from '../data/store'
@@ -20,9 +20,12 @@ import type { RatingKey } from '../data/types'
 import { statsByCigar } from '../domain/cigars'
 import { bestIndex, type CompareColumn, cigarColumn, smokeColumn } from '../domain/compare'
 import { cigarTitle, formatDate, formatRating, plural } from '../domain/format'
+import { sectionRadar } from '../domain/radar'
 import { RUBRIC, shownScore, verdictFor } from '../domain/scoring'
 import { buildRows, searchCigars, searchRows } from '../domain/search'
 import { smokeSize } from '../domain/sizes'
+
+const TONES: RadarSeries['tone'][] = ['score', 'accent', 'ready']
 
 type Mode = 'smokes' | 'cigars'
 const MAX = 3
@@ -160,12 +163,17 @@ export function Compare() {
   )
   const flavors = (tags: string[]) => (tags.length > 0 ? <FlavorTags tags={tags} /> : dash)
   const scoreBest = bestIndex(columns.map((column) => column.score))
+  // The four section scores of each column that has them, laid over each other.
+  const shapes = columns.flatMap((column) => {
+    const shape = sectionRadar(column.ratings)
+    const label = [column.brand, column.title].filter(Boolean).join(' ')
+    return shape ? [{ key: column.key, label, axes: shape.axes, shares: shape.shares }] : []
+  })
   const anyThirds = columns.some((column) => column.strengthByThird || column.bodyByThird)
 
   return (
     <div className="page compare">
       <header className="hero">
-        <LabelArt compact scene="pair" />
         <div className="hero-top">
           <h1>Compare</h1>
           <div className="segmented compare-mode" role="group" aria-label="What to compare">
@@ -218,116 +226,132 @@ export function Compare() {
           Scores, flavors, and construction show side by side, with the best of each marked.
         </EmptyState>
       ) : (
-        // On a phone the columns scroll sideways inside this box while the labels stay put.
-        <div className="compare-scroll">
-          <table
-            className="compare-table"
-            style={{ '--cols': Math.min(MAX, columns.length + 1) } as CSSProperties}
-          >
-            <thead>
-              <tr>
-                <td />
-                {columns.map((column, index) => (
-                  <th key={column.key} scope="col">
-                    <div className="compare-head">
-                      <div className="compare-head-top">
-                        <Link href={column.href} className="pick-main">
-                          <span className="band-brand">{column.brand || 'No brand'}</span>
-                          <span className="compare-title">{column.title}</span>
-                          <span className="muted num">{column.subtitle}</span>
-                        </Link>
-                        <button
-                          type="button"
-                          className="icon-btn"
-                          aria-label={`Remove ${column.title} from the comparison`}
-                          onClick={() =>
-                            setSelection({ mode, ids: ids.filter((id) => id !== column.key) })
-                          }
-                        >
-                          <X size={20} strokeWidth={1.5} aria-hidden="true" />
-                        </button>
-                      </div>
-                      {column.score === null ? (
-                        <span className="muted">No score</span>
-                      ) : (
-                        <div className="compare-score">
-                          <ScoreRing shown={column.score} size={84} stroke={4}>
-                            <span className="numeral numeral-md num">{column.score}</span>
-                          </ScoreRing>
-                          <span className="readout-text">
-                            <span
-                              className="verdict verdict-lg"
-                              data-verdict={verdictFor(column.score)}
-                            >
-                              {verdictFor(column.score)}
-                            </span>
-                            {index === scoreBest && (
-                              <span className="ready-line">Highest score</span>
-                            )}
-                          </span>
+        <>
+          {shapes.length > 1 && (
+            <section className="card compare-radar" aria-label="Scores, overlaid">
+              <Radar
+                axes={shapes[0]?.axes ?? []}
+                series={shapes.map((shape, index) => ({
+                  key: shape.key,
+                  label: shape.label,
+                  shares: shape.shares,
+                  tone: TONES[index] ?? 'score',
+                }))}
+                label={`The four section scores overlaid for ${shapes.map((shape) => shape.label).join(', ')}`}
+              />
+            </section>
+          )}
+          {/* On a phone the columns scroll sideways inside this box while the labels stay put. */}
+          <div className="compare-scroll">
+            <table
+              className="compare-table"
+              style={{ '--cols': Math.min(MAX, columns.length + 1) } as CSSProperties}
+            >
+              <thead>
+                <tr>
+                  <td />
+                  {columns.map((column, index) => (
+                    <th key={column.key} scope="col">
+                      <div className="compare-head">
+                        <div className="compare-head-top">
+                          <Link href={column.href} className="pick-main">
+                            <span className="band-brand">{column.brand || 'No brand'}</span>
+                            <span className="compare-title">{column.title}</span>
+                            <span className="muted num">{column.subtitle}</span>
+                          </Link>
+                          <button
+                            type="button"
+                            className="icon-btn"
+                            aria-label={`Remove ${column.title} from the comparison`}
+                            onClick={() =>
+                              setSelection({ mode, ids: ids.filter((id) => id !== column.key) })
+                            }
+                          >
+                            <X size={20} strokeWidth={1.5} aria-hidden="true" />
+                          </button>
                         </div>
-                      )}
-                    </div>
-                  </th>
-                ))}
-                {columns.length < MAX && (
-                  <th scope="col" className="compare-add">
-                    <button
-                      type="button"
-                      className="btn btn-quiet"
-                      onClick={() => setPicking(true)}
-                    >
-                      <Plus size={20} strokeWidth={1.5} aria-hidden="true" />
-                      {mode === 'smokes' ? 'Add a smoke' : 'Add a cigar'}
-                    </button>
-                  </th>
-                )}
-              </tr>
-            </thead>
-            {columns.length > 0 && (
-              <tbody>
-                {section('Scores')}
-                {RUBRIC.map((category) =>
-                  numberRow(
-                    category.label,
-                    columns.map((column) => column.ratings[category.key as RatingKey]),
-                    formatRating,
-                  ),
-                )}
-                {section('Flavors')}
-                {row('All flavors', (column) => flavors(column.tags.all))}
-                {row('First third', (column) => flavors(column.tags.first))}
-                {row('Second third', (column) => flavors(column.tags.second))}
-                {row('Final third', (column) => flavors(column.tags.final))}
-                {section('Strength and body')}
-                {row('Strength', (column) => text(column.strength))}
-                {row('Body', (column) => text(column.body))}
-                {anyThirds && row('Strength by third', (column) => text(column.strengthByThird))}
-                {anyThirds && row('Body by third', (column) => text(column.bodyByThird))}
-                {section('Construction')}
-                {row('Draw', (column) => text(column.draw))}
-                {row('Burn', (column) => text(column.burn))}
-                {row('Ash', (column) => text(column.ash))}
-                {row('Smoke volume', (column) => text(column.smokeVolume))}
-                {row('Relights', (column) => text(column.relights))}
-                {row('Touch-ups', (column) => text(column.touchUps))}
-                {row('Issues', (column) =>
-                  column.issues.length > 0 ? (
-                    column.issues.join(', ')
-                  ) : (
-                    <span className="muted">None noted</span>
-                  ),
-                )}
-                {section('The rest')}
-                {row('Wrapper', (column) => text(column.wrapper))}
-                {row('Size', (column) => text(column.size))}
-                {row('Smoke time', (column) => text(column.time))}
-                {row('Pairing', (column) => text(column.pairing))}
-                {row('Price paid', (column) => text(column.price))}
-              </tbody>
-            )}
-          </table>
-        </div>
+                        {column.score === null ? (
+                          <span className="muted">No score</span>
+                        ) : (
+                          <div className="compare-score">
+                            <ScoreRing shown={column.score} size={84} stroke={4}>
+                              <span className="numeral numeral-md num">{column.score}</span>
+                            </ScoreRing>
+                            <span className="readout-text">
+                              <span
+                                className="verdict verdict-lg"
+                                data-verdict={verdictFor(column.score)}
+                              >
+                                {verdictFor(column.score)}
+                              </span>
+                              {index === scoreBest && (
+                                <span className="ready-line">Highest score</span>
+                              )}
+                            </span>
+                          </div>
+                        )}
+                      </div>
+                    </th>
+                  ))}
+                  {columns.length < MAX && (
+                    <th scope="col" className="compare-add">
+                      <button
+                        type="button"
+                        className="btn btn-quiet"
+                        onClick={() => setPicking(true)}
+                      >
+                        <Plus size={20} strokeWidth={1.5} aria-hidden="true" />
+                        {mode === 'smokes' ? 'Add a smoke' : 'Add a cigar'}
+                      </button>
+                    </th>
+                  )}
+                </tr>
+              </thead>
+              {columns.length > 0 && (
+                <tbody>
+                  {section('Scores')}
+                  {RUBRIC.map((category) =>
+                    numberRow(
+                      category.label,
+                      columns.map((column) => column.ratings[category.key as RatingKey]),
+                      formatRating,
+                    ),
+                  )}
+                  {section('Flavors')}
+                  {row('All flavors', (column) => flavors(column.tags.all))}
+                  {row('First third', (column) => flavors(column.tags.first))}
+                  {row('Second third', (column) => flavors(column.tags.second))}
+                  {row('Final third', (column) => flavors(column.tags.final))}
+                  {section('Strength and body')}
+                  {row('Strength', (column) => text(column.strength))}
+                  {row('Body', (column) => text(column.body))}
+                  {anyThirds && row('Strength by third', (column) => text(column.strengthByThird))}
+                  {anyThirds && row('Body by third', (column) => text(column.bodyByThird))}
+                  {section('Construction')}
+                  {row('Draw', (column) => text(column.draw))}
+                  {row('Burn', (column) => text(column.burn))}
+                  {row('Ash', (column) => text(column.ash))}
+                  {row('Smoke volume', (column) => text(column.smokeVolume))}
+                  {row('Relights', (column) => text(column.relights))}
+                  {row('Touch-ups', (column) => text(column.touchUps))}
+                  {row('Issues', (column) =>
+                    column.issues.length > 0 ? (
+                      column.issues.join(', ')
+                    ) : (
+                      <span className="muted">None noted</span>
+                    ),
+                  )}
+                  {section('The rest')}
+                  {row('Wrapper', (column) => text(column.wrapper))}
+                  {row('Size', (column) => text(column.size))}
+                  {row('Smoke time', (column) => text(column.time))}
+                  {row('Pairing', (column) => text(column.pairing))}
+                  {row('Price paid', (column) => text(column.price))}
+                </tbody>
+              )}
+            </table>
+          </div>
+        </>
       )}
 
       <Sheet

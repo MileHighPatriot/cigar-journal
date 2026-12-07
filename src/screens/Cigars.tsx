@@ -5,7 +5,6 @@ import { CigarForm } from '../components/CigarForm'
 import { EmptyState } from '../components/EmptyState'
 import { LAPTOP, useMediaQuery } from '../components/hooks'
 import { CigarIcon } from '../components/icons'
-import { LabelArt } from '../components/LabelArt'
 import { LoungeBatchForm } from '../components/LoungeBatchForm'
 import { Monogram, WrapperDot } from '../components/Monogram'
 import { ScoreRing } from '../components/ScoreRing'
@@ -156,7 +155,6 @@ export function Cigars({ selectedId }: { selectedId?: string }) {
     <div className={selectedId ? 'journal has-detail' : 'journal'}>
       <section className="journal-list" aria-label="Cigars">
         <header className="hero">
-          <LabelArt compact scene="cigar" />
           <div className="hero-top">
             <h1>Cigars</h1>
             <button type="button" className="btn btn-quiet" onClick={() => setAdding(true)}>
