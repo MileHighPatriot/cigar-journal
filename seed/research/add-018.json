@@ -1,0 +1,610 @@
+[
+ {
+  "brand": "Jalopy",
+  "line": "Jalopy",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/all-cigar-brands/jalopy.html"
+  ],
+  "notes": "The Holt's page describes a budget Connecticut Shade bundle cigar (Dominican filler, mild, Churchill 7 x 50) and never says it is handmade or premium. Not confirmed as a premium handmade line.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Aganorsa Leaf",
+  "line": "JFR 20th Anniversary Maduro Box Pressed",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "San Andrés Maduro",
+  "wrapperCategory": "San Andrés",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Toro",
+    "length": 6.5,
+    "ring": 52
+   },
+   {
+    "name": "Titan",
+    "length": 6,
+    "ring": 60
+   },
+   {
+    "name": "4.75 x 70",
+    "length": 4.75,
+    "ring": 70
+   },
+   {
+    "name": "7 x 70",
+    "length": 7,
+    "ring": 70
+   }
+  ],
+  "flavors": [],
+  "about": "A box-pressed maduro blend made by Aganorsa Leaf to mark 20 years of the JFR brand. It was announced in March 2025 in four sizes.",
+  "released": 2025,
+  "production": "regular",
+  "sources": [
+   "https://cigardojo.com/?p=74979"
+  ],
+  "notes": "Binder and filler are only described as Aganorsa-grown tobaccos. Factory not named on the page. Retailer wrapper origin (Mexico vs Nicaragua) not confirmed from a fetched page. Size names not published there.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Aganorsa Leaf",
+  "line": "JFR Lunatic Habano",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuador Habano",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": "Ecuador",
+  "binder": "Nicaragua",
+  "filler": "Nicaragua",
+  "country": "Nicaragua",
+  "factory": "Aganorsa Leaf, Estelí",
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Short Robusto",
+    "length": 4.75,
+    "ring": 52
+   }
+  ],
+  "flavors": [
+   "nutty",
+   "cashew",
+   "walnut",
+   "coffee bean"
+  ],
+  "about": "The Habano version of the Lunatic extension of the JFR line, made by Aganorsa Leaf. Cigar Aficionado ranked the Short Robusto number 7 in its 2018 Top 25.",
+  "released": 2014,
+  "production": null,
+  "sources": [
+   "https://www.cigaraficionado.com/top25cigar/jfr-lunatic-habano-short-robusto-2018"
+  ],
+  "notes": "Release year 2014 is for the Lunatic line per Cigar Aficionado. Only one size seen. Strength and production status not stated on the page.",
+  "verified": true,
+  "verifyNotes": "Set production to null (page does not state it). Other fields match."
+ },
+ {
+  "brand": "JM's",
+  "line": "Dominican",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Famous Smoke blocked, and no fetched page confirmed a JM's Dominican line page here. The JM's brand has Dominican lines, but this entry is not confirmed from a fetched page.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "JM's",
+  "line": "Nicaraguan",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Not confirmed from a fetched page; the Famous Smoke source was blocked.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Journeys",
+  "line": "Habano",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Could not confirm a line named Journeys Habano on any fetched page; the Famous Smoke source was blocked.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Juan Lopez",
+  "line": "Core",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://atlanticcigar.com/brands/Juan-Lopez.html"
+  ],
+  "notes": "The Atlantic Cigar brand page shows one line, The Replacements (Robusto 5x54, Toro 6x54, Gordo 6x60, Nicaraguan puros), not a line called Core. Could be a separate entry for The Replacements.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Crowned Heads",
+  "line": "Juarez",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": "San Andrés",
+  "wrapperCategory": "San Andrés",
+  "wrapperOrigin": null,
+  "binder": "Ecuador Sumatra",
+  "filler": "Dominican and Nicaraguan long filler",
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "OBS",
+    "length": 4.75,
+    "ring": 52
+   },
+   {
+    "name": "Willy Lee",
+    "length": 6,
+    "ring": 54
+   }
+  ],
+  "flavors": [
+   "coffee bean",
+   "herbs",
+   "nuts",
+   "cocoa",
+   "oak"
+  ],
+  "about": "A small-batch Nicaraguan blend produced for Crowned Heads, the follow-up to the Jericho Hill release.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/all-cigar-brands/juarez.html"
+  ],
+  "notes": "Already in the catalog as Crowned Heads Juarez. Holt's lists two sizes, OBS and Willy Lee. Tasting notes from Holt's. Factory, release year and production status not stated.",
+  "verified": true,
+  "verifyNotes": "Added the two sizes the Holt's page lists. Other fields match."
+ },
+ {
+  "brand": "Kelner",
+  "line": "LE 81",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuadorian Habano",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": "Ecuador",
+  "binder": "Dominican Yamasá",
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Toro Imperial",
+    "length": 7,
+    "ring": 52
+   }
+  ],
+  "flavors": [],
+  "about": "A limited edition made for Hendrik Kelner's 81st birthday, blended by Klaas Kelner as the follow-up to the Kelner LE 80. Production is limited to 2,500 boxes of 10 worldwide.",
+  "released": 2026,
+  "production": "limited",
+  "sources": [
+   "https://www.cigarjournal.com/kelner-cigars-announces-limited-edition-kelner-le-81-to-celebrate-hendrik-kelner-s-81st-birthday/"
+  ],
+  "notes": "Filler is five fillers, not named. The page gives size as 52 x 7, read as 7 inches by ring 52. Announced December 2, 2026. Strength and factory not stated.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "L'Atelier",
+  "line": "Core",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://atlanticcigar.com/latelier/"
+  ],
+  "notes": "The Atlantic Cigar page lists the LAT52, LAT54 and LAT56 sizes (Pete Johnson blend, rolled at My Father factory, Sancti Spiritus wrapper leaf mentioned, medium to full). No line called Core is shown, so this entry is not confirmed; the LAT line may merit its own entry.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Tatuaje",
+  "line": "L'Atelier La Mission by L'atelier",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Mexican San Andrés",
+  "wrapperCategory": "San Andrés",
+  "wrapperOrigin": "Mexico",
+  "binder": "Nicaragua",
+  "filler": "Nicaragua, including Sancti Spiritus tobacco",
+  "country": "Nicaragua",
+  "factory": "My Father Cigars Factory, Estelí",
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "1959",
+    "length": 4.75,
+    "ring": 52
+   },
+   {
+    "name": "1989",
+    "length": 5.625,
+    "ring": 54
+   },
+   {
+    "name": "2009",
+    "length": 6.5,
+    "ring": 56
+   }
+  ],
+  "flavors": [
+   "cocoa",
+   "pepper",
+   "coffee",
+   "leather",
+   "woodiness"
+  ],
+  "about": "A box-pressed Nicaraguan blend with a Mexican San Andrés wrapper, rolled at the My Father factory in three sizes named 1959, 1989 and 2009.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.coronacigar.com/brands/latelier/latelier-la-mission/"
+  ],
+  "notes": "Corona lists it as La Mission by L'Atelier. The size names look like size labels, not release years. Release year not stated.",
+  "verified": true,
+  "verifyNotes": "Removed the unsupported Tatuaje collaboration claim from about. Other fields match."
+ },
+ {
+  "brand": "La Aurora",
+  "line": "Anthony Muñoz 78",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Broadleaf",
+  "wrapperCategory": "Maduro/Broadleaf",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": "Criollo, Corojo, Dominican, Pennsylvania",
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Gran Toro",
+    "length": 6,
+    "ring": 60
+   }
+  ],
+  "flavors": [],
+  "about": "A La Aurora cigar named Anthony Muñoz 78, in a 6 x 60 Gran Toro, previewed in February 2026 with an Ohio launch planned for the end of that month.",
+  "released": 2026,
+  "production": null,
+  "sources": [
+   "https://cigardojo.com/2026/02/la-aurora-previews-anthony-munoz-78-at-gridiron-greats-event-in-san-francisco/"
+  ],
+  "notes": "The article gives the binder as Haban, which looks like a truncation of Habano, so binder is left null. MSRP $18. Strength, factory and limited status not stated. The maker's page returned a 429 error.",
+  "verified": true,
+  "verifyNotes": "Rewrote about to drop an unsupported claim about Anthony Muñoz. Other fields match."
+ },
+ {
+  "brand": "La Flor Dominicana",
+  "line": "Suave Ecuadorian Corojo",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuadorian Corojo",
+  "wrapperCategory": "Corojo",
+  "wrapperOrigin": null,
+  "binder": "San Andrés",
+  "filler": "Dominican",
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Maceo",
+    "length": 5,
+    "ring": 48
+   },
+   {
+    "name": "Maximo",
+    "length": 6,
+    "ring": 54
+   },
+   {
+    "name": "Gobernador",
+    "length": 6.25,
+    "ring": 60
+   }
+  ],
+  "flavors": [],
+  "about": "One of two blends in the reimagined Suave from La Flor Dominicana, first shown at PCA 2025 and shipping to retailers by September 2025.",
+  "released": 2025,
+  "production": null,
+  "sources": [
+   "https://stogiepress.com/cigar-news-la-flor-dominicana-announces-shipping-of-reimagined-suave/"
+  ],
+  "notes": "The article labels this blend Ecuadorian Corojo and does not separately state the wrapper. May overlap the existing Suave entry. Strength, factory and flavors not stated. Size order read as length x ring.",
+  "verified": true,
+  "verifyNotes": "Set production to null (not stated). Other fields match."
+ },
+ {
+  "brand": "La Flor Dominicana",
+  "line": "Suave San Andrés Maduro",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "San Andrés Maduro",
+  "wrapperCategory": "San Andrés",
+  "wrapperOrigin": null,
+  "binder": "Jalapa",
+  "filler": "Dominican",
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Grand Maduro No. 5",
+    "length": 6.25,
+    "ring": 52
+   },
+   {
+    "name": "Grand Maduro No. 6",
+    "length": 5.75,
+    "ring": 54
+   }
+  ],
+  "flavors": [],
+  "about": "The maduro blend of the reimagined 2025 Suave relaunch from La Flor Dominicana.",
+  "released": 2025,
+  "production": null,
+  "sources": [
+   "https://stogiepress.com/cigar-news-la-flor-dominicana-announces-shipping-of-reimagined-suave/"
+  ],
+  "notes": "The article does not state the wrapper itself; San Andrés Maduro is how it names the blend. Likely overlaps the Suave Grand Maduro in the catalog. Size order read as length x ring.",
+  "verified": true,
+  "verifyNotes": "Removed officialName and production (not supported by the page). Other fields match."
+ },
+ {
+  "brand": "La Floridita",
+  "line": "La Floridita",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Not confirmed from a fetched page; the Famous Smoke source was blocked.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "La Galera",
+  "line": "Rough Rider Candela",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Candela",
+  "wrapperCategory": "Candela",
+  "wrapperOrigin": null,
+  "binder": "México",
+  "filler": "Criollo 98, Piloto Cubano, Cameroon",
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 50
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 52
+   },
+   {
+    "name": "Gordo",
+    "length": 6,
+    "ring": 60
+   }
+  ],
+  "flavors": [
+   "creamy",
+   "grassy",
+   "sweet"
+  ],
+  "about": "A candela-wrapped cigar in La Galera's Rough Rider collection, announced in March 2025 in three sizes sold in 25-count boxes.",
+  "released": 2025,
+  "production": null,
+  "sources": [
+   "https://stogiepress.com/cigar-news-la-galera-cigars-introduces-the-rough-rider-collection/"
+  ],
+  "notes": "Flavor words are the maker's description as quoted in the article. Strength, factory and wrapper origin not stated.",
+  "verified": true,
+  "verifyNotes": "Set production to null and rewrote about (PCA claim not on the page). Other fields match."
+ },
+ {
+  "brand": "La Perla Habana",
+  "line": "Black Pearl",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Black Pearl details appeared only in search results; the Cigars International page returned 403 and no other page was fetched, so it is not confirmed.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "La Perla Habana",
+  "line": "Classic",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Sumatra",
+  "wrapperCategory": "Sumatra",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": "Nicaragua, Honduras, Dominican Republic",
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Mild-Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Belicoso",
+    "length": 6.25,
+    "ring": 52
+   },
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 52
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "cedar",
+   "leather",
+   "earth"
+  ],
+  "about": "An everyday blend from La Perla Habana with a Sumatra wrapper and a long filler from three countries.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/all-cigar-brands/la-perla-habana-classic.html"
+  ],
+  "notes": "Binder not listed on the Holt's page. Release year and production status not stated.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ }
+]

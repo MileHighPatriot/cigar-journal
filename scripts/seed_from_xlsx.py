@@ -17,7 +17,7 @@ P = "http://schemas.openxmlformats.org/package/2006/relationships"
 # Fixed so the phone and the laptop seed identical records and a merge never doubles the catalog.
 NAMESPACE = uuid.UUID("6f1d2c1e-5b0a-4f0e-9a51-c16a47b0a001")
 SEED_TIMESTAMP = "2026-10-10T00:00:00.000Z"
-SEED_VERSION = 5
+SEED_VERSION = 6
 
 WRAPPER_CATEGORIES = {
     "Connecticut", "Candela", "Claro", "Natural/Sun Grown", "Cameroon", "Sumatra", "Corojo",
@@ -192,7 +192,12 @@ def load_research(folder):
     for path in sorted(glob.glob(os.path.join(folder, "*.json"))):
         with open(path, encoding="utf-8") as f:
             for entry in json.load(f):
-                found[(entry["brand"].lower(), entry["line"].lower())] = entry
+                key = (entry["brand"].lower(), entry["line"].lower())
+                # A later sweep often meets a cigar already on file and records it as "not
+                # found" (a double). That note must never erase the cigar's own research.
+                if key in found and found[key].get("found") and not entry.get("found"):
+                    continue
+                found[key] = entry
     return found
 
 

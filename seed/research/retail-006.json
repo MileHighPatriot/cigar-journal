@@ -1,0 +1,386 @@
+[
+ {
+  "officialName": null,
+  "wrapperLeaf": "Connecticut shade",
+  "wrapperCategory": "Connecticut",
+  "wrapperOrigin": null,
+  "binder": "Indonesian",
+  "filler": "Dominican",
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Churchill",
+    "length": 7,
+    "ring": 50
+   },
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 50
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "creamy",
+   "toast"
+  ],
+  "about": "A bundle cigar with a Connecticut shade wrapper and Dominican long filler, sold in bundles of 20 and described as handmade in Nicaragua.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://archive.thecigarstore.com/Cigars/Arganese-Cigars.htm",
+   "https://www.cigarplace.biz/all-brands/arganese.html"
+  ],
+  "notes": "Store lists Churchill as Medium and Robusto and Toro as Mild, so no single strength is given. Binder and Nicaragua origin are stated for the Churchill only. Handmade is stated for the Churchill only. Other retailer listing of an Ecuadorian wrapper was not fetched.",
+  "verified": true,
+  "verifyNotes": "Dropped strength (sizes differ between Mild and Medium). Otherwise matches the sources.",
+  "brand": "Arganese",
+  "line": "Connecticut",
+  "found": true
+ },
+ {
+  "officialName": null,
+  "wrapperLeaf": "Nicaraguan Habano",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": "Nicaragua",
+  "binder": null,
+  "filler": "Cuban-seed long filler from Nicaragua",
+  "country": null,
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Churchill",
+    "length": 7,
+    "ring": 48
+   },
+   {
+    "name": "Robusto",
+    "length": 5.5,
+    "ring": 50
+   },
+   {
+    "name": "Torpedo",
+    "length": 6.25,
+    "ring": 52
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "spice",
+   "earth",
+   "leather",
+   "pepper"
+  ],
+  "about": "A bundle cigar with a Nicaraguan Habano wrapper and Cuban-seed long filler, sold in bundles of 20.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://archive.thecigarstore.com/Cigars/Arganese-Cigars.htm",
+   "https://www.cigarplace.biz/all-brands/arganese.html"
+  ],
+  "notes": "Binder not published. Rolling country not stated on the fetched pages (only the wrapper is said to be Nicaraguan). Toro 6x50 comes from a second retailer, which lists name and size only. Medium strength is as listed by the first store.",
+  "verified": true,
+  "verifyNotes": "Set country to null (only the wrapper origin is stated). Otherwise matches the sources.",
+  "brand": "Arganese",
+  "line": "Habano",
+  "found": true
+ },
+ {
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://archive.thecigarstore.com/Cigars/Arganese-Cigars.htm"
+  ],
+  "notes": "Small 3.25 x 34 cheroot of fire-cured American tobacco sold in packs of 60. A cheroot, not a premium handmade line; handmade status not stated.",
+  "verified": false,
+  "verifyNotes": "",
+  "brand": "Arganese",
+  "line": "il Mezzo",
+  "found": false
+ },
+ {
+  "officialName": null,
+  "wrapperLeaf": "Connecticut Broadleaf maduro",
+  "wrapperCategory": "Maduro/Broadleaf",
+  "wrapperOrigin": null,
+  "binder": "Nicaraguan",
+  "filler": "Nicaraguan long filler",
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Churchill",
+    "length": 7,
+    "ring": 50
+   },
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 50
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 50
+   },
+   {
+    "name": "Torpedo",
+    "length": 6.75,
+    "ring": 52
+   }
+  ],
+  "flavors": [
+   "coffee",
+   "cocoa",
+   "espresso",
+   "dark chocolate",
+   "black pepper"
+  ],
+  "about": "A bundle cigar with a Broadleaf maduro wrapper over Nicaraguan long filler, described as handcrafted.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://archive.thecigarstore.com/Cigars/Arganese-Cigars.htm",
+   "https://www.cigarplace.biz/all-brands/arganese.html"
+  ],
+  "notes": "First store lists Toro as 6x52 in its table and 6x50 in its text; the second retailer lists 6x50, so 6x50 is kept. Binder comes from the second retailer only.",
+  "verified": true,
+  "verifyNotes": "Removed the conflicting Toro 6x52 and added flavors the second retailer publishes. Otherwise matches the sources.",
+  "brand": "Arganese",
+  "line": "Maduro",
+  "found": true
+ },
+ {
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Same cigar as catalog line Chateau Fuente.",
+  "verified": false,
+  "verifyNotes": "",
+  "brand": "Arturo Fuente",
+  "line": "A. Fuente Chateau Fuente",
+  "found": false
+ },
+ {
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Retailer wording for the Añejo line; its vitolas are named Añejo Reserva No. X. Duplicates catalog line Añejo.",
+  "verified": false,
+  "verifyNotes": "",
+  "brand": "Arturo Fuente",
+  "line": "Anejo Reserva",
+  "found": false
+ },
+ {
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Same cigar as catalog line Chateau Fuente.",
+  "verified": false,
+  "verifyNotes": "",
+  "brand": "Arturo Fuente",
+  "line": "Chateau Series",
+  "found": false
+ },
+ {
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Same cigar as catalog line Chateau Fuente Sun Grown.",
+  "verified": false,
+  "verifyNotes": "",
+  "brand": "Arturo Fuente",
+  "line": "Chateau Series Sun Grown",
+  "found": false
+ },
+ {
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/all-cigar-brands/arturo-fuente-claro.html"
+  ],
+  "notes": "Candela-wrapped Fuente (Curly Head, 8-5-8 and others sold as Claro) matches catalog line Gran Reserva Candela; not confirmed as a separate blend.",
+  "verified": false,
+  "verifyNotes": "",
+  "brand": "Arturo Fuente",
+  "line": "Claro",
+  "found": false
+ },
+ {
+  "officialName": null,
+  "wrapperLeaf": "Natural",
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": "Dominican Republic",
+  "factory": "J. C. Newman Cigar Company",
+  "strength": "Mild",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Cubanitos",
+    "length": 4.5,
+    "ring": 32
+   }
+  ],
+  "flavors": [
+   "cedar",
+   "light spice"
+  ],
+  "about": "A small handmade Fuente cigar, 4.5 x 32, sold in tins of 100.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.thecigarstore.com/Cigars/Arturo-Fuente-Cigars/Arturo-Fuente-Cubanitos.htm"
+  ],
+  "notes": "Factory is as listed by this one retailer. The store spec says Mild while its text calls it medium-bodied. Binder and filler not published. Other versions (Maduro, Cameroon) not confirmed.",
+  "verified": true,
+  "verifyNotes": "Dropped the Neptune source (page gave no product details). Otherwise matches the store page.",
+  "brand": "Arturo Fuente",
+  "line": "Cubanitos",
+  "found": true
+ },
+ {
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Same cigar as catalog line Rosado Sungrown Magnum R.",
+  "verified": false,
+  "verifyNotes": "",
+  "brand": "Arturo Fuente",
+  "line": "Magnum R",
+  "found": false
+ },
+ {
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Retailer category for It's a Boy / It's a Girl birth cigars, which are packaging of Brevas. Catalog has Brevas Royale. Not a blend of its own.",
+  "verified": false,
+  "verifyNotes": "",
+  "brand": "Arturo Fuente",
+  "line": "New Baby",
+  "found": false
+ }
+]

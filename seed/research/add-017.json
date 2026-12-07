@@ -1,0 +1,601 @@
+[
+ {
+  "brand": "EP Carrillo",
+  "line": "Inch Iron",
+  "officialName": null,
+  "wrapperLeaf": "Pennsylvania broadleaf",
+  "wrapperCategory": "Maduro/Broadleaf",
+  "wrapperOrigin": "United States (Pennsylvania)",
+  "binder": "Mexican San Andres",
+  "filler": "U.S. and Dominican Republic tobaccos, mostly Connecticut and Pennsylvania",
+  "country": "Dominican Republic",
+  "factory": "Casa Carrillo, Santiago",
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "No. 56",
+    "length": 5,
+    "ring": 56
+   },
+   {
+    "name": "No. 60",
+    "length": 5.875,
+    "ring": 60
+   },
+   {
+    "name": "No. 64",
+    "length": 6.125,
+    "ring": 64
+   }
+  ],
+  "flavors": [],
+  "about": "A stronger-blended Inch cigar from Casa Carrillo in Santiago, Dominican Republic. It comes in three sizes in boxes of 24.",
+  "released": 2026,
+  "production": "regular",
+  "sources": [
+   "https://www.cigaraficionado.com/article/stronger-inch-from-casa-carrillo"
+  ],
+  "notes": "Listed twice in this round. Article describes the blend as made for power but gives no strength rating. Article dated Nov 23, 2026 says shipping now.",
+  "verified": true,
+  "verifyNotes": "Matches the sources. Removed the blender's name, which the fetched page did not state.",
+  "found": false
+ },
+ {
+  "brand": "Inferno",
+  "line": "Inferno",
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Famous Smoke pages would not load. Search snippets only describe an Inferno family (Oliva for Famous Smoke, from 2012) with several blends, so this is not a single confirmed line. Not confirmed on a fetched page.",
+  "verified": false,
+  "verifyNotes": "",
+  "found": false
+ },
+ {
+  "brand": "RoMa Craft",
+  "line": "Intemperance Volstead VO 1920",
+  "officialName": null,
+  "wrapperLeaf": "Ecuadorian Sumatra Hybrid",
+  "wrapperCategory": "Sumatra",
+  "wrapperOrigin": "Ecuador",
+  "binder": "Mexican San Andres",
+  "filler": "Dominican Corojo, Nicaraguan",
+  "country": "Nicaragua",
+  "factory": "Fabrica de Tabacos Nica Sueno S.A.",
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Izzy Einstein",
+    "length": 4,
+    "ring": 46
+   },
+   {
+    "name": "Belle Livingstone",
+    "length": 4.5,
+    "ring": 52
+   },
+   {
+    "name": "Bill McCoy",
+    "length": 5,
+    "ring": 50
+   },
+   {
+    "name": "George Remus",
+    "length": 5,
+    "ring": 56
+   },
+   {
+    "name": "Roy Olmstead",
+    "length": 5.5,
+    "ring": 54
+   }
+  ],
+  "flavors": [],
+  "about": "A RoMa Craft Tobac Intemperance blend shown at the 2023 PCA trade show. It has five regular sizes and six limited sizes.",
+  "released": 2023,
+  "production": "regular",
+  "sources": [
+   "https://cigar-coop.com/2023/07/cigar-news-roma-craft-tobac-showcases-intemperance-volstead-vo-1920-at-pca-2023.html"
+  ],
+  "notes": "Strength not stated on the page. Limited sizes (Blind Pig, Senator Volstead, Noble Experiment, Revenuer, Gran Perfecto, Judas Hole) left out of sizes.",
+  "verified": true,
+  "verifyNotes": "Matches the sources. Rewrote about to drop the unsupported theme claim and state the limited size count.",
+  "found": true
+ },
+ {
+  "brand": "RoMa Craft",
+  "line": "Intemperance Whiskey Rebellion 1794",
+  "officialName": null,
+  "wrapperLeaf": "Ecuadorian Habano Ligero",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": "Ecuador",
+  "binder": "Indonesian Besuki",
+  "filler": "Dominican Republic, Nicaragua",
+  "country": "Nicaragua",
+  "factory": "Nica Sueno",
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Hamilton",
+    "length": 4,
+    "ring": 46
+   },
+   {
+    "name": "Jefferson",
+    "length": 4.5,
+    "ring": 50
+   },
+   {
+    "name": "McFarlane",
+    "length": 5,
+    "ring": 50
+   },
+   {
+    "name": "Bradford",
+    "length": 5,
+    "ring": 56
+   },
+   {
+    "name": "Washington",
+    "length": 5.5,
+    "ring": 54
+   }
+  ],
+  "flavors": [
+   "coffee",
+   "earth",
+   "red pepper",
+   "cedar"
+  ],
+  "about": "A RoMa Craft Tobac Intemperance blend that began as a Cigar Dojo edition and is sold as a shop exclusive at Famous Smoke Shop in Easton, Pennsylvania.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://cigar-coop.com/2016/09/cigar-review-roma-craft-tobac-intemperance-whiskey-rebellion-1794-cigar-dojo-edition.html"
+  ],
+  "notes": "Strength is only the reviewer's (medium, then medium to full), so left null. Release year not stated on the page (review dated 2016). The Cigar Dojo 5 x 50 size is retired and left out of sizes. Review calls it a shop exclusive; regular or limited status is unclear.",
+  "verified": true,
+  "verifyNotes": "Set strength, released and production to null (not supported by a maker or retailer). Rewrote about to remove the unsupported tax-protest naming claim.",
+  "found": true
+ },
+ {
+  "brand": "Iron Horse",
+  "line": "Iron Horse",
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Famous Smoke page would not load. Search snippets say a maduro line for Famous Smoke Shop, but no fetched page confirmed it as a premium handmade line.",
+  "verified": false,
+  "verifyNotes": "",
+  "found": false
+ },
+ {
+  "brand": "Isla Del Sol",
+  "line": "Core",
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Atlantic Cigar brand page only describes Isla Del Sol by Drew Estate as an infused value cigar; it names no line called Core. Likely a brand-level listing, not a separate line.",
+  "verified": false,
+  "verifyNotes": "",
+  "found": false
+ },
+ {
+  "brand": "Drew Estate",
+  "line": "Isla Del Sol SunGrown",
+  "officialName": "Isla Del Sol Sun Grown",
+  "wrapperLeaf": "Sun-Grown Sumatra",
+  "wrapperCategory": "Sumatra",
+  "wrapperOrigin": null,
+  "binder": "Indonesia",
+  "filler": "Indonesia, Nicaragua",
+  "country": null,
+  "factory": null,
+  "strength": "Mild",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Breve",
+    "length": 4,
+    "ring": 32
+   },
+   {
+    "name": "Gran Corona",
+    "length": 5,
+    "ring": 44
+   },
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 52
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 52
+   },
+   {
+    "name": "Gordito",
+    "length": 6,
+    "ring": 60
+   },
+   {
+    "name": "Churchill",
+    "length": 7,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "coffee",
+   "sweet"
+  ],
+  "about": "A Drew Estate Isla Del Sol blend wrapped in sun-grown Sumatra.",
+  "released": null,
+  "production": "regular",
+  "sources": [
+   "https://drewestate.com/products/isla-del-sol/isla-del-sol-sun-grown"
+  ],
+  "notes": "Already in the catalog under another name. Drew Estate lists strength as Mellow (mapped to Mild) and an Indonesian binder; retailers in search results list a Nicaraguan binder and filler. Country and factory not stated on the page.",
+  "verified": true,
+  "verifyNotes": "Matches the sources.",
+  "found": false
+ },
+ {
+  "brand": "J. Fuego",
+  "line": "777 Corojo",
+  "officialName": null,
+  "wrapperLeaf": "Nicaraguan Corojo",
+  "wrapperCategory": "Corojo",
+  "wrapperOrigin": "Nicaragua",
+  "binder": "Nicaragua",
+  "filler": "Nicaragua (50/50 corojo and criollo per retailer text)",
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 50
+   }
+  ],
+  "flavors": [],
+  "about": "A J. Fuego Nicaraguan puro blended by Jesus Fuego and hand rolled with a corojo wrapper.",
+  "released": null,
+  "production": "regular",
+  "sources": [
+   "https://atlanticcigar.com/j-fuego-777-corojo-robusto-corojo-12-pack-1",
+   "https://atlanticcigar.com/brands/J.-Fuego-777-Corojo.html"
+  ],
+  "notes": "Only the Robusto 5 x 50 has a published size on the fetched page. Atlantic lists strength as medium to full.",
+  "verified": true,
+  "verifyNotes": "Removed the unsupported claim about sizes sold. Rest matches the sources.",
+  "found": true
+ },
+ {
+  "brand": "J. Fuego",
+  "line": "777 Maduro",
+  "officialName": null,
+  "wrapperLeaf": "Nicaraguan Maduro",
+  "wrapperCategory": "Maduro/Broadleaf",
+  "wrapperOrigin": "Nicaragua",
+  "binder": "Nicaraguan corojo-seed, Jalapa",
+  "filler": "Nicaraguan criollo (Condega) and corojo (Esteli)",
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 50
+   }
+  ],
+  "flavors": [],
+  "about": "A hand rolled, long filler Nicaraguan puro with a maduro wrapper, blended by Jesus Fuego.",
+  "released": null,
+  "production": "regular",
+  "sources": [
+   "https://atlanticcigar.com/j-fuego-777-maduro-robusto",
+   "https://atlanticcigar.com/j-fuego-777-maduro/"
+  ],
+  "notes": "Only Robusto 5 x 50 dimensions published on fetched pages; Toro and Grande also exist.",
+  "verified": true,
+  "verifyNotes": "Matches the sources. Reworded about.",
+  "found": true
+ },
+ {
+  "brand": "J. Fuego",
+  "line": "777 Zero",
+  "officialName": null,
+  "wrapperLeaf": "Ecuadorian Connecticut Shade",
+  "wrapperCategory": "Connecticut",
+  "wrapperOrigin": "Ecuador",
+  "binder": "Nicaraguan Corojo",
+  "filler": "Nicaragua",
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Mild-Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 52
+   }
+  ],
+  "flavors": [],
+  "about": "The mild to medium entry in the J. Fuego 777 range, with an Ecuadorian Connecticut Shade wrapper.",
+  "released": null,
+  "production": "regular",
+  "sources": [
+   "https://www.cigarcentury.com/en/cigars/j-fuego-777-zero-toro",
+   "https://atlanticcigar.com/brands/J.-Fuego-777-Zero.html"
+  ],
+  "notes": "Strength from Atlantic Cigar text (mild to medium); Atlantic lists Grande, Toro and Robusto without dimensions. Cigar Century gives Toro 6 x 52 and the wrapper, binder, filler and country, but its description text was about a different cigar and was not used.",
+  "verified": true,
+  "verifyNotes": "Removed the sizes-sold claim from about. Rest matches the sources.",
+  "found": true
+ },
+ {
+  "brand": "J. Fuego",
+  "line": "Americana",
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "A J. Fuego line that Atlantic Cigar calls a super premium blend and the newest creation of the owner.",
+  "released": null,
+  "production": "regular",
+  "sources": [
+   "https://atlanticcigar.com/brands/J.-Fuego-Americana.html"
+  ],
+  "notes": "Blend and size details not on the fetched Atlantic page. A Cigar Century page text gave a different blend for Americana but sat on an unrelated product page, so it was not used.",
+  "verified": true,
+  "verifyNotes": "Matches the sources. Only the Atlantic brand page text was available.",
+  "found": true
+ },
+ {
+  "brand": "J. Fuego",
+  "line": "Connoisseur",
+  "officialName": null,
+  "wrapperLeaf": "Ecuadorian Sumatra",
+  "wrapperCategory": "Sumatra",
+  "wrapperOrigin": "Ecuador",
+  "binder": "Mexican San Andres",
+  "filler": "50/50 corojo from Nicaragua and Honduras",
+  "country": "Honduras",
+  "factory": null,
+  "strength": "Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Petit Corona",
+    "length": 5,
+    "ring": 44
+   }
+  ],
+  "flavors": [
+   "spice",
+   "wood"
+  ],
+  "about": "A full-bodied J. Fuego blend with an Ecuadorian Sumatra wrapper and tobaccos from four countries.",
+  "released": 2013,
+  "production": "regular",
+  "sources": [
+   "https://atlanticcigar.com/j-fuego-connoisseur-original-packs"
+  ],
+  "notes": "Only the 5 x 44 size is published on the fetched page. Page describes a salty note and rich tobacco flavor.",
+  "verified": true,
+  "verifyNotes": "Added release year 2013 and flavors from the page, reworded about. Rest matches.",
+  "found": true
+ },
+ {
+  "brand": "J. Fuego",
+  "line": "Gran Reserva Corojo #1",
+  "officialName": null,
+  "wrapperLeaf": "Nicaraguan Corojo",
+  "wrapperCategory": "Corojo",
+  "wrapperOrigin": "Nicaragua",
+  "binder": null,
+  "filler": null,
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Petit Corona",
+    "length": 5,
+    "ring": 44
+   }
+  ],
+  "flavors": [],
+  "about": "A J. Fuego Gran Reserva made in Esteli from all Nicaraguan corojo-seed tobacco, with a wrapper aged six years.",
+  "released": null,
+  "production": "regular",
+  "sources": [
+   "https://atlanticcigar.com/j-fuego-gran-reserva-corojo-1-original-packs"
+  ],
+  "notes": "Binder and filler listed only as proprietary.",
+  "verified": true,
+  "verifyNotes": "Removed the unsupported relaunch claim. Rest matches the sources.",
+  "found": true
+ },
+ {
+  "brand": "J. Fuego",
+  "line": "Origen Maduro",
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "The second installment in the J. Fuego Origen line from blender Jesus Fuego.",
+  "released": null,
+  "production": "regular",
+  "sources": [
+   "https://atlanticcigar.com/brands/J.-Fuego-Origen-Maduro.html"
+  ],
+  "notes": "No blend, strength or size details on the fetched page.",
+  "verified": true,
+  "verifyNotes": "Matches the sources (teaser text only).",
+  "found": true
+ },
+ {
+  "brand": "J. Fuego",
+  "line": "Origen Natural",
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "A small batch boutique J. Fuego blend, rated 92 by Cigar Aficionado per Atlantic Cigar.",
+  "released": null,
+  "production": "regular",
+  "sources": [
+   "https://atlanticcigar.com/brands/J.-Fuego-Origen-Natural.html"
+  ],
+  "notes": "No blend or size details on the fetched page. Page showed it out of stock.",
+  "verified": true,
+  "verifyNotes": "Matches the sources (teaser text only).",
+  "found": true
+ },
+ {
+  "brand": "J. Fuego",
+  "line": "Pennsylvania Broadleaf",
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Atlantic Cigar describes an economical bundle cigar made at Jesus Fuego's Esteli factory, but page does not confirm handmade premium status or any blend details. Source: https://atlanticcigar.com/brands/J.-Fuego-Pennsylvania-Broadleaf.html",
+  "verified": false,
+  "verifyNotes": "",
+  "found": false
+ },
+ {
+  "brand": "J. Fuego",
+  "line": "Royal Nicaraguan",
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Atlantic Cigar calls it a wallet-friendly bundle with Robusto and Churchill in Sumatra and Oscuro; no handmade status or blend details confirmed. Source: https://atlanticcigar.com/brands/J.-Fuego-Royal-Nicaraguan.html",
+  "verified": false,
+  "verifyNotes": "",
+  "found": false
+ },
+ {
+  "brand": "J. Fuego",
+  "line": "Sangre de Toro",
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Atlantic Cigar page shows only that it is a Jesus Fuego product; no blend or handmade status confirmed. Source: https://atlanticcigar.com/brands/J.-Fuego-Sangre-de-Toro.html",
+  "verified": false,
+  "verifyNotes": "",
+  "found": false
+ }
+]

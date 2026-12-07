@@ -1,0 +1,456 @@
+[
+ {
+  "brand": "Victor Sinclair",
+  "line": "Vintage Doppel Gordo",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "A 6 x 70 box-pressed size in the Vintage (maduro) line, not a blend of its own. Search summary only; no fetched page shows a separate blend.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Victor Sinclair",
+  "line": "Vintage Select",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Brazilian Maduro",
+  "wrapperCategory": "Maduro/Broadleaf",
+  "wrapperOrigin": "Brazil",
+  "binder": "Dominican (Cuban-seed)",
+  "filler": "Dominican (Cuban-seed)",
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Fat Torpedo",
+    "length": 5.0,
+    "ring": 58
+   }
+  ],
+  "flavors": [],
+  "about": "Victor Sinclair's Vintage Select is a Dominican-made cigar with a Brazilian maduro wrapper. A retailer rates it medium.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.cigarplace.biz/victor-sinclair-fat-torpedo-cigar-sampler.html"
+  ],
+  "notes": "Page is a sampler listing; only the Fat Torpedo size and no flavors are published there. Retailer rating is medium, text says medium-full-bodied.",
+  "verified": true,
+  "verifyNotes": "Added the 5 x 58 Fat Torpedo size from the sampler page. The page also calls the profile medium-full-bodied while rating it medium; kept Medium. Rest matches."
+ },
+ {
+  "brand": "Victor Sinclair Shots",
+  "line": "Victor Sinclair Double Shots",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "No page fetched in this run shows this as a premium handmade line; likely a small-format size or short-filler product. Not confirmed.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Victor Sinclair Shots",
+  "line": "Victor Sinclair Mini Shots",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "No page fetched in this run shows this as a premium handmade line; likely a small-format size. Not confirmed.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Villazon",
+  "line": "Maduro",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Maduro",
+  "wrapperCategory": "Maduro/Broadleaf",
+  "wrapperOrigin": "Honduras",
+  "binder": "Connecticut Broadleaf",
+  "filler": "Colombia, Dominican Republic, Honduras",
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Robusto",
+    "length": 5.0,
+    "ring": 54
+   },
+   {
+    "name": "Belicoso",
+    "length": 6.1,
+    "ring": 54
+   },
+   {
+    "name": "Toro",
+    "length": 6.0,
+    "ring": 54
+   },
+   {
+    "name": "Presidente",
+    "length": 7.2,
+    "ring": 54
+   }
+  ],
+  "flavors": [
+   "earthy",
+   "spice"
+  ],
+  "about": "Villazon Maduro is a handmade cigar with a dark maduro wrapper over a Connecticut Broadleaf binder and a three-country filler.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.buitragocigars.com/villazon-maduro-cigars"
+  ],
+  "notes": "Where it is rolled and strength are not stated on the page. Sold in packs of 20.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Villazon",
+  "line": "Natural",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuadorian Sumatra",
+  "wrapperCategory": "Sumatra",
+  "wrapperOrigin": "Ecuador",
+  "binder": null,
+  "filler": "Honduras, Dominican Republic, Colombia",
+  "country": "Honduras",
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Robusto",
+    "length": 5.0,
+    "ring": 54
+   },
+   {
+    "name": "Belicoso",
+    "length": 6.1,
+    "ring": 54
+   },
+   {
+    "name": "Toro",
+    "length": 6.0,
+    "ring": 54
+   },
+   {
+    "name": "Presidente",
+    "length": 7.2,
+    "ring": 54
+   }
+  ],
+  "flavors": [
+   "cedar",
+   "cream",
+   "black pepper"
+  ],
+  "about": "Villazon Natural is a handmade cigar with an aged Ecuadorian Sumatra wrapper and a Honduran, Dominican and Colombian filler.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.buitragocigars.com/villazon-natural-cigars/"
+  ],
+  "notes": "Page lists Honduras as origin; binder not given (search summaries conflict). Described as medium-bodied by the retailer.",
+  "verified": true,
+  "verifyNotes": "Matches the sources. Page also lists a touch of sweetness among the notes."
+ },
+ {
+  "brand": "Vsop",
+  "line": "Cognac Natural",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Sumatra",
+  "wrapperCategory": "Sumatra",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Toro Gordo",
+    "length": 6.0,
+    "ring": 60
+   },
+   {
+    "name": "Rothschild",
+    "length": 4.0,
+    "ring": 60
+   }
+  ],
+  "flavors": [
+   "cognac",
+   "sweet"
+  ],
+  "about": "VSOP Cognac Natural is a handmade, cognac-infused cigar with a Sumatra wrapper, made in the Dominican Republic.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.buitragocigars.com/vsop-cognac-natural-cigars"
+  ],
+  "notes": "Flavored (infused). Binder, filler and strength not published on the page.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Vsop",
+  "line": "Maduro",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Maduro",
+  "wrapperCategory": "Maduro/Broadleaf",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Gordo",
+    "length": 6.0,
+    "ring": 60
+   },
+   {
+    "name": "Lonsdale",
+    "length": 6.5,
+    "ring": 42
+   },
+   {
+    "name": "Toro",
+    "length": 6.0,
+    "ring": 50
+   },
+   {
+    "name": "Churchill",
+    "length": 7.0,
+    "ring": 50
+   },
+   {
+    "name": "Torpedo",
+    "length": 6.5,
+    "ring": 52
+   }
+  ],
+  "flavors": [],
+  "about": "VSOP Maduro is a hand-rolled Dominican cigar with a maduro wrapper and no added flavoring.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.buitragocigars.com/vsop-maduro"
+  ],
+  "notes": "Binder, filler and strength not published on the page.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Vsop",
+  "line": "Natural",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "No page fetched in this run is dedicated to VSOP Natural (the Buitrago whiskey page only mentions a Natural Toro Gordo).",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Vsop",
+  "line": "Whiskey",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Sumatra",
+  "wrapperCategory": "Sumatra",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Toro Gordo",
+    "length": 6.0,
+    "ring": 60
+   }
+  ],
+  "flavors": [
+   "whiskey",
+   "sweet",
+   "spicy",
+   "earthy",
+   "creamy"
+  ],
+  "about": "VSOP Whiskey is a handmade, whiskey-flavored Dominican cigar with a Sumatra wrapper.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.buitragocigars.com/vsop-whiskey-cigars"
+  ],
+  "notes": "Page lists the Toro Gordo in Maduro and Natural wrapper options. Binder, filler and strength not published.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Warped",
+  "line": "Bits Of Havana Seleccion de Capital",
+  "found": true,
+  "officialName": "Bits of Havana Selección de Capital",
+  "wrapperLeaf": "Dark Mexican San Andrés",
+  "wrapperCategory": "San Andrés",
+  "wrapperOrigin": "Mexico",
+  "binder": "Nicaragua",
+  "filler": "Nicaragua",
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Toro Box Pressed",
+    "length": 6.0,
+    "ring": 52
+   }
+  ],
+  "flavors": [],
+  "about": "A limited edition of Warped's Bits of Havana with a dark Mexican San Andres wrapper over Nicaraguan binder and filler, box-pressed.",
+  "released": 2024,
+  "production": "limited",
+  "sources": [
+   "https://cigardojo.com/2024/07/bits-of-havana-seleccion-de-capital-now-shipping/"
+  ],
+  "notes": "Limited to 500 boxes of 25. Described as full bodied, no formal rating. A search summary named Aganorsa in Esteli as the maker; the fetched page does not state a factory. Could be treated as a variant of the catalog's Bits of Havana.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Warped",
+  "line": "Chogui Dos 77",
+  "found": true,
+  "officialName": "Chogüí Dos 77",
+  "wrapperLeaf": "Sun-grown Corojo Original",
+  "wrapperCategory": "Corojo",
+  "wrapperOrigin": "Dominican Republic",
+  "binder": "Dominican Republic",
+  "filler": "Havano 2020, Havana Vuelta Abajo, Piloto Mejorado, Corojo Original",
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Rogusto Extra",
+    "length": 5.5,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "black pepper",
+   "cayenne",
+   "mesquite",
+   "baking spices",
+   "wood",
+   "root beer"
+  ],
+  "about": "Chogüí Dos 77 is a Dominican handmade line blended by Victor Nicolas, shown here in its Rogusto Extra size with a sun-grown Corojo Original wrapper. The page describes it as a limited production of 1,000 boxes.",
+  "released": null,
+  "production": "limited",
+  "sources": [
+   "https://oxfordcigarcompany.com/chogui-dos-77-rogusto-extra"
+  ],
+  "notes": "Details are for the Rogusto Extra only; search summaries mention an older Havana-seed wrapper in the 5 x 52 Rogusto, so the wrapper varies by release. Release year not stated. It is a Chogüí cigar handled by Warped's maker, so it may belong under its own brand.",
+  "verified": true,
+  "verifyNotes": "Set production to limited (page says 1,000 boxes); expanded about. Rest matches."
+ },
+ {
+  "brand": "Warped",
+  "line": "El Oso Papa",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Duplicates catalog line El Oso (Papa is its 6 x 48 belicoso size; catalog also has El Oso Papa Blue). No page fetched in this run.",
+  "verified": false,
+  "verifyNotes": ""
+ }
+]

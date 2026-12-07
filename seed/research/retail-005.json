@@ -1,0 +1,547 @@
+[
+ {
+  "brand": "Alec Bradley",
+  "line": "Reserve Connecticut",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Connecticut",
+  "wrapperCategory": "Connecticut",
+  "wrapperOrigin": null,
+  "binder": "Honduran",
+  "filler": "Honduran",
+  "country": "Honduras",
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Gordo",
+    "length": 6.0,
+    "ring": 60
+   }
+  ],
+  "flavors": [
+   "toasted cedar",
+   "vanilla"
+  ],
+  "about": "An Alec Bradley line with a Connecticut wrapper, Honduran binder and Honduran long filler, rolled in Honduras.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://cigarfinder.com/product/676850-alec-bradley-reserve-connecticut-box-of-10"
+  ],
+  "notes": "Only one fetched page (retailer aggregator, Gordo 6x60). Not on the maker's site.",
+  "verified": true,
+  "verifyNotes": "Matches the retailer page; rewrote about (page says smooth to medium, strength Medium kept). Maker page not found."
+ },
+ {
+  "brand": "Alec Bradley",
+  "line": "Reserve Nicaraguan",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "No page showing this line could be fetched; Thompson and other store pages refused. Only a search snippet, not a fetched page.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Alec Bradley",
+  "line": "Select Connecticut",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Store pages refused (403) and no other fetched page shows it.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Alec Bradley",
+  "line": "Select Corojo",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Corojo (Cuban-seed)",
+  "wrapperCategory": "Corojo",
+  "wrapperOrigin": null,
+  "binder": "Sumatra",
+  "filler": "Nicaraguan",
+  "country": "Honduras",
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Toro",
+    "length": 6.0,
+    "ring": 52
+   }
+  ],
+  "flavors": [
+   "caramel",
+   "oak",
+   "earth"
+  ],
+  "about": "An Alec Bradley line with a Cuban-seed Corojo wrapper, Sumatra binder and Nicaraguan long filler, rolled in Honduras.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://cigarfinder.com/product/651280-alec-bradley-select-corojo-pack-of-20",
+   "https://buitragocigars.com/alec-bradley-select-corojo-toro-cigars-20ct-pack"
+  ],
+  "notes": "Second page gives the Toro as 5 or 6 inches by 52 (inconsistent); used the first page.",
+  "verified": true,
+  "verifyNotes": "Matches the first source; about reworded to drop value-line wording. Second page not rechecked."
+ },
+ {
+  "brand": "Alec Bradley",
+  "line": "Select Maduro",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Store pages refused (403) and no other fetched page shows it.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Alec Bradley",
+  "line": "Superstition",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Nicaraguan Habano (Nicaraguan Jalapa on the Churchill)",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": "Nicaragua",
+  "binder": "Sumatra (Ecuador Sumatra-seed on most sizes)",
+  "filler": "Nicaragua, Honduras, Dominican Republic",
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "No. 13",
+    "length": 4.5,
+    "ring": 50
+   },
+   {
+    "name": "Robusto",
+    "length": 5.0,
+    "ring": 54
+   },
+   {
+    "name": "Torpedo",
+    "length": 6.125,
+    "ring": 54
+   },
+   {
+    "name": "Churchill",
+    "length": 7.2,
+    "ring": 54
+   }
+  ],
+  "flavors": [
+   "espresso",
+   "leather",
+   "roasted nuts",
+   "spice"
+  ],
+  "about": "An Alec Bradley line with a Nicaraguan Habano wrapper over an Ecuador Sumatra-seed binder and a Nicaraguan, Honduran and Dominican filler, made in the Dominican Republic.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.cigarcentury.com/en/brand/superstition"
+  ],
+  "notes": "Page lists the Churchill with a Jalapa wrapper and Sumatra binder, the others with Habano and Ecuador Sumatra-seed binder; strength Medium, Torpedo Medium to Full. Country on page is Dominican Republic.",
+  "verified": true,
+  "verifyNotes": "Fixed wrapper and binder to the page's per-size specs; strength Medium (Torpedo Medium to Full). Rewrote about."
+ },
+ {
+  "brand": "Alec Bradley",
+  "line": "Tempus",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "The catalog already has Tempus Natural and Tempus Nicaragua; this looks like the original Tempus under a shorter name, but no page was fetched that confirms which. Not added.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Alec Bradley",
+  "line": "Tempus Maduro",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Mexican San Andres",
+  "wrapperCategory": "Maduro/Broadleaf",
+  "wrapperOrigin": "Mexico",
+  "binder": "Honduran",
+  "filler": "Honduran, Nicaraguan",
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [
+   "coffee",
+   "cocoa",
+   "pepper",
+   "cedar",
+   "sweetness"
+  ],
+  "about": "A maduro Alec Bradley Tempus with a Mexican San Andres wrapper, Honduran binder and Honduran and Nicaraguan filler.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://cigarworld.com/cigars/alec-bradley/tempus-maduro"
+  ],
+  "notes": "Sizes on page: Centuria, Magnus, Medius 6, Terra Nova, no dimensions. Strength not published on the fetched page.",
+  "verified": true,
+  "verifyNotes": "Removed strength (page only shows an unrendered body placeholder, not 'full'). Wrapper confirmed; rewrote about."
+ },
+ {
+  "brand": "Alec Bradley",
+  "line": "V2L Black",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Nicaraguan sun-grown ligero maduro",
+  "wrapperCategory": "Maduro/Broadleaf",
+  "wrapperOrigin": "Nicaragua",
+  "binder": "Honduran",
+  "filler": "Honduran",
+  "country": "Honduras",
+  "factory": null,
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [],
+  "flavors": [
+   "earth",
+   "spice",
+   "oak",
+   "pepper"
+  ],
+  "about": "An Alec Bradley cigar with a Nicaraguan sun-grown maduro ligero wrapper, Honduran binder and a Honduran filler of two viso and two ligero leaves from four farms.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://cigarfinder.com/product/675163-alec-bradley-maxx-pack-of-5"
+  ],
+  "notes": "Retailer lists it as V2L Black. URL slug says maxx; possible overlap with catalog MAXX. Toro only, no dimensions.",
+  "verified": true,
+  "verifyNotes": "Matches the source. The page is titled V2L Black but its URL says maxx; the catalog has MAXX, so this may be the same cigar (could not search to confirm)."
+ },
+ {
+  "brand": "All Saints",
+  "line": "Saint Francis",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Same cigar as the catalog's All Saints 'St. Francis'.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "American Viking",
+  "line": "Box-Pressed Rebellion",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuadorian Habano",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": "Ecuador",
+  "binder": "Nicaraguan",
+  "filler": "Nicaraguan, Dominican",
+  "country": null,
+  "factory": null,
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [],
+  "flavors": [
+   "leather",
+   "dark chocolate",
+   "espresso",
+   "cedar",
+   "spice"
+  ],
+  "about": "A box-pressed American Viking blend with a Nicaraguan binder and Nicaraguan and Dominican filler, now listed as discontinued.",
+  "released": null,
+  "production": "discontinued",
+  "sources": [
+   "http://www.hilandscigars.com/shop/discontinued/american-viking-boxed-press-rebellion-discontinued/",
+   "https://cigarczars.com/review/american-viking-cigars.htm"
+  ],
+  "notes": "Wrapper conflict: Hiland's says Ecuadorian Habano, a review calls it a Nicaraguan puro. Hiland's marks it discontinued.",
+  "verified": true,
+  "verifyNotes": "Added Ecuadorian Habano wrapper per the Hiland's page; dropped the 2016 release year (page says only 'estimated'); flavors from the page."
+ },
+ {
+  "brand": "American Viking",
+  "line": "Dama Valada",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuadorian Habano",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": "Ecuador",
+  "binder": "Nicaraguan",
+  "filler": "Nicaraguan, Dominican, Peruvian",
+  "country": null,
+  "factory": null,
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [],
+  "flavors": [
+   "leather",
+   "dark chocolate",
+   "coffee",
+   "cedar",
+   "spice"
+  ],
+  "about": "An American Viking blend with an Ecuadorian Habano wrapper, Nicaraguan binder and Nicaraguan, Dominican and Peruvian filler, first released in October 2015 and now discontinued.",
+  "released": 2015,
+  "production": "discontinued",
+  "sources": [
+   "http://www.hilandscigars.com/shop/discontinued/american-viking-dama-valada-discontinued/"
+  ],
+  "notes": "Single retailer page marks it discontinued. A review could not judge it (tight draw) and gives no blend.",
+  "verified": true,
+  "verifyNotes": "Matches the page; rewrote about to drop the unsupported aging claim."
+ },
+ {
+  "brand": "American Viking",
+  "line": "Liga Zebra",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Mexican San Andres",
+  "wrapperCategory": "San Andrés",
+  "wrapperOrigin": "Mexico",
+  "binder": "Nicaraguan",
+  "filler": "Nicaraguan, Dominican",
+  "country": null,
+  "factory": null,
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [],
+  "flavors": [
+   "dark chocolate",
+   "espresso",
+   "leather",
+   "black pepper",
+   "cedar"
+  ],
+  "about": "A barber-pole American Viking blend with a Mexican San Andres wrapper, Nicaraguan binder and Nicaraguan and Dominican filler, now discontinued.",
+  "released": null,
+  "production": "discontinued",
+  "sources": [
+   "http://www.hilandscigars.com/shop/discontinued/american-viking-liga-zebra-discontinued/",
+   "https://cigarczars.com/review/american-viking-cigars.htm"
+  ],
+  "notes": "A review lists a Honduran wrapper with Dominican and Ecuadorian filler; used the retailer page.",
+  "verified": true,
+  "verifyNotes": "Matches the Hiland's page; rewrote about. Retailer's release date is only an estimate, left null."
+ },
+ {
+  "brand": "American Viking",
+  "line": "Obrigado",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Habano Oscura Luz",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": "Nicaragua",
+  "binder": "Nicaragua",
+  "filler": "Nicaragua",
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Corona",
+    "length": 5.5,
+    "ring": 42
+   }
+  ],
+  "flavors": [
+   "cedar",
+   "nuts",
+   "earth",
+   "raisin"
+  ],
+  "about": "A Nicaraguan puro with a Habano Oscura Luz wrapper, the first blend from American Viking's founders.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://cigarsdaily.com/product/obrigado/"
+  ],
+  "notes": "Wrapper origin taken as Nicaragua because the page calls it a puro.",
+  "verified": true,
+  "verifyNotes": "Matches the Cigars Daily page and review; rewrote about. Wrapper origin Nicaragua inferred from the puro description."
+ },
+ {
+  "brand": "American Viking",
+  "line": "Rico Barato",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [
+   "coffee",
+   "wood",
+   "hay"
+  ],
+  "about": "An American Viking line that a review places in the Cuban Sandwich series, with a Maduro version reviewed.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://cigarczars.com/review/american-viking-cigars.htm"
+  ],
+  "notes": "No blend details published on fetched pages. Flavor notes are the reviewer's for the Maduro.",
+  "verified": true,
+  "verifyNotes": "Only a review was fetched; removed the unsupported Connecticut/economy claim, added the reviewer's flavor notes."
+ },
+ {
+  "brand": "American Viking",
+  "line": "The Filthy Viking",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [
+   "butter",
+   "cedar",
+   "nuts",
+   "earth"
+  ],
+  "about": "An American Viking line described in a review as a Honduran-tobacco blend.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://cigarczars.com/review/american-viking-cigars.htm"
+  ],
+  "notes": "Only a review page was read; wrapper, binder and size not published there.",
+  "verified": true,
+  "verifyNotes": "Matches the review (maker's notes quoted there); blend details not published."
+ },
+ {
+  "brand": "American Viking",
+  "line": "Unkillable",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Nicaraguan Habano Oscuro",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": "Nicaragua (Jalapa Valley)",
+  "binder": "Nicaragua (Esteli)",
+  "filler": "Nicaragua (Ometepe, Condega, Jalapa, Esteli)",
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Robusto",
+    "length": 5.0,
+    "ring": 50
+   },
+   {
+    "name": "Toro",
+    "length": 6.0,
+    "ring": 52
+   }
+  ],
+  "flavors": [
+   "dark chocolate",
+   "cocoa",
+   "leather",
+   "oak"
+  ],
+  "about": "American Viking's first full-strength maduro, announced in January 2026 and positioned above the Box Pressed Rebellion.",
+  "released": 2026,
+  "production": null,
+  "sources": [
+   "https://stogiepress.com/cigar-news-american-viking-cigars-announces-unkillable-a-full-strength-maduro-built-on-resilience/"
+  ],
+  "notes": "Release date announced as January 12, 2026. Factory not stated.",
+  "verified": true,
+  "verifyNotes": "Matches the announcement; removed 'regular' production (not stated). Factory not stated."
+ }
+]

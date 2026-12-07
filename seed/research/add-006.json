@@ -1,0 +1,675 @@
+[
+ {
+  "brand": "Black Prince",
+  "line": "Black Prince",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "No page found that confirms Black Prince as a premium handmade line; the source page returned 403.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Blackbird",
+  "line": "Mockingbird Short Run",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuadorian Corojo",
+  "wrapperCategory": "Corojo",
+  "wrapperOrigin": "Ecuador",
+  "binder": "Brazil",
+  "filler": "Nicaragua, Pennsylvania",
+  "country": null,
+  "factory": "Tabacalera Los Robles",
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 52
+   }
+  ],
+  "flavors": [
+   "cedar",
+   "earth",
+   "pepper",
+   "roasted coffee",
+   "toasted nuts",
+   "leather",
+   "cocoa"
+  ],
+  "about": "A limited edition from Blackbird Cigar Co. marking the company's ten-year anniversary, sold in a single toro size.",
+  "released": 2026,
+  "production": "limited",
+  "sources": [
+   "https://halfwheel.com/blackbird-announces-mockingbird-short-run/481940/",
+   "https://www.neptunecigar.com/cigar/blackbird-mockingbird-short-run"
+  ],
+  "notes": "Shipping date given as Oct 26, 2026. Strength and country not stated in what was read. Blackbird is separate from Black Label Trading Co.",
+  "verified": false,
+  "verifyNotes": "No source could be fetched (halfwheel returned 403; the Neptune page held no product details). Fields left as researched and not checked."
+ },
+ {
+  "brand": "Drew Estate",
+  "line": "Blackened Cigars by Drew Estate S84 Shade to Black",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuadorian Connecticut Shade",
+  "wrapperCategory": "Connecticut",
+  "wrapperOrigin": "Ecuador",
+  "binder": "Connecticut River Broadleaf (USA)",
+  "filler": "Nicaragua, Pennsylvania Green River One Sucker",
+  "country": null,
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Corona",
+    "length": 5,
+    "ring": 43
+   },
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 50
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 52
+   },
+   {
+    "name": "Corona Doble",
+    "length": 7,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "cream",
+   "pepper"
+  ],
+  "about": "A Drew Estate Blackened release with an Ecuadorian Connecticut Shade wrapper, made as a lighter-wrappered companion to the M81.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://drewestate.com/products/blackened/blackened-s84/"
+  ],
+  "notes": "Drew Estate lists Medium body. The maker page does not give a country of manufacture or a release date. Other pages seen in research (Neptune, Cigar Coop) could not be read.",
+  "verified": true,
+  "verifyNotes": "Binder corrected to Connecticut River Broadleaf with no Maduro label; filler detail, four sizes and flavors added from the maker page; country cleared (not on the page); about rewritten; other sources dropped as not fetched."
+ },
+ {
+  "brand": "Drew Estate",
+  "line": "Blackened M81 Cigars by Drew Estate",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Mexican San Andres Maduro",
+  "wrapperCategory": "San Andrés",
+  "wrapperOrigin": "Mexico",
+  "binder": "Connecticut River Broadleaf (USA)",
+  "filler": "Nicaragua, Pennsylvania Green River One Sucker",
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Corona",
+    "length": 5,
+    "ring": 43
+   },
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 50
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 52
+   },
+   {
+    "name": "Corona Doble",
+    "length": 7,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "wood",
+   "toast",
+   "dark chocolate",
+   "black pepper"
+  ],
+  "about": "A Drew Estate Blackened cigar with a Mexican San Andres maduro wrapper over a Connecticut River Broadleaf binder.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://drewestate.com/products/blackened/blackened-m81/",
+   "https://www.cigaraficionado.com/ratings/24486/name/blackened-cigars-m81-by-drew-estate-robusto-robusto"
+  ],
+  "notes": "Drew Estate says Medium to Full body with no separate strength rating; Cigar Aficionado lists Medium-Full. Nicaragua as country comes from Cigar Aficionado.",
+  "verified": true,
+  "verifyNotes": "Binder and filler made specific; strength set to Medium-Full; sizes and flavors added from the maker page; about rewritten; unfetched retailer sources dropped."
+ },
+ {
+  "brand": "Blackstone",
+  "line": "Blackstone",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/all-cigar-brands/blackstone.html"
+  ],
+  "notes": "Machine-made: Holt's calls Blackstone a machine-made cigarillo with a homogenized wrapper.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Blanco",
+  "line": "Liga Exclusiva de Familia Natural",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Nicaraguan",
+  "wrapperCategory": null,
+  "wrapperOrigin": "Nicaragua",
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Torpedo",
+    "length": 6.25,
+    "ring": 54
+   }
+  ],
+  "flavors": [
+   "honey",
+   "spice",
+   "cedar",
+   "earth"
+  ],
+  "about": "The Natural version of the Blanco Liga Exclusiva de Familia, a line introduced in 2012 from Cesar and David Blanco.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://cigarpress.com/reviews/blanco-cigar-company-liga-exclusiva-de-familia-natural/",
+   "https://www.neptunecigar.com/cigar/blanco-liga-exclusiva-de-familia-natural"
+  ],
+  "notes": "Thin: Neptune page itself gave no specs. Wrapper detail from one review listing; sources conflict across variants. Line launched at IPCPR 2012 but the Natural's own year is not confirmed.",
+  "verified": false,
+  "verifyNotes": "No usable source could be fetched (CigarPress returned 403; the Neptune fetch had no product details). Fields left as researched and not checked."
+ },
+ {
+  "brand": "Boardwalk",
+  "line": "Boardwalk",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Brazilian",
+  "wrapperCategory": null,
+  "wrapperOrigin": "Brazil",
+  "binder": null,
+  "filler": "Dominican Republic, Nicaragua",
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 50
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "nuts",
+   "wood",
+   "buttered toast",
+   "earth",
+   "spice"
+  ],
+  "about": "A handmade Dominican Republic cigar with a Brazilian wrapper, sold by Holt's in bundles of 20.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/all-cigar-brands/boardwalk.html"
+  ],
+  "notes": "Single retailer source (Holt's), listed out of stock. Binder not published. Filler is given only as premium Dominican and Nicaraguan tobaccos.",
+  "verified": true,
+  "verifyNotes": "Matches the source; about reworded."
+ },
+ {
+  "brand": "Bocock",
+  "line": "Stadium Series",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.cigaraficionado.com/article/the-best-cigars-of-2025"
+  ],
+  "notes": "Source only names the Stadium Series; it is the same line as the Bocock Brothers entry in this batch, so not added twice.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Bocock Brothers",
+  "line": "Stadium Series",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Honduran maduro",
+  "wrapperCategory": "Maduro/Broadleaf",
+  "wrapperOrigin": "Honduras",
+  "binder": "Nicaragua",
+  "filler": "Honduras, Nicaragua, Paraguay",
+  "country": "Honduras",
+  "factory": "Casa Don Andres",
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 52
+   }
+  ],
+  "flavors": [],
+  "about": "A Bocock Brothers series of commemorative boxes styled after college football stadiums. This Texas A&M Kyle Field edition holds toros made at Casa Don Andres in Danli, Honduras.",
+  "released": 2026,
+  "production": null,
+  "sources": [
+   "https://www.cigaraficionado.com/article/bocock-s-newest-stadium-series-features-one-of-college-football-s-largest-venues"
+  ],
+  "notes": "Cigar Aficionado (article dated Nov 20, 2026) gives a box of 10 and says the series debuted this year with LSU and Missouri boxes. It does not call the release limited. A 2025 Cigar Coop article on Bocock's Texas A&M cigars describes different blends and was not used.",
+  "verified": true,
+  "verifyNotes": "Wrapper, binder, filler, factory, strength and size match; Cigar Coop source dropped because it describes other cigars; about and notes rewritten."
+ },
+ {
+  "brand": "Bombardier",
+  "line": "Bombardier",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.famous-smoke.com/brand-bombardier"
+  ],
+  "notes": "Famous Smoke lists a Nicaraguan, full-strength bundle brand in 6x60 and 7x70, but no source confirms it is handmade. Brand page itself was blocked.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Bona Vita",
+  "line": "Dolce (Sweets)",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.cigarplace.biz/all-brands/villiger-braniff.html"
+  ],
+  "notes": "Braniff appears as a Villiger line made in Switzerland, sold as machine-made cigarillos; not confirmed premium handmade.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Bona Vita",
+  "line": "Maduro",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Brazilian Maduro",
+  "wrapperCategory": "Maduro/Broadleaf",
+  "wrapperOrigin": "Brazil",
+  "binder": "Dominican Republic",
+  "filler": "Dominican Republic",
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Mild-Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Corona",
+    "length": 5.5,
+    "ring": 46
+   }
+  ],
+  "flavors": [
+   "earth",
+   "leather",
+   "dark chocolate"
+  ],
+  "about": "A Bona Vita line with a dark Brazilian maduro wrapper over Dominican binder and filler.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://atlanticcigar.com/brands/Bona-Vita-Maduro.html",
+   "https://atlanticcigar.com/bona-vita-maduro-corona/"
+  ],
+  "notes": "The earlier entry had mixed in Dolce data. The brand page names six sizes but gives dimensions only for the Corona. Atlantic does not say handmade for this line. Retailer-only source.",
+  "verified": true,
+  "verifyNotes": "Replaced Connecticut Shade, Dolce flavors and sizes with the Maduro data from the Maduro pages; sources corrected."
+ },
+ {
+  "brand": "Bona Vita",
+  "line": "Natural",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Connecticut Shade",
+  "wrapperCategory": "Connecticut",
+  "wrapperOrigin": null,
+  "binder": "Dominican Republic",
+  "filler": "Dominican Republic",
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Mild",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Torpedo",
+    "length": 6.5,
+    "ring": 52
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 50
+   },
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 50
+   },
+   {
+    "name": "Gordo",
+    "length": 6,
+    "ring": 60
+   },
+   {
+    "name": "Corona",
+    "length": 5.5,
+    "ring": 46
+   },
+   {
+    "name": "Churchill",
+    "length": 7,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "cedar",
+   "almonds",
+   "vanilla"
+  ],
+  "about": "A mild Bona Vita line with a Connecticut seed wrapper over Dominican binder and filler.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://atlanticcigar.com/brands/Bona-Vita-Natural.html",
+   "https://atlanticcigar.com/bona-vita-natural-torpedo"
+  ],
+  "notes": "Strength and blend are from the Torpedo page; other sizes are named on the brand page and assumed to share the blend. Atlantic does not say handmade for this line. Retailer-only source.",
+  "verified": true,
+  "verifyNotes": "Replaced Brazilian Maduro data (which belongs to the Maduro line) with the Natural data from the Natural pages."
+ },
+ {
+  "brand": "Bottom Shelf",
+  "line": "Bottom Shelf",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/all-cigar-brands/bottom-shelf.html"
+  ],
+  "notes": "The earlier entry used Bona Vita Natural data, which is a different brand. Holt's lists Bottom Shelf as a Churchill bundle with an Indonesian wrapper rolled in the Dominican Republic and does not say it is handmade, so it is not confirmed as premium handmade.",
+  "verified": true,
+  "verifyNotes": "Entry copied another brand's data; reset to not found."
+ },
+ {
+  "brand": "Braniff",
+  "line": "Braniff",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/all-cigar-brands/bottom-shelf.html"
+  ],
+  "notes": "Holt's lists a Churchill bundle with an Indonesian wrapper rolled in the Dominican Republic but does not say handmade.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "J.C. Newman",
+  "line": "Brick House Bricktoberfest 2026",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuadorian Havana Rosado",
+  "wrapperCategory": "Rosado",
+  "wrapperOrigin": "Ecuador",
+  "binder": null,
+  "filler": "Nicaragua",
+  "country": "Nicaragua",
+  "factory": "J.C. Newman PENSA, Esteli",
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Churchill",
+    "length": 7.75,
+    "ring": 48
+   }
+  ],
+  "flavors": [],
+  "about": "The 2026 Bricktoberfest seasonal release from J.C. Newman's Brick House line, a Churchill with a pigtail cap.",
+  "released": 2026,
+  "production": "limited",
+  "sources": [
+   "https://www.coronacigar.com/brands/brick-house/brick-house-bricktoberfest-2026/"
+  ],
+  "notes": "Corona Cigar lists a 10-count box and calls it limited edition. Binder and strength are not published there. The halfwheel page could not be fetched.",
+  "verified": true,
+  "verifyNotes": "Wrapper corrected to Ecuadorian Havana Rosado (Rosado, Ecuador); binder cleared; production set to limited; about rewritten."
+ },
+ {
+  "brand": "J.C. Newman",
+  "line": "Brick House Classic",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuadorian Havana",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": "Ecuador",
+  "binder": "Nicaragua",
+  "filler": "Nicaragua",
+  "country": "Nicaragua",
+  "factory": "J.C. Newman PENSA, Esteli",
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Churchill",
+    "length": 7.25,
+    "ring": 50
+   },
+   {
+    "name": "Corona Larga",
+    "length": 6.25,
+    "ring": 46
+   },
+   {
+    "name": "Mighty Mighty",
+    "length": 6.25,
+    "ring": 60
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 52
+   },
+   {
+    "name": "Short Torp",
+    "length": 5.5,
+    "ring": 52
+   },
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 54
+   },
+   {
+    "name": "Corona",
+    "length": 5,
+    "ring": 42
+   },
+   {
+    "name": "The Teaser",
+    "length": 3.5,
+    "ring": 56
+   },
+   {
+    "name": "The Traveler Aluminum Tube",
+    "length": 6.125,
+    "ring": 48
+   }
+  ],
+  "flavors": [],
+  "about": "The original blend in J.C. Newman's Brick House line, made at PENSA in Nicaragua.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.jcnewman.com/cigar/brick-house/"
+  ],
+  "notes": "The maker page lists the wrapper as Ecuadorian Havana in its specs and mentions Havana Subido in its text. No flavor notes are published there. Other sources were not fetched.",
+  "verified": true,
+  "verifyNotes": "Wrapper shortened to the maker's spec; nine sizes added; about rewritten; unfetched sources dropped."
+ },
+ {
+  "brand": "J.C. Newman",
+  "line": "Brick House Commodore Maduro",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Brazilian Arapiraca maduro",
+  "wrapperCategory": "Maduro/Broadleaf",
+  "wrapperOrigin": "Brazil",
+  "binder": "Nicaragua",
+  "filler": "Nicaragua",
+  "country": "Nicaragua",
+  "factory": "J.C. Newman PENSA, Esteli",
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "The Commodore",
+    "length": 5.5,
+    "ring": 70
+   }
+  ],
+  "flavors": [],
+  "about": "A 5 1/2 x 70 gordo offered only in the Brick House Maduro line, made as a shorter alternative to the Mighty Mighty.",
+  "released": 2026,
+  "production": null,
+  "sources": [
+   "https://halfwheel.com/brick-house-maduro-commodore-ships/475159/",
+   "https://www.cigarjournal.com/?p=76101"
+  ],
+  "notes": "Likely a size of the Brick House Maduro line rather than a separate line. Sources differ on whether it launched at the April 2026 show or shipped in June.",
+  "verified": false,
+  "verifyNotes": "Sources could not be fetched (halfwheel 403; Cigar Journal page had no Brick House content). Corona Cigar's Brick House Maduro size list does not show a Commodore. Fields left as researched and not checked."
+ }
+]

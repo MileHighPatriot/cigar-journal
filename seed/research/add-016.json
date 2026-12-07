@@ -1,0 +1,700 @@
+[
+ {
+  "brand": "Hooten Young",
+  "line": "Ma Deuce",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuadorian Connecticut and San Andres Maduro",
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Torpedo",
+    "length": 6.5,
+    "ring": 60
+   }
+  ],
+  "flavors": [
+   "floral",
+   "white pepper"
+  ],
+  "about": "A torpedo made as a tribute to the M2 Ma Deuce machine gun, rolled in Nicaragua.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.coronacigar.com/brands/hooten-young/ma-deuce/"
+  ],
+  "notes": "Dual wrapper, so no single wrapper category. Binder, filler, factory, release year and production status not published on the page. A search snippet also mentioned a 20-count box and a 4-pack cartridge.",
+  "verified": true,
+  "verifyNotes": "Matches the sources. The wrapper wording on the page is ambiguous, so the category stays null."
+ },
+ {
+  "brand": "Hooten Young",
+  "line": "Operation Gothic Serpent Sumatra",
+  "found": true,
+  "officialName": "Operation Gothic Serpent 30th Anniversary",
+  "wrapperLeaf": "Sumatra",
+  "wrapperCategory": "Sumatra",
+  "wrapperOrigin": null,
+  "binder": "Mexican San Andres",
+  "filler": "Dominican",
+  "country": "Dominican Republic",
+  "factory": "Tabacalera Diaz Cabrera",
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Belicoso",
+    "length": 6.25,
+    "ring": 54
+   }
+  ],
+  "flavors": [],
+  "about": "A belicoso made with Eladio Diaz for the 30th anniversary of the 1993 Operation Gothic Serpent, shown at PCA 2023.",
+  "released": 2023,
+  "production": "regular",
+  "sources": [
+   "https://cigar-coop.com/2023/07/cigar-news-hooten-young-to-launch-operation-gothic-serpent-30th-anniversary-at-2023-pca-trade-show.html",
+   "https://blindmanspuff.com/hooten-young-ships-operation-gothic-serpent-30th-anniversary-cigar-news/"
+  ],
+  "notes": "Sources call it a new regular production cigar. Strength and wrapper country not stated. Likely the same cigar as the Gothic Serpent 30th Anniversary, so may overlap with a catalog entry under that name.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Hooten Young",
+  "line": "Operation Midnight Hammer",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Dark San Andres Maduro",
+  "wrapperCategory": "San Andrés",
+  "wrapperOrigin": null,
+  "binder": "Nicaraguan",
+  "filler": "Nicaraguan",
+  "country": null,
+  "factory": null,
+  "strength": "Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Torpedo",
+    "length": 6,
+    "ring": 60
+   }
+  ],
+  "flavors": [],
+  "about": "A limited-edition torpedo with an unfinished shaggy foot, named for the Operation Midnight Hammer strike.",
+  "released": null,
+  "production": "limited",
+  "sources": [
+   "https://www.cigarandspirits.com/industry-news/hooten-young-launches-operation-midnight-hammer"
+  ],
+  "notes": "Full is the article's own description (full-bodied), not a formal rating. Release year, country and factory not stated on the page. Presale began July 1.",
+  "verified": true,
+  "verifyNotes": "Removed wrapper origin Mexico and release year 2025, which the fetched page does not state. Rewrote about."
+ },
+ {
+  "brand": "Hooten Young",
+  "line": "Operation Neptune Spear",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Brazilian Mata Fina",
+  "wrapperCategory": "Mata Fina",
+  "wrapperOrigin": "Brazil",
+  "binder": "Ecuadorian Habano",
+  "filler": "Nicaraguan (Esteli, Condega, Jalapa)",
+  "country": "Nicaragua",
+  "factory": "Cordoba & Morales",
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "leather",
+   "earth",
+   "bread",
+   "espresso beans"
+  ],
+  "about": "A toro honoring the 2011 Navy SEAL raid, launched at PCA 2023 and made in Nicaragua.",
+  "released": 2023,
+  "production": null,
+  "sources": [
+   "https://cigar-coop.com/2023/06/cigar-news-hooten-young-to-launch-operation-neptune-spear-at-pca-2023.html",
+   "https://stogiepress.com/cigar-news-hooten-young-announces-the-operator-and-operation-neptune-spear/"
+  ],
+  "notes": "Release date September 1, 2023. Limited or regular not stated. Stogie Press rates it medium-to-full.",
+  "verified": true,
+  "verifyNotes": "Added strength Medium-Full and flavors from the Stogie Press page. Removed the unfetched Corona listing remark."
+ },
+ {
+  "brand": "Hooten Young",
+  "line": "Operation Overlord",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuadorian Connecticut",
+  "wrapperCategory": "Connecticut",
+  "wrapperOrigin": "Ecuador",
+  "binder": null,
+  "filler": "Nicaraguan, aged two years",
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Mild-Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Churchill",
+    "length": 7,
+    "ring": 48
+   }
+  ],
+  "flavors": [],
+  "about": "A limited-edition Churchill named for the D-Day operation, rolled in Nicaragua.",
+  "released": null,
+  "production": "limited",
+  "sources": [
+   "https://lmcigars.com/product/hooten-young-overlord-churchill"
+  ],
+  "notes": "Retailer describes strength as smooth to medium, mapped to Mild-Medium. Binder, factory and release year not published on the page.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Hooten Young",
+  "line": "Operator",
+  "found": true,
+  "officialName": "The Operator",
+  "wrapperLeaf": "African Cameroon",
+  "wrapperCategory": "Cameroon",
+  "wrapperOrigin": "Cameroon",
+  "binder": "Ecuadorian Habano",
+  "filler": null,
+  "country": "Nicaragua",
+  "factory": "Cordoba & Morales",
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Toro",
+    "length": 6.5,
+    "ring": 54
+   }
+  ],
+  "flavors": [
+   "sweetness",
+   "toasty nuts",
+   "baking spice",
+   "cocoa",
+   "pepper"
+  ],
+  "about": "A toro tribute to U.S. Special Operations professionals, announced at PCA 2023 and rolled at Cordoba & Morales.",
+  "released": 2023,
+  "production": null,
+  "sources": [
+   "https://stogiepress.com/cigar-news-hooten-young-announces-the-operator-and-operation-neptune-spear/"
+  ],
+  "notes": "Filler listed only as classified. Limited or regular not stated. MSRP $25, release date August 5, 2023.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Hooten Young",
+  "line": "Paladin Series",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuadorian Habano Claro",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": "Ecuador",
+  "binder": "Nicaraguan",
+  "filler": "Nicaraguan",
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 52
+   }
+  ],
+  "flavors": [],
+  "about": "A Hooten Young line rolled in Nicaragua with an Ecuadorian Habano Claro wrapper. A Paladin Connecticut was announced in May 2025 as the second installment.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://lmcigars.com/product/hooten-young-paladin-series-toro",
+   "https://cigar-coop.com/tag/paladin-connecticut"
+  ],
+  "notes": "Factory, release year and production status not published on the fetched pages. Toro listed at 6 x 52.",
+  "verified": true,
+  "verifyNotes": "Removed release year 2022 and the flavors, which no fetched page supports (the retailer page lists it as unflavored). Removed the factory claim. Rewrote about."
+ },
+ {
+  "brand": "Hooten Young",
+  "line": "Right To Bear Arms",
+  "found": true,
+  "officialName": "Right to Bear Arms (RTBA)",
+  "wrapperLeaf": "Ecuadorian Habano",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": "Ecuador",
+  "binder": "Nicaraguan",
+  "filler": "Nicaraguan",
+  "country": null,
+  "factory": null,
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 52
+   }
+  ],
+  "flavors": [
+   "floral",
+   "honey",
+   "dark chocolate",
+   "baking spice"
+  ],
+  "about": "A Habano-wrapped toro released in May 2025 in a run of 5,000 cigars.",
+  "released": 2025,
+  "production": null,
+  "sources": [
+   "https://kohnhed.com/?p=41621"
+  ],
+  "notes": "Manufacturer lists strength as medium/full; the reviewer found it medium. Factory and country not stated. The 5,000 count suggests a small run but the page does not call it limited.",
+  "verified": true,
+  "verifyNotes": "Removed the NRA partnership claim and the limited label, which the page does not state. Rewrote about."
+ },
+ {
+  "brand": "Hoyo de Monterrey",
+  "line": "Excalibur 1066",
+  "found": false,
+  "officialName": "Excalibur 1066",
+  "wrapperLeaf": "Cameroon, Colorado Maduro color",
+  "wrapperCategory": "Cameroon",
+  "wrapperOrigin": "Cameroon",
+  "binder": "USA Connecticut Broadleaf",
+  "filler": "Honduran, Nicaraguan, Piloto Cubano",
+  "country": "Honduras",
+  "factory": "General Cigars/ST Group",
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Lancelot",
+    "length": 7.25,
+    "ring": 54
+   }
+  ],
+  "flavors": [
+   "sweet",
+   "spice",
+   "pepper",
+   "leather"
+  ],
+  "about": "A General Cigar line named for the Battle of Hastings and King Arthur's sword, chosen from two sample blends.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.neptunecigar.com/cigar/excalibur-1066"
+  ],
+  "notes": "Listed twice in this round. Neptune lists it under Excalibur; a search result showed Dominican filler on some retailer pages. Release year and production status not published.",
+  "verified": true,
+  "verifyNotes": "Matches the sources. Neptune names the maker as General Cigars/ST Group."
+ },
+ {
+  "brand": "Hoyo de Monterrey",
+  "line": "Excalibur 1066 Maduro",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": "USA Connecticut Broadleaf (Maduro)",
+  "wrapperCategory": "Maduro/Broadleaf",
+  "wrapperOrigin": "USA",
+  "binder": "USA Connecticut Broadleaf",
+  "filler": "Honduran, Nicaraguan, Piloto Cubano",
+  "country": "Honduras",
+  "factory": "General Cigars/ST Group",
+  "strength": "Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Dark Knight I",
+    "length": 5.75,
+    "ring": 54
+   }
+  ],
+  "flavors": [
+   "coffee",
+   "pepper",
+   "sweet",
+   "spice"
+  ],
+  "about": "The maduro-wrapped counterpart in the Excalibur 1066 family from General Cigar.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.neptunecigar.com/cigar/excalibur-1066-maduro"
+  ],
+  "notes": "Listed twice in this round. Flavors are reviewer descriptors on Neptune. Release year and production status not published.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "HVC",
+  "line": "Cerro Natural",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Colorado Corojo 99",
+  "wrapperCategory": "Corojo",
+  "wrapperOrigin": null,
+  "binder": "Nicaragua",
+  "filler": "Nicaragua",
+  "country": "Nicaragua",
+  "factory": "Tabacos Valle de Jalapa S.A.",
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Sabrositos",
+    "length": 4.5,
+    "ring": 46
+   },
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 50
+   },
+   {
+    "name": "Robusto Gordo",
+    "length": 5.5,
+    "ring": 58
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 54
+   }
+  ],
+  "flavors": [
+   "spice",
+   "sweet",
+   "pepper",
+   "earth",
+   "leather",
+   "chocolate",
+   "cedar"
+  ],
+  "about": "HVC's Corojo-wrapped Nicaraguan puro, named for the Havana neighborhood where founder Reinier Lorenzo grew up. All tobaccos are aged three years.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.neptunecigar.com/cigar/hvc-cerro-natural"
+  ],
+  "notes": "Wrapper country not stated on the page. Corojo year (98 vs 99) differs across retailer search results.",
+  "verified": true,
+  "verifyNotes": "Wrapper leaf changed to Colorado Corojo 99 as published."
+ },
+ {
+  "brand": "HVC",
+  "line": "Edicion Especial 2018",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Nicaraguan Corojo '99",
+  "wrapperCategory": "Corojo",
+  "wrapperOrigin": "Nicaragua",
+  "binder": "Nicaraguan",
+  "filler": "Nicaraguan, aged four years",
+  "country": "Nicaragua",
+  "factory": "Tabacos Valle de Jalapa S.A.",
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Toro Gordo",
+    "length": 6,
+    "ring": 56
+   }
+  ],
+  "flavors": [
+   "pepper",
+   "chocolate",
+   "earth",
+   "creamy"
+  ],
+  "about": "HVC's 2018 special edition, a single toro gordo rolled in Nicaragua and described as a limited release.",
+  "released": 2018,
+  "production": "limited",
+  "sources": [
+   "https://www.neptunecigar.com/cigar/hvc-edicion-especial-2018"
+  ],
+  "notes": "Page says it is a limited release that may not return.",
+  "verified": true,
+  "verifyNotes": "Wrapper leaf corrected to Nicaraguan Corojo 99 (maduro color not stated). Removed the unsupported 2015 remark from about."
+ },
+ {
+  "brand": "Illusione",
+  "line": "CT",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuadorian Connecticut Shade",
+  "wrapperCategory": "Connecticut",
+  "wrapperOrigin": "Ecuador",
+  "binder": "Nicaragua",
+  "filler": "Nicaragua",
+  "country": "Nicaragua",
+  "factory": "Aganorsa",
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Rothchilde CT",
+    "length": 4.5,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "leather",
+   "coffee",
+   "cedar",
+   "cinnamon"
+  ],
+  "about": "A Connecticut-wrapped Nicaraguan puro from Illusione, rolled by Aganorsa.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.neptunecigar.com/cigar/illusione-ct"
+  ],
+  "notes": "Page text calls it medium-full bodied while listing Medium strength. Release year not published.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Illusione",
+  "line": "Maduro",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Mexican San Andres Maduro",
+  "wrapperCategory": "San Andrés",
+  "wrapperOrigin": "Mexico",
+  "binder": "Nicaragua",
+  "filler": "Nicaragua",
+  "country": "Nicaragua",
+  "factory": "Aganorsa",
+  "strength": "Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Corona Gorda",
+    "length": 5.625,
+    "ring": 46
+   },
+   {
+    "name": "Toro Gordo",
+    "length": 6,
+    "ring": 56
+   }
+  ],
+  "flavors": [
+   "spice",
+   "chocolate",
+   "earth",
+   "sweet",
+   "pepper",
+   "coffee",
+   "creamy"
+  ],
+  "about": "Illusione's San Andres maduro-wrapped Nicaraguan puro, rolled by Aganorsa.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.neptunecigar.com/cigar/illusione-maduro"
+  ],
+  "notes": "Strength listed Full while the description says medium to full.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Illusione",
+  "line": "OneOff Black and Tan",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Nicaraguan, Colorado color",
+  "wrapperCategory": "Colorado",
+  "wrapperOrigin": "Nicaragua",
+  "binder": "Nicaragua",
+  "filler": "Nicaragua",
+  "country": "Nicaragua",
+  "factory": "Aganorsa",
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 52
+   }
+  ],
+  "flavors": [
+   "woody",
+   "pepper",
+   "cedar",
+   "light spice"
+  ],
+  "about": "A single-size Illusione toro, rolled by Aganorsa.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.neptunecigar.com/cigar/illusione-oneoff-black-and-tan"
+  ],
+  "notes": "Flavors come from reviewer comments. The page has no official description. Release year and production status not published.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Illusione",
+  "line": "Original Documents Corojo",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Nicaraguan, Colorado Maduro color",
+  "wrapperCategory": null,
+  "wrapperOrigin": "Nicaragua",
+  "binder": "Nicaragua",
+  "filler": "Nicaragua",
+  "country": null,
+  "factory": "Aganorsa",
+  "strength": "Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "2 Belicoso",
+    "length": 5.25,
+    "ring": 52
+   },
+   {
+    "name": "Corona",
+    "length": 5.125,
+    "ring": 42
+   },
+   {
+    "name": "Corona Gorda",
+    "length": 5.625,
+    "ring": 46
+   },
+   {
+    "name": "Gordo",
+    "length": 6,
+    "ring": 56
+   },
+   {
+    "name": "Lonsdale",
+    "length": 6.25,
+    "ring": 44
+   },
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 52
+   }
+  ],
+  "flavors": [
+   "leather",
+   "black cherry",
+   "earth",
+   "floral sweetness"
+  ],
+  "about": "A small-batch Illusione line introduced in 2007, made with only Nicaraguan tobaccos.",
+  "released": 2007,
+  "production": null,
+  "sources": [
+   "https://www.neptunecigar.com/cigar/illusione-original-documents-corojo"
+  ],
+  "notes": "Page lists Made in Honduras, which conflicts with the Nicaraguan tobacco and Aganorsa factory, so country is left null. Wrapper leaf not named beyond Nicaraguan, so category left null.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Immortal",
+  "line": "Immortal",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Habano",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": null,
+  "binder": "Nicaraguan",
+  "filler": "Nicaraguan long filler, all ligero",
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Churchill",
+    "length": 7,
+    "ring": 50
+   },
+   {
+    "name": "Magnum",
+    "length": 6,
+    "ring": 60
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 52
+   },
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 54
+   }
+  ],
+  "flavors": [],
+  "about": "A Famous Smoke Shop exclusive made with Plasencia Cigars, described as a small-batch cigar.",
+  "released": 2015,
+  "production": null,
+  "sources": [
+   "https://stogiepress.com/press-release-famous-smoke-shop-announces-the-release-of-their-newest-exclusive-cigar-immortal/"
+  ],
+  "notes": "Strength is the press release's description (full strength). Factory not named. Release year from the July 2015 post date.",
+  "verified": true,
+  "verifyNotes": "Added country Nicaragua from the press release. Rewrote about."
+ },
+ {
+  "brand": "Immortal",
+  "line": "Immortal Black",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Nicaraguan Habano (Maduro)",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": "Nicaragua",
+  "binder": "Nicaraguan",
+  "filler": "Nicaraguan long filler",
+  "country": null,
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "The maduro follow-up to Immortal, made with Plasencia, with a richer and slightly sweeter profile.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.cigarworld.com/news/plasencia-cigars-immortal-product-overview"
+  ],
+  "notes": "Strength is the article's description (medium-bodied). Sizes, factory and exact release not published on the page. The article is dated around April 2024 by its URL.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ }
+]

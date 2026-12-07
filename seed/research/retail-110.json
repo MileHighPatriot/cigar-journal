@@ -1,0 +1,414 @@
+[
+ {
+  "brand": "Gurkha",
+  "line": "Master Class",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "No fetched page shows a Gurkha Master Class. A retailer page with a master-class address turned out to be Class Regent, which is covered by the Regent entry.",
+  "verified": true,
+  "verifyNotes": "A cigarfinder page for 'master class' shows Class Regent, covered by the Regent entry. Left as not found."
+ },
+ {
+  "brand": "Gurkha",
+  "line": "Park Avenue",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuadorian Connecticut",
+  "wrapperCategory": "Connecticut",
+  "wrapperOrigin": "Ecuador",
+  "binder": "Dominican",
+  "filler": "Dominican",
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Mild-Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Churchill",
+    "length": 7.0,
+    "ring": 48
+   }
+  ],
+  "flavors": [
+   "nuts",
+   "pepper",
+   "cream"
+  ],
+  "about": "A Connecticut-wrapped Gurkha line sold in a Churchill size. A retailer lists it as smooth and medium-bodied.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://cigarfinder.com/product/652819-gurkha-park-avenue-box-of-20"
+  ],
+  "notes": "Page says smooth to medium-bodied (read as Mild-Medium). Specs list Nicaragua as country while the text says filler is from the Dominican Republic.",
+  "verified": true,
+  "verifyNotes": "Matches the cigarfinder page; filler text trimmed to Dominican, notes reworded."
+ },
+ {
+  "brand": "Gurkha",
+  "line": "Park Avenue Habano",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuadorian Habano",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": "Ecuador",
+  "binder": null,
+  "filler": null,
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Churchill",
+    "length": 7.0,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "spice",
+   "pepper",
+   "cedar"
+  ],
+  "about": "Habano-wrapped addition to the Gurkha Park Avenue line, rated medium.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://cigarfinder.com/product/652809-gurkha-park-avenue-habano-box-of-20"
+  ],
+  "notes": "Binder not published. Filler only said to be the same blend as other Park Avenue cigars. Other sizes not confirmed on a fetched page.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Gurkha",
+  "line": "Park Avenue Maduro",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Habano Maduro",
+  "wrapperCategory": "Maduro/Broadleaf",
+  "wrapperOrigin": "Nicaragua (Jalapa)",
+  "binder": null,
+  "filler": null,
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Torpedo",
+    "length": 6.2,
+    "ring": 52
+   }
+  ],
+  "flavors": [
+   "smoky",
+   "sweet"
+  ],
+  "about": "Maduro-wrapped version of the Gurkha Park Avenue line with a Jalapa-grown wrapper.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://cigarfinder.com/product/652811-gurkha-park-avenue-maduro-box-of-20"
+  ],
+  "notes": "Binder and filler origins not published. Only the torpedo was seen on a fetched page.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Gurkha",
+  "line": "Red Witch",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuadorian Rosado",
+  "wrapperCategory": "Rosado",
+  "wrapperOrigin": "Ecuador",
+  "binder": "Dominican",
+  "filler": "Dominican",
+  "country": null,
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Toro",
+    "length": 6.0,
+    "ring": 54
+   }
+  ],
+  "flavors": [
+   "white pepper",
+   "spice"
+  ],
+  "about": "A Gurkha cigar from the East India Trading Co. with an Ecuadorian rosado wrapper, reviewed in 2012 as a recent release.",
+  "released": 2012,
+  "production": null,
+  "sources": [
+   "https://cigardojo.com/2012/08/red-witch-cigar-review/"
+  ],
+  "notes": "Review lists binder and filler as Dominican but also says they come from Jalapa, Nicaragua, so sources conflict. Review does not state country or factory. Strength comes from a Medium Bodied tag. Release year is from the 2012 review of a recent release.",
+  "verified": true,
+  "verifyNotes": "Removed discontinued status (not on the fetched page). Rewrote about and notes."
+ },
+ {
+  "brand": "Gurkha",
+  "line": "Regent",
+  "found": false,
+  "officialName": "Class Regent",
+  "wrapperLeaf": "Honduran Habano 2000",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": "Honduras",
+  "binder": "Nicaraguan, Indonesian",
+  "filler": "Dominican, Nicaraguan",
+  "country": "Honduras",
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Churchill",
+    "length": 7.25,
+    "ring": 52
+   }
+  ],
+  "flavors": [
+   "earth",
+   "cherry",
+   "cinnamon",
+   "chocolate",
+   "cedar",
+   "leather"
+  ],
+  "about": "Gurkha Class Regent is a re-blended version of the earlier Gurkha Regent, rated medium in strength.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.cigarplace.biz/all-brands/gurkha-cigars/gurkha-class-regent.html",
+   "https://cigarfinder.com/product/673857-gurkha-master-class-box-of-16"
+  ],
+  "notes": "Already on file as Gurkha Class Regent. Class Regent pages differ: one lists Indonesian binder and Dominican filler only, the other Nicaraguan and Indonesian binder with Dominican and Nicaraguan filler. Churchill (7.25 x 52) and a box-pressed torpedo (no dimensions) are sold.",
+  "verified": true,
+  "verifyNotes": "Reworded about and notes; fields match the two fetched pages."
+ },
+ {
+  "brand": "Gurkha",
+  "line": "Sherpa Black",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Connecticut",
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": "Connecticut Broadleaf",
+  "filler": "Dominican, Honduran, Nicaraguan",
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [],
+  "flavors": [
+   "dark chocolate",
+   "spice"
+  ],
+  "about": "Gurkha Sherpa blend with a Connecticut Broadleaf binder, rated medium to full.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://cigarfinder.com/product/675349-gurkha-sherpa-black-toro-pack-of-25"
+  ],
+  "notes": "Page is inconsistent: wrapper spec says Connecticut but the text calls it a dark maduro, and the copy mentions Sherpa Maduro. Toro shape listed with no length or ring gauge. Wrapper origin not published.",
+  "verified": true,
+  "verifyNotes": "Removed wrapper origin, wrapper category and Toro size (no dimensions on page); wrapper set to Connecticut as listed."
+ },
+ {
+  "brand": "Gurkha",
+  "line": "Sherpa Orange",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Dark Nicaraguan Habano",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": "Nicaragua",
+  "binder": null,
+  "filler": null,
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Robusto",
+    "length": 5.0,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "leather",
+   "earth",
+   "black espresso"
+  ],
+  "about": "Medium-strength Sherpa blend with a dark Nicaraguan Habano wrapper and Cuban-seed long-leaf tobaccos from Esteli and the Cibao Valley.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://cigarfinder.com/product/652843-gurkha-sherpa-orange-pack-of-25"
+  ],
+  "notes": "Binder not published. Page says made in Esteli.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Gurkha",
+  "line": "Status",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Connecticut shade",
+  "wrapperCategory": "Connecticut",
+  "wrapperOrigin": null,
+  "binder": "Dominican",
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": "Mild-Medium",
+  "body": null,
+  "sizes": [],
+  "flavors": [
+   "sugar",
+   "cream",
+   "cedar"
+  ],
+  "about": "Mild-medium Gurkha line with a Connecticut shade wrapper and an extra-fermented Dominican binder. A maduro version uses a Connecticut Broadleaf wrapper.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.cigarscity.com/collections/status"
+  ],
+  "notes": "Collection page lists no products or sizes. Filler is only described as long-filler. Country not stated.",
+  "verified": true,
+  "verifyNotes": "Removed Dominican from filler (page says only long-filler)."
+ },
+ {
+  "brand": "Gurkha",
+  "line": "Warpig",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Nicaraguan Maduro",
+  "wrapperCategory": "Maduro/Broadleaf",
+  "wrapperOrigin": "Nicaragua",
+  "binder": null,
+  "filler": "Nicaraguan, Costa Rican",
+  "country": null,
+  "factory": null,
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Robusto",
+    "length": 5.0,
+    "ring": 54
+   }
+  ],
+  "flavors": [
+   "mocha",
+   "leather",
+   "cream",
+   "black pepper",
+   "mesquite",
+   "cinnamon"
+  ],
+  "about": "Thick-ring Gurkha robusto with a dark maduro wrapper and double bands.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.cigarplace.biz/all-brands/gurkha-cigars/gurkha-warpig.html",
+   "https://www.cigarplace.biz/gurkha-warpig-robusto.html"
+  ],
+  "notes": "Binder not published on the fetched page. Only the 5 x 54 robusto is listed. Country of manufacture not stated.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Gurkha",
+  "line": "Widow Maker",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Connecticut Broadleaf, aged 10 years",
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": "Cameroon, aged 8 years",
+  "filler": "Dominican long-filler, aged 8 years",
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Gordo",
+    "length": 6.0,
+    "ring": 60
+   }
+  ],
+  "flavors": [
+   "oak",
+   "peanut"
+  ],
+  "about": "Gurkha line built on aged tobaccos, with a 10-year aged Broadleaf wrapper, Cameroon binder and Dominican filler, rated medium to full.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://cigarfinder.com/product/677356-gurkha-widow-maker-pack-of-5"
+  ],
+  "notes": "Page is for the XO Natural variant, listing the wrapper as Connecticut (10-year aged Broadleaf). Other variants not fetched.",
+  "verified": true,
+  "verifyNotes": "Cleared wrapper origin and category (not stated), renamed size to Gordo as listed."
+ },
+ {
+  "brand": "Gurkha",
+  "line": "Yakuza",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuadorian Habano ligero",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": "Ecuador",
+  "binder": "Nicaraguan",
+  "filler": "Nicaraguan, Honduran",
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Toro",
+    "length": 6.0,
+    "ring": 54
+   }
+  ],
+  "flavors": [
+   "toast",
+   "espresso",
+   "pepper"
+  ],
+  "about": "Full-strength Gurkha cigar with an Ecuadorian Habano ligero wrapper.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://cigarfinder.com/product/677337-gurkha-yakuza-pack-of-5"
+  ],
+  "notes": "",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ }
+]

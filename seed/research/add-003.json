@@ -1,0 +1,846 @@
+[
+ {
+  "brand": "Amendola",
+  "line": "Signature Series",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": "Nicaragua",
+  "factory": "San Lotano",
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Cannoli Green Sumatra",
+    "length": 5.5,
+    "ring": 42
+   },
+   {
+    "name": "Speciale Toro",
+    "length": 6,
+    "ring": 54
+   }
+  ],
+  "flavors": [],
+  "about": "Amendola Signature Series is a handmade line sold by Atlantic Cigar in at least two formats, a 5.5 x 42 Cannoli and a 6 x 54 Speciale Toro.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://atlanticcigar.com/amendola-signature-series/"
+  ],
+  "notes": "Atlantic page names the Speciale as made at the San Lotano factory in Esteli, Nicaragua; wrapper, binder, filler and strength not published there. The Cannoli Green Sumatra name hints at a Sumatra wrapper but the page does not state it. A web search snippet suggested another source names La Zona as the factory (not fetched). Sizes read as length x ring; page does not label them.",
+  "verified": true,
+  "verifyNotes": "Matches the sources. Page does not label sizes as length x ring."
+ },
+ {
+  "brand": "Angry Elf",
+  "line": "Angry Elf",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Candela",
+  "wrapperCategory": "Candela",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": "Dominican and Nicaraguan long-filler",
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Mild",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Churchill",
+    "length": 7,
+    "ring": 50
+   },
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 50
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "earthy",
+   "creamy",
+   "black pepper"
+  ],
+  "about": "A mild, bundle-priced cigar with a Candela wrapper and a Dominican and Nicaraguan long-filler blend. Sold by Holt's in three sizes.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/bundle-heaven/angry-elf.html"
+  ],
+  "notes": "Binder not published. Holt's lists mild sweetness along with the notes.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Angry Elf",
+  "line": "Connecticut",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Connecticut Shade",
+  "wrapperCategory": "Connecticut",
+  "wrapperOrigin": null,
+  "binder": "Dominican",
+  "filler": "Dominican",
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Mild",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Churchill",
+    "length": 7,
+    "ring": 50
+   },
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 50
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "buttered toast",
+   "black pepper",
+   "vanilla"
+  ],
+  "about": "A mild Connecticut-wrapped version of the Angry Elf bundle cigar, made in the Dominican Republic and sold in three sizes.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/bundle-heaven/angry-elf-connecticut.html"
+  ],
+  "notes": "Page says Dominican binder and filler without naming leaf types.",
+  "verified": true,
+  "verifyNotes": "Removed 'handmade' from about (not stated). Otherwise matches."
+ },
+ {
+  "brand": "Angry Elf",
+  "line": "Maduro",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Maduro",
+  "wrapperCategory": "Maduro/Broadleaf",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Mild-Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Churchill",
+    "length": 7,
+    "ring": 50
+   },
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 50
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "coffee",
+   "dark chocolate",
+   "maple",
+   "wood",
+   "black pepper"
+  ],
+  "about": "A Maduro-wrapped version of the Angry Elf bundle cigar, sold by Holt's in three sizes.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/bundle-heaven/angry-elf-maduro.html"
+  ],
+  "notes": "Wrapper leaf and origin, binder not published; filler only described as long-filler.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Antonius",
+  "line": "Connecticut",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuadorian Connecticut Shade",
+  "wrapperCategory": "Connecticut",
+  "wrapperOrigin": "Ecuador",
+  "binder": null,
+  "filler": "Proprietary blend of aged long-fillers",
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": "Medium",
+  "sizes": [],
+  "flavors": [
+   "creamy",
+   "spice",
+   "sweetness"
+  ],
+  "about": "A boutique cigar sold in cedar boxes of 20. The Connecticut uses an Ecuadorian Connecticut Shade wrapper.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://atlanticcigar.com/antonius-connecticut/"
+  ],
+  "notes": "Atlantic Cigar names Toro and Robusto vitolas without dimensions; strength rating, binder, country and factory not published. Body is from the retailer description. ",
+  "verified": true,
+  "verifyNotes": "Removed maker name from about (not on the fetched page)."
+ },
+ {
+  "brand": "Antonius",
+  "line": "Habano",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Cuban-seed Ecuadorian Habano",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": "Ecuador",
+  "binder": null,
+  "filler": "Proprietary blend of aged long-fillers",
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": "Medium",
+  "sizes": [],
+  "flavors": [
+   "spice",
+   "leather",
+   "earth",
+   "mild sweetness"
+  ],
+  "about": "A boutique cigar sold in cedar boxes of 20. The Habano uses a Cuban-seed Ecuadorian Habano wrapper.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://atlanticcigar.com/antonius-habano/"
+  ],
+  "notes": "Atlantic Cigar names Toro and Robusto vitolas without dimensions; strength rating, binder, country and factory not published. Body is from the retailer description. ",
+  "verified": true,
+  "verifyNotes": "Removed maker name from about (not on the fetched page)."
+ },
+ {
+  "brand": "Antonius",
+  "line": "Maduro",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Grade A Mexican San Andres maduro",
+  "wrapperCategory": "San Andrés",
+  "wrapperOrigin": "Mexico",
+  "binder": null,
+  "filler": "Proprietary blend of aged long-fillers",
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": "Medium",
+  "sizes": [],
+  "flavors": [
+   "chocolate",
+   "spice",
+   "leather",
+   "earth",
+   "sweetness"
+  ],
+  "about": "A boutique cigar sold in cedar boxes of 20. The Maduro uses a Grade A Mexican San Andres maduro wrapper.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://atlanticcigar.com/antonius-maduro/"
+  ],
+  "notes": "Atlantic Cigar names Toro and Robusto vitolas without dimensions; strength rating, binder, country and factory not published. Body is from the retailer description. ",
+  "verified": true,
+  "verifyNotes": "Removed maker name from about (not on the fetched page)."
+ },
+ {
+  "brand": "Ara'o",
+  "line": "Terrón",
+  "found": true,
+  "officialName": "Terrón Maduro",
+  "wrapperLeaf": "Honduran Jamastran Habano Maduro",
+  "wrapperCategory": "Maduro/Broadleaf",
+  "wrapperOrigin": "Honduras",
+  "binder": "Honduran Jamastran Habano",
+  "filler": "Habano seco (Jalapa, Honduras), Broadleaf (Honduras), viso (Jamastran, Honduras), ligero (Esteli, Nicaragua)",
+  "country": "Honduras",
+  "factory": "Tabacos de Oriente",
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Churchill",
+    "length": 6.5,
+    "ring": 52
+   }
+  ],
+  "flavors": [
+   "black pepper",
+   "earth",
+   "natural sweetness",
+   "citrus rind"
+  ],
+  "about": "A Maduro-wrapped Honduran cigar rolled at Tabacos de Oriente, reviewed in a 6.5 x 52 Churchill size.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://stogiepress.com/cigar_review/cigar-review-arao-terron-maduro-churchill-rated-91/"
+  ],
+  "notes": "Only a single review was fetched. Review says Medium-Full, but that is a reviewer's view, not a maker or retailer rating, so strength is left null. Release date not stated on the page.",
+  "verified": true,
+  "verifyNotes": "Removed 'newcomer' claim from about (unsupported). Strength left null (only a reviewer's view)."
+ },
+ {
+  "brand": "Argyle",
+  "line": "Argyle",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Connecticut Shade",
+  "wrapperCategory": "Connecticut",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": "Dominican long-filler",
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Mild",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Churchill",
+    "length": 7,
+    "ring": 50
+   },
+   {
+    "name": "Corona",
+    "length": 5.5,
+    "ring": 46
+   },
+   {
+    "name": "Mayor",
+    "length": 8,
+    "ring": 54
+   },
+   {
+    "name": "Pyramid",
+    "length": 6.5,
+    "ring": 52
+   },
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 50
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 50
+   },
+   {
+    "name": "Treasurer",
+    "length": 5.5,
+    "ring": 60
+   }
+  ],
+  "flavors": [
+   "cream",
+   "cashew",
+   "coffee"
+  ],
+  "about": "The original Argyle, a mild Connecticut-wrapped Dominican handmade value cigar sold in cedar chests of 20.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/all-cigar-brands/argyle.html"
+  ],
+  "notes": "Holt's listing; binder and factory not published there.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Argyle",
+  "line": "Banquet Selection",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Connecticut Shade",
+  "wrapperCategory": "Connecticut",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": "Aged Dominican and Nicaraguan long-filler",
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Mild-Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "#2",
+    "length": 6.5,
+    "ring": 52
+   },
+   {
+    "name": "Aristocrat",
+    "length": 7,
+    "ring": 50
+   },
+   {
+    "name": "Duke",
+    "length": 6,
+    "ring": 60
+   },
+   {
+    "name": "Epicure",
+    "length": 5,
+    "ring": 50
+   },
+   {
+    "name": "Imperial",
+    "length": 6,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "toasted almond",
+   "cocoa",
+   "coffee",
+   "black pepper"
+  ],
+  "about": "A step-up Argyle line with a Connecticut Shade wrapper and Dominican and Nicaraguan fillers.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/all-cigar-brands/argyle-banquet-selection.html"
+  ],
+  "notes": "Holt's listing; binder and factory not published there.",
+  "verified": true,
+  "verifyNotes": "Matches the sources. Page does not label dimensions."
+ },
+ {
+  "brand": "Argyle",
+  "line": "Bowtie",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Connecticut Shade",
+  "wrapperCategory": "Connecticut",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Mild",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Bowtie",
+    "length": 4.125,
+    "ring": 32
+   }
+  ],
+  "flavors": [
+   "nuts",
+   "coffee",
+   "buttered toast"
+  ],
+  "about": "A small petit corona in the Argyle family, sold in boxes of 50.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/all-cigar-brands/argyle-bowtie.html"
+  ],
+  "notes": "Holt's does not label the 4.125 x 32 as length x ring; binder and filler not published.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Argyle",
+  "line": "Candela",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Candela",
+  "wrapperCategory": "Candela",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Mild",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Churchill",
+    "length": 7,
+    "ring": 50
+   },
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 50
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "earth",
+   "sweetness",
+   "creamy"
+  ],
+  "about": "A mild Candela-wrapped Argyle line in three sizes.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/all-cigar-brands/argyle-candela.html"
+  ],
+  "notes": "Holt's listing; binder and factory not published there.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Argyle",
+  "line": "Conundrum",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Connecticut Broadleaf",
+  "wrapperCategory": "Maduro/Broadleaf",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Gordo",
+    "length": 6,
+    "ring": 60
+   },
+   {
+    "name": "Pyramid",
+    "length": 6.5,
+    "ring": 52
+   },
+   {
+    "name": "Robusto",
+    "length": 5.5,
+    "ring": 50
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 52
+   }
+  ],
+  "flavors": [
+   "dark chocolate",
+   "raisin",
+   "coffee bean"
+  ],
+  "about": "A medium Argyle line with a Connecticut Broadleaf wrapper and Dominican tobaccos.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/all-cigar-brands/argyle-conundrum.html"
+  ],
+  "notes": "Holt's listing; binder and factory not published there.",
+  "verified": true,
+  "verifyNotes": "Page gives Dominican tobaccos without splitting binder and filler, so both set to null."
+ },
+ {
+  "brand": "Argyle",
+  "line": "Dark Corojo",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Corojo",
+  "wrapperCategory": "Corojo",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Crusher",
+    "length": 7,
+    "ring": 60
+   },
+   {
+    "name": "H-Bomb",
+    "length": 5.5,
+    "ring": 60
+   },
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 54
+   },
+   {
+    "name": "Rogue",
+    "length": 5.25,
+    "ring": 50
+   },
+   {
+    "name": "Toro Grande",
+    "length": 6,
+    "ring": 54
+   },
+   {
+    "name": "Torpedo",
+    "length": 6.5,
+    "ring": 52
+   }
+  ],
+  "flavors": [
+   "earth",
+   "oak",
+   "leather",
+   "cream",
+   "black pepper",
+   "toast"
+  ],
+  "about": "A medium Argyle line with an oily Corojo wrapper and aged Dominican and Nicaraguan tobaccos.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/all-cigar-brands/argyle-dark-corojo.html"
+  ],
+  "notes": "Holt's does not name the factory (only 'a boutique factory'); binder and filler not itemized.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Argyle",
+  "line": "Fumas",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Sumatra",
+  "wrapperCategory": "Sumatra",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Mild-Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Churchill",
+    "length": 7,
+    "ring": 50
+   },
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 50
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "coffee bean",
+   "cream",
+   "baking spices",
+   "nuts"
+  ],
+  "about": "A bundle-priced Argyle line with a Sumatra wrapper over Cuban-sandwich blend tobaccos grown in the Dominican Republic.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/all-cigar-brands/argyle-fumas.html"
+  ],
+  "notes": "Sold in bundles of 20. Binder and filler leaf not itemized; factory not named.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Argyle",
+  "line": "Fumas Connecticut",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Connecticut Shade",
+  "wrapperCategory": "Connecticut",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Mild",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Churchill",
+    "length": 7,
+    "ring": 50
+   },
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 50
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "cashew",
+   "coffee bean",
+   "white pepper"
+  ],
+  "about": "A Connecticut-wrapped bundle version of Argyle Fumas, using a Cuban-sandwich blend grown in the Dominican Republic.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/all-cigar-brands/argyle-fumas-connecticut.html"
+  ],
+  "notes": "Sold in bundles of 20. Holt's brand page listed toasted nuts and cream; the product page lists cashew, coffee bean, white pepper.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Argyle",
+  "line": "Maduro",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Connecticut Broadleaf",
+  "wrapperCategory": "Maduro/Broadleaf",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Mild",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Churchill",
+    "length": 7,
+    "ring": 50
+   },
+   {
+    "name": "Corona",
+    "length": 5.5,
+    "ring": 46
+   },
+   {
+    "name": "Mayor",
+    "length": 8,
+    "ring": 54
+   },
+   {
+    "name": "Pyramid",
+    "length": 6.5,
+    "ring": 52
+   },
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 50
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 50
+   },
+   {
+    "name": "Treasurer",
+    "length": 5.5,
+    "ring": 60
+   }
+  ],
+  "flavors": [
+   "sweet",
+   "nutty"
+  ],
+  "about": "A mild Argyle line with a Connecticut Broadleaf wrapper over Dominican tobaccos.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/all-cigar-brands/argyle-maduro.html"
+  ],
+  "notes": "Giant and Gordo shapes listed without sizes. Filler only described as Dominican.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Argyle",
+  "line": "Turf Club",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "San Andrés",
+  "wrapperCategory": "San Andrés",
+  "wrapperOrigin": null,
+  "binder": "Dominican",
+  "filler": "Dominican, Nicaraguan and Connecticut Broadleaf long-filler",
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Churchill",
+    "length": 7,
+    "ring": 50
+   },
+   {
+    "name": "Gordo",
+    "length": 6,
+    "ring": 60
+   },
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 50
+   },
+   {
+    "name": "Toro",
+    "length": 6.5,
+    "ring": 52
+   },
+   {
+    "name": "Torpedo",
+    "length": 6.5,
+    "ring": 52
+   }
+  ],
+  "flavors": [
+   "hickory",
+   "cocoa",
+   "black pepper",
+   "raisin",
+   "espresso",
+   "spice"
+  ],
+  "about": "The fullest Argyle line, with a San Andres wrapper over a Dominican binder and mixed long-fillers.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/all-cigar-brands/argyle-turf-club.html"
+  ],
+  "notes": "Holt's lists Toro and Torpedo both as 6.5 x 52.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ }
+]

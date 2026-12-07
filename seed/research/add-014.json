@@ -1,0 +1,618 @@
+[
+ {
+  "brand": "Family X Loyalty",
+  "line": "Skoll",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Pipe",
+    "length": 3.5,
+    "ring": 52
+   }
+  ],
+  "flavors": [
+   "pepper",
+   "earth",
+   "spice",
+   "cinnamon",
+   "floral",
+   "vanilla",
+   "molasses",
+   "nutty",
+   "lemon zest"
+  ],
+  "about": "A pipe-size cigar listed by Atlantic Cigar as a medium-strength smoke with spice, vanilla and lemon zest notes.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://atlanticcigar.com/family-x-loyalty-skoll/"
+  ],
+  "notes": "Atlantic page does not publish wrapper, binder, filler, country or strength; it calls the cigar medium. Handmade status is implied by the premium boutique description only.",
+  "verified": true,
+  "verifyNotes": "Atlantic page rechecked. Strength set to Medium (page calls it a medium cigar), body cleared, about rewritten without the unsupported 'boutique' claim. Page does not state length versus ring order for 3.5x52."
+ },
+ {
+  "brand": "Farmer's Select",
+  "line": "Nicaraguan",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Habano Toro",
+    "length": 6,
+    "ring": 50
+   },
+   {
+    "name": "Habano Robusto",
+    "length": 5,
+    "ring": 50
+   },
+   {
+    "name": "Maduro Gordo",
+    "length": 6,
+    "ring": 60
+   }
+  ],
+  "flavors": [],
+  "about": "A line of hand-rolled cigars sold by Atlantic Cigar in Habano and Maduro vitolas, made with premium tobacco according to the page.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://atlanticcigar.com/farmers-select-nicaraguan/"
+  ],
+  "notes": "Page names Habano and Maduro vitolas but does not state wrapper, binder or filler outright, so those stay null. Country taken from the line name. Two sizes show out of stock.",
+  "verified": true,
+  "verifyNotes": "Matches the sources, about rewritten. Country comes only from the line name."
+ },
+ {
+  "brand": "Fausto",
+  "line": "Fausto",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/all-cigar-brands/fausto.html"
+  ],
+  "notes": "Not a standalone brand: the Holt's page for Fausto is the Tatuaje Fausto line (Pete Johnson, Nicaragua, Ecuador Habano wrapper). It belongs under Tatuaje, not as a separate brand.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Fine Catch",
+  "line": "Fine Catch",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuador Connecticut (Natural) or Ecuador Habano (Maduro)",
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": "Dominican long-fillers",
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Mild",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Bass",
+    "length": 6,
+    "ring": 50
+   },
+   {
+    "name": "Grouper",
+    "length": 5.5,
+    "ring": 60
+   },
+   {
+    "name": "Marlin",
+    "length": 6.5,
+    "ring": 52
+   },
+   {
+    "name": "Pike",
+    "length": 7,
+    "ring": 50
+   },
+   {
+    "name": "Trout",
+    "length": 5,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "cedar",
+   "blonde roast coffee",
+   "buttered toast",
+   "leather",
+   "baking spices"
+  ],
+  "about": "A bundle line of handmade Dominican cigars sold by Holt's in Natural and Maduro versions, rated mild.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/bundle-heaven/fine-catch.html"
+  ],
+  "notes": "Holt's spec list says Connecticut Shade, Sumatra, which conflicts with its description. Binder not published. Natural flavors listed: cedar, coffee, toast; maduro: woody, earthy, leather, baking spice.",
+  "verified": true,
+  "verifyNotes": "Matches the sources. Page lists 20-count bundles and is out of stock."
+ },
+ {
+  "brand": "Fonseca",
+  "line": "Cubano Exclusivo",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Dominican Habano Vuelta Arriba, sun grown",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": "Dominican Republic",
+  "binder": "Dominican Republic",
+  "filler": "Dominican Republic, Nicaragua",
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "A Fonseca line added in 2006 with a Dominican Habano Vuelta Arriba sun-grown wrapper, described as bolder than the usual Fonseca.",
+  "released": 2006,
+  "production": null,
+  "sources": [
+   "https://mikescigars.com/cigars/brands/fonseca/fonseca-cubano-exclusivo",
+   "https://www.cigaraficionado.com/brand/fonseca-non-cuban"
+  ],
+  "notes": "Mike's lists strength as medium to full. Its description text calls the product Cubano Limitado while the title says Exclusivo. Sizes not fully listed. Current availability not confirmed.",
+  "verified": true,
+  "verifyNotes": "Matches the sources except about, rewritten (the 'Classic line' comparison was not supported). Mike's says medium to full; Cigar Aficionado gives 2006."
+ },
+ {
+  "brand": "Fonseca",
+  "line": "Cubano Limitado",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Honduran Habano",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": "Honduras",
+  "binder": "Nicaraguan ligero",
+  "filler": "Dominican Republic",
+  "country": null,
+  "factory": null,
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "cedar",
+   "spice"
+  ],
+  "about": "A Fonseca line blended by Manuel Quesada with a Honduran Habano wrapper, Nicaraguan ligero binder and Dominican filler.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.cigarplace.biz/all-brands/fonseca-cigars/fonseca-cubano-limitado.html",
+   "https://www.cigaraficionado.com/brand/fonseca-non-cuban"
+  ],
+  "notes": "Strength given as medium-to-full, reviewer felt nearer medium. Only the Toro is listed. Release year and current availability not confirmed.",
+  "verified": true,
+  "verifyNotes": "Removed 'barbecue sauce' (a pairing, not a flavor), set country to null (page mentions Dominican, Nicaraguan and Honduran components), rewrote about (the Cuban alternative claim was not on a fetched page)."
+ },
+ {
+  "brand": "Fonseca",
+  "line": "Nicaragua",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Nicaraguan Criollo Oscuro",
+  "wrapperCategory": "Criollo",
+  "wrapperOrigin": "Nicaragua",
+  "binder": "Nicaraguan",
+  "filler": "Nicaraguan",
+  "country": "Nicaragua",
+  "factory": "Plasencia Cigar Company",
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Robusto",
+    "length": 5.5,
+    "ring": 54
+   },
+   {
+    "name": "No. 4",
+    "length": 5.75,
+    "ring": 50
+   },
+   {
+    "name": "Petit Corona",
+    "length": 5,
+    "ring": 42
+   }
+  ],
+  "flavors": [
+   "earth",
+   "leather",
+   "coffee",
+   "spice",
+   "cocoa",
+   "dark fruit",
+   "molasses"
+  ],
+  "about": "A Nicaraguan puro added to the Fonseca range in 2016, blended by Quesada and rolled by Plasencia according to Oxford Cigar.",
+  "released": 2016,
+  "production": null,
+  "sources": [
+   "https://oxfordcigarcompany.com/fonseca-nicaragua",
+   "https://www.cigaraficionado.com/brand/fonseca-non-cuban"
+  ],
+  "notes": "Release year 2016 is the year Cigar Aficionado says the line was added. Cigar Aficionado says the non-Cuban Fonseca brand is made at My Father's factory in Esteli, which conflicts with Oxford naming Plasencia; factory kept as Oxford states for this line. Oxford size dimensions unlabeled, read as length x ring.",
+  "verified": true,
+  "verifyNotes": "Matches the sources. Cigar Aficionado says 2016 and calls it the first Fonseca rolled in Nicaragua; factory conflict kept in notes."
+ },
+ {
+  "brand": "Fonseca",
+  "line": "Vintage",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "A Fonseca line added in 1993 as the Fonseca Vintage Collection.",
+  "released": 1993,
+  "production": null,
+  "sources": [
+   "https://www.cigaraficionado.com/brand/fonseca-non-cuban"
+  ],
+  "notes": "Cigar Aficionado lists only the year added. Blend, sizes and availability not published there.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Forged",
+  "line": "Forged FLVR",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.neptunecigar.com/cigar/forged-flvr"
+  ],
+  "notes": "Not confirmed on a fetched page. Neptune's product pages returned only navigation text. Search snippets describe a flavored, mild line of 5x42 coronas from Forged Cigar Company (Space Ranger, Fist Bump, Ski Chalet, Yacht Rock, Unicorn Tears), but I could not verify handmade premium status from a fetched page.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Fosforo",
+  "line": "Fosforo",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Famous Smoke page would not load and no fetched page confirmed handmade status. Search snippets suggest Fosforo is a boutique brand with an Ecuadorian Habano Oscuro wrapper, but nothing was fetched to confirm.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "FQ Cigars",
+  "line": "FQ Phenom No.1",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://stogiepress.com/fernandez-y-quiroga/"
+  ],
+  "notes": "Brand page blocked (403) and retailer page rate limited. Only a 2015 Stogie Press review of a Churchill 7x48 was fetched (Ecuador Connecticut wrapper, Nicaraguan binder, Nicaragua and Dominican filler, mild to medium). It does not confirm the No.1 name or line status, and retailer blends for aged versions conflict.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "FQ Cigars",
+  "line": "FQ Phenom No.3",
+  "found": true,
+  "officialName": "FQ Phenom No. 3",
+  "wrapperLeaf": "Ecuadorian Habano (Cuban seed)",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": "Ecuador",
+  "binder": "Nicaraguan Habano (Cuban seed)",
+  "filler": "Nicaraguan and Honduran Habano (Cuban seed)",
+  "country": null,
+  "factory": null,
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "cream",
+   "caramel",
+   "spice",
+   "cherry pie",
+   "cocoa",
+   "coffee",
+   "leather",
+   "earth"
+  ],
+  "about": "A Fernandez y Quiroga cigar with an Ecuadorian Habano wrapper over Nicaraguan binder and mixed Nicaraguan and Honduran filler.",
+  "released": 2014,
+  "production": null,
+  "sources": [
+   "https://kohnhed.com/?p=7737"
+  ],
+  "notes": "Single review source. Reviewer says release was 2013 or 2014 with little information available. Country and factory not stated. Strength is the reviewer's, not a maker rating.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "FQ Cigars",
+  "line": "FQ Proper",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuadorian Habano Oscuro",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": "Ecuador",
+  "binder": "Honduran",
+  "filler": "Connecticut Broadleaf, Honduran",
+  "country": null,
+  "factory": "Nicaragua American Cigars S.A.",
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "pepper",
+   "chocolate",
+   "dried fruit",
+   "earth",
+   "coffee",
+   "citrus"
+  ],
+  "about": "A Fernandez y Quiroga cigar with an Ecuadorian Habano Oscuro wrapper and a Honduran binder.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://stogiepress.com/cigar-review-fq-cigars-proper-robusto-rated-92/"
+  ],
+  "notes": "Single review source, published 2019. Search results from a retailer give Nicaraguan filler instead of Honduran; unresolved. Strength is the reviewer's. Country not stated.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Gaia",
+  "line": "Gaia",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Sun Grown",
+  "wrapperCategory": "Natural/Sun Grown",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": "Dominican long-filler",
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Churchill",
+    "length": 7,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "cedar",
+   "coffee bean",
+   "chestnut",
+   "leather",
+   "pepper"
+  ],
+  "about": "A handcrafted Dominican bundle cigar with a sun grown wrapper, sold by Holt's.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/new-arrivals/gaia.html"
+  ],
+  "notes": "Only Holt's lists it. Wrapper origin and binder not published.",
+  "verified": true,
+  "verifyNotes": "Matches the sources. Page is out of stock and says handmade at a boutique factory."
+ },
+ {
+  "brand": "Gargolas",
+  "line": "Carteles",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuadorian Habano",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": "Ecuador",
+  "binder": "HVA",
+  "filler": "Dominican Republic",
+  "country": "Dominican Republic",
+  "factory": "Blackbird Dominicana",
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 50
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 52
+   }
+  ],
+  "flavors": [],
+  "about": "A Blackbird collaboration with music producer Alex Gargolas, hand rolled with long filler and blended by Jonas Santana and Gargolas.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://atlanticcigar.com/gargolas-carteles/",
+   "https://atlanticcigar.com/gargolas-carteles-toro-6x52"
+  ],
+  "notes": "Binder is listed as 'HVA' and filler as Dominican Republic, together on one line. Blend published on the Toro page; Robusto assumed the same line. Release year not published.",
+  "verified": true,
+  "verifyNotes": "Binder changed to 'HVA' as published (expansion was not on the page). Otherwise matches the sources. Page shows blend on the Toro only."
+ },
+ {
+  "brand": "Georges Reserve",
+  "line": "Georges Reserve",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Famous Smoke page failed to load. Search snippets mention an Oliva-made Nicaraguan line but nothing was confirmed on a fetched page.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Graycliff",
+  "line": "1666",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Corojo",
+  "wrapperCategory": "Corojo",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": "Nicaraguan, Dominican",
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "A Graycliff blend described by a retailer as a premium blend of fine tobaccos with a Corojo wrapper.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.cigarplace.biz/all-brands/graycliff.html"
+  ],
+  "notes": "Cigar Place lists Corojo wrapper, which conflicts with search snippets from other sites describing a maduro wrapper; those pages were not fetched. Binder, country, strength and sizes not confirmed.",
+  "verified": true,
+  "verifyNotes": "Matches the one fetched page (Cigar Place). Other sources not confirmed."
+ },
+ {
+  "brand": "Graycliff",
+  "line": "Original",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.cigarplace.biz/all-brands/graycliff.html"
+  ],
+  "notes": "Cigar Place names Original in the Graycliff portfolio but gives no details; no fetched page confirmed it as a real line.",
+  "verified": false,
+  "verifyNotes": ""
+ }
+]

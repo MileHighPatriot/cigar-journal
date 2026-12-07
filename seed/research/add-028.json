@@ -1,0 +1,419 @@
+[
+ {
+  "brand": "Ventura",
+  "line": "Cuban Rounds",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Natural, Maduro or Connecticut",
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "A value-priced Nicaraguan puro in the Ventura brand, offered with natural, maduro and Connecticut wrappers.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://oxfordcigarcompany.com/brand/ventura-cigars"
+  ],
+  "notes": "Retailer brand page lists it with no product page, so binder, filler, sizes are not published there. Catalog's Cuban Rejects may be related; not confirmed. The page's Ventura-wide flavor text (earth, cedar, pepper) is not tied to this line, so flavors left empty.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Ventura",
+  "line": "Project 805",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": "Dominican Republic",
+  "factory": "La Aurora",
+  "strength": "Medium",
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "A Ventura line handmade by La Aurora in the Dominican Republic. A Cubra Maduro version is listed separately as full-bodied.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://oxfordcigarcompany.com/brand/ventura-cigars"
+  ],
+  "notes": "Wrapper, binder, filler, sizes not published on the page fetched. Listed out of stock. Strength comes from an image caption.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Victor Sinclair",
+  "line": "Victor Sinclair",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Brand page was not fetched (Famous Smoke site challenge, not bypassed) and the web search limit was reached, so premium handmade status could not be confirmed.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Viking Village",
+  "line": "Viking Village",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Connecticut Shade",
+  "wrapperCategory": "Connecticut",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": "Dominican",
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Berserker",
+    "length": 6,
+    "ring": 50
+   },
+   {
+    "name": "Thor",
+    "length": 5,
+    "ring": 50
+   }
+  ],
+  "flavors": [],
+  "about": "A budget bundle cigar handcrafted in the Dominican Republic with a Connecticut Shade wrapper, sold by Holt's in two sizes.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/all-cigar-brands/viking-village.html"
+  ],
+  "notes": "Binder not listed. Both sizes out of stock at fetch time. Size order as listed (length x ring) by the retailer. Bundle cigar, so premium status is retailer-described as handcrafted only.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Warped",
+  "line": "Cloud Hopper Edition One",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Corojo",
+  "wrapperCategory": "Corojo",
+  "wrapperOrigin": "Nicaragua",
+  "binder": null,
+  "filler": null,
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "A Warped Cigars Nicaraguan puro with a Corojo wrapper, listed by Oxford Cigar Company as Cloud Hopper Edition One.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://oxfordcigarcompany.com/warped-cloud-hopper-edition-one/",
+   "https://oxfordcigarcompany.com/brand/warped-cigars"
+  ],
+  "notes": "Fetched summaries of this page conflicted on binder, factory, sizes and flavors (one summary read like a different Warped blend), so those are left null. Whether it is a rename of Cloud Hopper is not confirmed.",
+  "verified": true,
+  "verifyNotes": "Matches the sources for wrapper, origin, country and strength. The page also gives binder, filler, factory, sizes and flavors, but they were left empty because earlier reads of this page disagreed."
+ },
+ {
+  "brand": "Warped",
+  "line": "El Oso Papa Blue",
+  "found": true,
+  "officialName": "El Oso Papa Blue Limited Edition",
+  "wrapperLeaf": "Ecuadorian Habano Oscuro",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": "Ecuador",
+  "binder": "Nicaraguan",
+  "filler": "Nicaraguan, Dominican",
+  "country": "United States",
+  "factory": "El Titan de Bronze",
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Belicoso",
+    "length": 6,
+    "ring": 48
+   }
+  ],
+  "flavors": [
+   "cedar",
+   "cocoa",
+   "white pepper",
+   "honey",
+   "leather",
+   "cherry"
+  ],
+  "about": "A small-batch limited edition that brings back the Belicoso format of Warped's El Oso Papa, rolled in Miami.",
+  "released": null,
+  "production": "limited",
+  "sources": [
+   "https://oxfordcigarcompany.com/warped-el-oso-papa-blue-limited-edition/"
+  ],
+  "notes": "Release year not stated for the Blue (original El Oso Papa debuted 2014 per page). Out of stock. It is a limited edition with its own blend and size, so it is its own entry rather than a size of El Oso.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Warped",
+  "line": "Gellis Family Piece Unique 2026",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuadorian Connecticut Shade",
+  "wrapperCategory": "Connecticut",
+  "wrapperOrigin": "Ecuador",
+  "binder": "Mexican San Andres",
+  "filler": "Nicaraguan, Dominican",
+  "country": "Dominican Republic",
+  "factory": "Tabacalera La Isla",
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 52
+   }
+  ],
+  "flavors": [
+   "cream",
+   "cedar",
+   "earth",
+   "leather",
+   "cocoa nibs",
+   "oak",
+   "roasted coffee",
+   "black pepper"
+  ],
+  "about": "The third Piece Unique release from Kyle Gellis, a one-time blend limited to 500 boxes of 15.",
+  "released": 2026,
+  "production": "limited",
+  "sources": [
+   "https://oxfordcigarcompany.com/gellis-family-piece-unique-2026/"
+  ],
+  "notes": "Page says Medium plus; mapped to Medium. Rested a year in Spanish cedar after rolling.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Warped",
+  "line": "Gellis Series Marevas Connecticut Shade",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Connecticut Shade",
+  "wrapperCategory": "Connecticut",
+  "wrapperOrigin": null,
+  "binder": "Dominican Republic, Nicaragua",
+  "filler": "Dominican Republic, Nicaragua",
+  "country": "Dominican Republic",
+  "factory": "Tabacalera La Isla",
+  "strength": "Mild-Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Marevas",
+    "length": 5.125,
+    "ring": 43
+   }
+  ],
+  "flavors": [
+   "cream",
+   "almond",
+   "sweet cedar",
+   "honey",
+   "dried fruit",
+   "caramel",
+   "toasted marshmallow"
+  ],
+  "about": "A limited edition of 350 boxes of 10 that puts a Connecticut Shade wrapper on the Gellis Series Marevas format.",
+  "released": null,
+  "production": "limited",
+  "sources": [
+   "https://oxfordcigarcompany.com/warped-gellis-series-marevas-connecticut-shade-limited-edition"
+  ],
+  "notes": "Page lists the size as 5 1/8 x 43 without saying which number is length; a 5 1/2 x 48 option also appears. Release year not stated. Binder and filler give origins only.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Warped",
+  "line": "Isla del Cocodrilo Croc Bites",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuadorian Habano Deflorada",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": "Ecuador",
+  "binder": "Brazilian Arapiraca, Ecuadorian Habano 2000",
+  "filler": "Nicaraguan",
+  "country": "Nicaragua",
+  "factory": "Tabacalera La Isla",
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Croc Bites",
+    "length": 4.5,
+    "ring": 45
+   }
+  ],
+  "flavors": [
+   "dried fruit",
+   "cream",
+   "leather",
+   "oak",
+   "cedar"
+  ],
+  "about": "A short box-pressed vitola added to Kyle Gellis's Isla del Cocodrilo series, made in a limited run of 100 boxes.",
+  "released": null,
+  "production": "limited",
+  "sources": [
+   "https://oxfordcigarcompany.com/warped-isla-del-cocodrilo-croc-bites/"
+  ],
+  "notes": "Page says Medium to medium-plus; mapped to Medium. It is a distinct vitola of the Isla del Cocodrilo line, sold singly, in 5-packs and boxes of 30, not a sampler. Page calls it both torpedo and belicoso. Release year not stated.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Winthrop",
+  "line": "Winthrop",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Sumatra",
+  "wrapperCategory": "Sumatra",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": "Dominican",
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Mild-Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Governor",
+    "length": 7,
+    "ring": 50
+   },
+   {
+    "name": "Puritan",
+    "length": 6,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "cashew",
+   "leather",
+   "grain"
+  ],
+  "about": "A handcrafted bundle cigar from the Dominican Republic with a Sumatra wrapper, sold by Holt's in two sizes.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/all-cigar-brands/winthrop.html"
+  ],
+  "notes": "Binder not published. Both sizes out of stock at fetch time.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Zino",
+  "line": "Platinum Z-Crown",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Dominican",
+  "wrapperCategory": null,
+  "wrapperOrigin": "Dominican Republic",
+  "binder": "Ecuador",
+  "filler": "Dominican Republic",
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "A limited run of 1,000 boxes in the Zino Platinum range, made in Stout and Chubby sizes with a blend for each.",
+  "released": null,
+  "production": "limited",
+  "sources": [
+   "https://mikescigars.com/brands/zino-platinum-zcrown"
+  ],
+  "notes": "Wrapper type and size dimensions not published. Retailer shows no products matching, so likely not currently available.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Zino",
+  "line": "Z-Collection Blue",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://us.davidoffgeneva.com/discover/zino-z-collection-blue"
+  ],
+  "notes": "Davidoff's Zino page shows the Z-Collection with an image of accessories (humidor, lighter, cutter, ashtray); no cigar details found, so it appears to be an accessory set, not a cigar. Not confirmed either way.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Zino",
+  "line": "Z-Collection Green",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://us.davidoffgeneva.com/discover/zino-z-collection-blue"
+  ],
+  "notes": "Davidoff's Zino page shows the Z-Collection with an image of accessories (humidor, lighter, cutter, ashtray); no cigar details found, so it appears to be an accessory set, not a cigar. Not confirmed either way.",
+  "verified": false,
+  "verifyNotes": ""
+ }
+]

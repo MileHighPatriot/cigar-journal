@@ -1,0 +1,608 @@
+[
+ {
+  "brand": "Casa Carrillo",
+  "line": "New Wave",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuador",
+  "wrapperCategory": "Connecticut",
+  "wrapperOrigin": "Ecuador",
+  "binder": "Nicaragua",
+  "filler": "Nicaragua",
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Brilliantes",
+    "length": 5,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "nutty",
+   "woody",
+   "spicy",
+   "marshmallow",
+   "graham cracker",
+   "light chocolate"
+  ],
+  "about": "New Wave Connecticut is an E.P. Carrillo line wrapped in Ecuadorian leaf and rolled in the Dominican Republic. Cigar Aficionado rates the Brilliantes robusto medium.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.cigaraficionado.com/ratings/25008/name/e-p-carrillo-new-wave-connecticut-brilliantes-robusto"
+  ],
+  "notes": "Cigar Aficionado lists wrapper only as Ecuador; Connecticut category taken from the product name New Wave Connecticut. A separate New Wave Reserva blend exists and is not covered here.",
+  "verified": true,
+  "verifyNotes": "Matches the fetched Cigar Aficionado page. Mike's Cigars page was not fetched, so it is no longer relied on."
+ },
+ {
+  "brand": "Casa Carrillo",
+  "line": "Dark Rituals",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Dark Pennsylvania Broadleaf Maduro",
+  "wrapperCategory": "Maduro/Broadleaf",
+  "wrapperOrigin": "Pennsylvania, United States",
+  "binder": "Connecticut",
+  "filler": "Dominican",
+  "country": "Dominican Republic",
+  "factory": "Casa Carrillo",
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Relic",
+    "length": 5,
+    "ring": 50
+   },
+   {
+    "name": "Incantation",
+    "length": 6,
+    "ring": 52
+   },
+   {
+    "name": "Occult",
+    "length": 6.25,
+    "ring": 58
+   }
+  ],
+  "flavors": [],
+  "about": "Dark Rituals is a box-pressed Casa Carrillo cigar, reimagined in 2026 from an earlier edition. It is sold at select retailers.",
+  "released": 2026,
+  "production": null,
+  "sources": [
+   "https://www.cigarslover.com/?p=75372"
+  ],
+  "notes": "2026 reimagining with an entirely new blend. Strength not stated. Original release year not confirmed.",
+  "verified": true,
+  "verifyNotes": "Matches the fetched Cigars Lover article (wrapper, binder, filler, factory, sizes, 2026). Cigar Aficionado page not fetched; its mention of an older blend left in notes as unverified."
+ },
+ {
+  "brand": "Casa Carrillo",
+  "line": "New Wave",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Duplicate of New Wave (same cigar as the New Wave entry in this batch).",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Casa Carrillo",
+  "line": "Allegiance",
+  "found": true,
+  "officialName": "E.P. Carrillo Allegiance",
+  "wrapperLeaf": "Ecuadorian Sumatra",
+  "wrapperCategory": "Sumatra",
+  "wrapperOrigin": "Ecuador",
+  "binder": "Nicaragua",
+  "filler": "Nicaragua",
+  "country": "Nicaragua",
+  "factory": "Oliva Cigar Co.",
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Sidekick",
+    "length": 5,
+    "ring": 50
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 52
+   },
+   {
+    "name": "Chaperone",
+    "length": 6.25,
+    "ring": 58
+   },
+   {
+    "name": "Wingman",
+    "length": 6.875,
+    "ring": 54
+   }
+  ],
+  "flavors": [],
+  "about": "Allegiance is a Nicaraguan-made, hand-rolled long-filler cigar blended by Ernesto Perez Carrillo with Oliva. It carries an Ecuadorian Sumatra wrapper over all-Nicaraguan binder and filler.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://atlanticcigar.com/e-p-carrillo-allegiance-by-oliva-confidant-6x52"
+  ],
+  "notes": "Atlantic Cigar says medium to full. Sold under the E.P. Carrillo name and made by Oliva, so it may sit outside the Casa Carrillo brand. Chaperone and Wingman sizes taken from related-product names on the page. Release year and flavors not published there.",
+  "verified": true,
+  "verifyNotes": "Matches the Atlantic Cigar page. Size list: page names four formats in related listings."
+ },
+ {
+  "brand": "Casa Carrillo",
+  "line": "Perez Carrillo Ascend by Casa Carrillo",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Duplicate of Ascend, already in the catalog.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Casa Carrillo",
+  "line": "Battleborn Heroes",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "African Cameroon",
+  "wrapperCategory": "Cameroon",
+  "wrapperOrigin": "Cameroon",
+  "binder": "Dominican Republic, Nicaragua",
+  "filler": "Dominican Republic, Nicaragua",
+  "country": "Dominican Republic",
+  "factory": "Casa Carrillo",
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 52
+   }
+  ],
+  "flavors": [],
+  "about": "Battleborn Heroes is a single-size 2026 limited release from Casa Carrillo, sold in numbered 21-count boxes with a dog tag.",
+  "released": 2026,
+  "production": "limited",
+  "sources": [
+   "https://www.cigaraficionado.com/article/casa-carrillo-brings-back-battleborn"
+  ],
+  "notes": "2,000 boxes (42,000 cigars) made; suggested price $21. Strength not stated. Earlier Battleborn releases used different blends.",
+  "verified": true,
+  "verifyNotes": "Matches the Cigar Aficionado article."
+ },
+ {
+  "brand": "Casa Carrillo",
+  "line": "Encore",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Nicaragua",
+  "wrapperCategory": null,
+  "wrapperOrigin": "Nicaragua",
+  "binder": "Nicaragua",
+  "filler": "Nicaragua",
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Majestic",
+    "length": 5.375,
+    "ring": 52
+   },
+   {
+    "name": "Celestial",
+    "length": 6.125,
+    "ring": 50
+   },
+   {
+    "name": "El Primero",
+    "length": 6.875,
+    "ring": 54
+   },
+   {
+    "name": "Valientes",
+    "length": 6.125,
+    "ring": 52
+   }
+  ],
+  "flavors": [
+   "pepper",
+   "citrus",
+   "spice",
+   "woody",
+   "earthy",
+   "creamy"
+  ],
+  "about": "Encore is the second release in Ernesto Perez-Carrillo's series, following La Historia. The site lists Nicaraguan wrapper, binder and filler.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://casacarrillocigars.com/encore"
+  ],
+  "notes": "Page lists country as Dominican Republic. Release year not stated. Encore Black is a separate blend not covered here.",
+  "verified": true,
+  "verifyNotes": "Matches the maker page."
+ },
+ {
+  "brand": "Casa Carrillo",
+  "line": "La Historia",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "San Andres maduro",
+  "wrapperCategory": "San Andrés",
+  "wrapperOrigin": null,
+  "binder": "Ecuadorian Sumatra",
+  "filler": "Aged Nicaraguan",
+  "country": null,
+  "factory": null,
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Dona Elena",
+    "length": 6.125,
+    "ring": 50
+   },
+   {
+    "name": "E-III",
+    "length": 6.875,
+    "ring": 54
+   },
+   {
+    "name": "El Senador",
+    "length": 5.375,
+    "ring": 52
+   },
+   {
+    "name": "Regalia D'Celia",
+    "length": 5.875,
+    "ring": 58
+   }
+  ],
+  "flavors": [
+   "earth",
+   "dark chocolate",
+   "leather"
+  ],
+  "about": "La Historia is a box-pressed cigar by Ernesto Perez Carrillo, described as the first box-pressed cigar made by EPC. The E-III ranked number 2 on Cigar Aficionado's 2014 top 25.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.cigarplace.biz/all-brands/la-historia-by-e-p-carrillo.html"
+  ],
+  "notes": "Page does not state country or year; 2014 appears only as a rating year. Wrapper origin is not stated.",
+  "verified": true,
+  "verifyNotes": "Removed wrapper origin Mexico (not on the page) and reworded about. Rest matches the Cigar Place page."
+ },
+ {
+  "brand": "Casa Carrillo",
+  "line": "La Historia Silk",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuador Habano from Quevedo, aged 18 months",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": "Ecuador",
+  "binder": "Nicaragua",
+  "filler": "Nicaragua (Esteli), Pennsylvania Broadleaf, Dominican Republic (La Canela), Mexico (San Andres)",
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Silk",
+    "length": 6,
+    "ring": 52
+   }
+  ],
+  "flavors": [
+   "earth",
+   "sweetness",
+   "spice"
+  ],
+  "about": "Silk is the first round-format Perez-Carrillo cigar released in the U.S. and is made in small batches.",
+  "released": null,
+  "production": "limited",
+  "sources": [
+   "https://casacarrillocigars.com/la-historia-silk"
+  ],
+  "notes": "Release year not stated. Page gives 6 x 52 (Silk).",
+  "verified": true,
+  "verifyNotes": "Size named Silk per page; production set to limited per the page (small batches). Rest matches."
+ },
+ {
+  "brand": "Casa Carrillo",
+  "line": "Pledge",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "USA",
+  "wrapperCategory": null,
+  "wrapperOrigin": "United States",
+  "binder": "Ecuador",
+  "filler": "Nicaragua",
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Prequel",
+    "length": 5,
+    "ring": 50
+   },
+   {
+    "name": "Sojourn",
+    "length": 6,
+    "ring": 52
+   },
+   {
+    "name": "Apogee",
+    "length": 6.25,
+    "ring": 58
+   }
+  ],
+  "flavors": [
+   "spice",
+   "wood",
+   "sweetness",
+   "coffee"
+  ],
+  "about": "Pledge is described by the maker as the boldest cigar in the Perez-Carrillo lineup. The Prequel size carries a 98-point Cigar Aficionado rating.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://casacarrillocigars.com/pledge"
+  ],
+  "notes": "Maker lists wrapper only as USA. Release year not stated.",
+  "verified": true,
+  "verifyNotes": "Wrapper leaf changed from Connecticut Havana seed (Atlantic page not fetched) to USA per maker page; about rewritten to drop unsupported claims (third release, Cigar of the Year)."
+ },
+ {
+  "brand": "Casa Carrillo",
+  "line": "Perez Carrillo Pledge Purple",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "No fetched page shows this cigar. Cigars International, Cigora and Halfwheel refused automated reading, and fetched Cigar Aficionado and Casa Carrillo pages do not list it.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Casa Carrillo",
+  "line": "Perez Carrillo Pledge Purple by Casa Carrillo",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "No fetched page shows this cigar. Cigars International, Cigora and Halfwheel refused automated reading, and fetched Cigar Aficionado and Casa Carrillo pages do not list it.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Casa Carrillo",
+  "line": "Perez-Carrillo Allegiance",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Duplicate of Allegiance (same as the Allegiance entry in this batch).",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Casa Carrillo",
+  "line": "Perez-Carrillo Ascend",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Duplicate of Ascend, already in the catalog.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Casa Carrillo",
+  "line": "Perez-Carrillo Encore",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Duplicate of Encore (same as the Encore entry in this batch).",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Casa Carrillo",
+  "line": "Endure",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Meerapfel Cameroon",
+  "wrapperCategory": "Cameroon",
+  "wrapperOrigin": "Cameroon",
+  "binder": "Nicaragua",
+  "filler": "Nicaragua",
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 50
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 52
+   }
+  ],
+  "flavors": [
+   "cedar",
+   "pepper",
+   "cocoa",
+   "creamy sweetness"
+  ],
+  "about": "Endure is a medium-strength cigar built on a Meerapfel Cameroon wrapper, listed as the newest addition to the maker's Premiere Collection.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://casacarrillocigars.com/endure"
+  ],
+  "notes": "Cedar, pepper, cocoa and creamy sweetness come from one reviewer quoted on the maker page. Release year not stated.",
+  "verified": true,
+  "verifyNotes": "Reworded about (page says newest in Premiere Collection) and flavor \"cameroon sweetness\" changed to \"creamy sweetness\". Rest matches."
+ },
+ {
+  "brand": "Casa Carrillo",
+  "line": "Perez-Carrillo La Historia Silk",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Duplicate of La Historia Silk (same as the entry in this batch).",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Casa Carrillo",
+  "line": "Perez-Carrillo Pledge",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Duplicate of Pledge (same as the entry in this batch).",
+  "verified": false,
+  "verifyNotes": ""
+ }
+]

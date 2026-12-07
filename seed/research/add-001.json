@@ -1,0 +1,642 @@
+[
+ {
+  "brand": "100 Fundadores",
+  "line": "100 Fundadores",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Source page returned 403 and searches found nothing, so the line could not be confirmed.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "100 Fundadores",
+  "line": "Fat Winston",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Source page returned 403 and searches found nothing, so the line could not be confirmed.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "100 Fundadores",
+  "line": "Poker Selection",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Source page returned 403 and searches found nothing, so the line could not be confirmed.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "3 Kingdoms",
+  "line": "3 Kingdoms",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Famous Smoke page blocked. Search only turned up Stolen Throne 3 Kingdoms, a line of the Stolen Throne brand, which is not clearly the same brand as this entry.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "601",
+  "line": "La Bomba Warhead",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": "Espinosa Cigars",
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "A La Bomba Warhead line listed under the 601 brand, which Neptune Cigar files under Espinosa.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.neptunecigar.com/cigar/601-la-bomba-warhead"
+  ],
+  "notes": "Blend, strength, sizes and release year were not readable on the fetched page, so they are empty. Earlier notes said wrapper and strength vary by edition; that came from search snippets, not a fetched page.",
+  "verified": true,
+  "verifyNotes": "Neptune page fetched twice but only confirms the name is listed under 601 and Espinosa; no blend details were readable. Removed binder, filler and country (Nicaragua), which no fetched page supported."
+ },
+ {
+  "brand": "601",
+  "line": "La Bomba Warhead TAA Exclusive 2026",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.neptunecigar.com/601-cigar"
+  ],
+  "notes": "Neptune lists the name under Espinosa, but its product page text could not be read, so no details were confirmed.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "7 Deadly",
+  "line": "7 Deadly",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Famous Smoke page failed to load; a search snippet mentions a Camazotz-themed 7 Deadly brand by Oscar Valladares but it was not confirmed on a fetched page.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "7-20-4",
+  "line": "Factory 57",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Nicaraguan Habano (Jalapa)",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": "Nicaragua",
+  "binder": "Costa Rica",
+  "filler": "Honduras, Nicaragua, Mexico, Colombia",
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Corona",
+    "length": 6,
+    "ring": 46
+   }
+  ],
+  "flavors": [
+   "cola",
+   "cocoa",
+   "spice",
+   "black cherry",
+   "coffee"
+  ],
+  "about": "A 7-20-4 line from Kurt Kendall with a Nicaraguan Habano wrapper grown in Jalapa and a Costa Rican binder.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://thecigarauthority.com/cigar-review-7-20-4-factory-57-pre-release/"
+  ],
+  "notes": "The fetched page is a 2014 review of an unbanded pre-release corona, so the regular release year and sizes are not confirmed. Reviewer calls it medium-plus; not a maker rating.",
+  "verified": true,
+  "verifyNotes": "Fixed size name to Corona 6 x 46, removed San Andres from filler, removed release year, production, and sources not fetched, added reviewer flavors."
+ },
+ {
+  "brand": "Acid",
+  "line": "Blue",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Krush Blue",
+    "length": 4,
+    "ring": 32
+   },
+   {
+    "name": "Blondie",
+    "length": 4,
+    "ring": 38
+   },
+   {
+    "name": "Blondie Maduro",
+    "length": 4,
+    "ring": 38
+   },
+   {
+    "name": "1400cc",
+    "length": 5,
+    "ring": 50
+   },
+   {
+    "name": "Blondie Belicoso",
+    "length": 5,
+    "ring": 54
+   },
+   {
+    "name": "Kuba Kuba",
+    "length": 5,
+    "ring": 54
+   },
+   {
+    "name": "Kuba Kuba Maduro",
+    "length": 5,
+    "ring": 54
+   },
+   {
+    "name": "Deep Dish",
+    "length": 5,
+    "ring": 58
+   },
+   {
+    "name": "Kuba Deluxe",
+    "length": 6,
+    "ring": 50
+   },
+   {
+    "name": "Kuba Grande",
+    "length": 6,
+    "ring": 60
+   }
+  ],
+  "flavors": [
+   "sweet",
+   "smooth"
+  ],
+  "about": "Drew Estate's Acid Blue, a sweet, smooth infused cigar offered in ten sizes.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://drewestate.com/products/acid/acid-blue/"
+  ],
+  "notes": "Maker page lists no wrapper, binder, filler, strength or factory for this expression.",
+  "verified": true,
+  "verifyNotes": "Removed factory and production, which the page does not state; rewrote about."
+ },
+ {
+  "brand": "Acid",
+  "line": "Gold",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Krush Gold",
+    "length": 4,
+    "ring": 32
+   },
+   {
+    "name": "Blondie Gold",
+    "length": 4,
+    "ring": 38
+   },
+   {
+    "name": "Atom Maduro",
+    "length": 5,
+    "ring": 50
+   },
+   {
+    "name": "Cold Infusion",
+    "length": 6.75,
+    "ring": 44
+   }
+  ],
+  "flavors": [],
+  "about": "Drew Estate's Acid Gold, a line of blends in four sizes that the maker calls complex.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://drewestate.com/products/acid/acid-gold/"
+  ],
+  "notes": "Maker page lists no wrapper, binder, filler, strength or factory for this expression.",
+  "verified": true,
+  "verifyNotes": "Removed factory and production, which the page does not state; rewrote about."
+ },
+ {
+  "brand": "Acid",
+  "line": "Green",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Candela",
+  "wrapperCategory": "Candela",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Krush Green",
+    "length": 4,
+    "ring": 32
+   },
+   {
+    "name": "Blondie Candela",
+    "length": 4,
+    "ring": 38
+   },
+   {
+    "name": "Kuba Kuba Candela",
+    "length": 5,
+    "ring": 54
+   }
+  ],
+  "flavors": [
+   "grassy",
+   "earthy"
+  ],
+  "about": "Drew Estate's Acid Green, a Candela-wrapped cigar with a grassy, earthy, mellow profile.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://drewestate.com/products/acid/acid-green/"
+  ],
+  "notes": "Maker page lists no wrapper, binder, filler, strength or factory for this expression.",
+  "verified": true,
+  "verifyNotes": "Removed factory and production; added Candela wrapper from the page; rewrote about."
+ },
+ {
+  "brand": "Acid",
+  "line": "Purple",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Krush Purple",
+    "length": 4,
+    "ring": 32
+   },
+   {
+    "name": "Croqueta",
+    "length": 2.5,
+    "ring": 50
+   },
+   {
+    "name": "Plush",
+    "length": 5.5,
+    "ring": 50
+   },
+   {
+    "name": "Extra Ordinary Larry",
+    "length": 6,
+    "ring": 60
+   }
+  ],
+  "flavors": [
+   "juicy",
+   "aromatic"
+  ],
+  "about": "Drew Estate's Acid Purple, built on Nicaraguan tobaccos with a juicy, aromatic profile. The maker's page is Acid Morado.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://drewestate.com/products/acid/acid-morado/"
+  ],
+  "notes": "Maker page lists no wrapper, binder, filler, strength or factory for this expression.",
+  "verified": true,
+  "verifyNotes": "Removed filler, factory and production, which the page does not state; rewrote about."
+ },
+ {
+  "brand": "Acid",
+  "line": "Red",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.neptunecigar.com/cigar/acid-red"
+  ],
+  "notes": "Neptune lists Acid Red but its product page text could not be read. A search snippet suggests a Cameroon wrapper blondie, not confirmed.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Acid",
+  "line": "Yellow",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.neptunecigar.com/cigar/acid-yellow"
+  ],
+  "notes": "Neptune lists Acid Yellow but its product page text could not be read. Sources vary on whether Yellow is also called Holistic.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Aganorsa Leaf",
+  "line": "Guardian of the Farm Apollo Seleccion de Warped",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Corojo '99",
+  "wrapperCategory": "Corojo",
+  "wrapperOrigin": "Nicaragua",
+  "binder": "Nicaragua",
+  "filler": "Nicaragua",
+  "country": "Nicaragua",
+  "factory": "TABSA",
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Apollo",
+    "length": 6,
+    "ring": 44
+   }
+  ],
+  "flavors": [
+   "nutty",
+   "almond",
+   "nutmeg",
+   "cinnamon"
+  ],
+  "about": "A 6 by 44 Nicaraguan puro by Max Fernandez and Kyle Gellis, rolled at TABSA with Aganorsa tobacco and a Corojo '99 wrapper.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.cigaraficionado.com/top25cigar/guardian-of-the-farm-apollo-seleccion-de-warped-2017"
+  ],
+  "notes": "Cigar Aficionado rates it Medium and ranked it in its 2017 Top 25; not a maker rating, so strength is null. Release year not published on the fetched page.",
+  "verified": true,
+  "verifyNotes": "Filler corrected to Nicaragua, binder added, flavors replaced with almond, nutmeg, cinnamon from Cigar Aficionado; removed release year and production, unsupported."
+ },
+ {
+  "brand": "Aganorsa Leaf",
+  "line": "Rare Fusion Maduro Smoke Inn Exclusive Microblend",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Maduro",
+  "wrapperCategory": "Maduro/Broadleaf",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 52
+   }
+  ],
+  "flavors": [
+   "cocoa",
+   "espresso",
+   "charred oak",
+   "brown sugar"
+  ],
+  "about": "A maduro-wrapped version of the Rare Fusion blend made by Aganorsa Leaf for Smoke Inn, with a Nicaraguan core.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.smokeinn.com/Aganorsa-Rare-Fusion-Maduro-Smoke-Inn-Exclusive-Microblend/"
+  ],
+  "notes": "Retailer exclusive. Core is Corojo '99, Criollo '98 and Corojo 2012; the page does not say which is binder or filler. No release year.",
+  "verified": true,
+  "verifyNotes": "Removed production (not stated); rewrote about; wrapper origin and filler stay null."
+ },
+ {
+  "brand": "Aganorsa Leaf",
+  "line": "Rare Fusion Smoke Inn Exclusive Microblend",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Corojo '99",
+  "wrapperCategory": "Corojo",
+  "wrapperOrigin": "Nicaragua",
+  "binder": null,
+  "filler": null,
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 54
+   },
+   {
+    "name": "Robusto",
+    "length": 5.25,
+    "ring": 52
+   }
+  ],
+  "flavors": [
+   "graham cracker",
+   "pepper"
+  ],
+  "about": "A Nicaraguan puro made by Aganorsa Leaf for Smoke Inn, combining parts of two Aganorsa blends.",
+  "released": 2023,
+  "production": "limited",
+  "sources": [
+   "https://www.smokeinn.com/Aganorsa-Rare-Fusion-Smoke-Inn-Exclusive-Microblend"
+  ],
+  "notes": "Retailer exclusive. Toro came in 2023 and the Robusto as a 2024 limited production. Core is Corojo '99, Criollo '98 and Corojo 2012; binder not given. The maduro page calls the original a 2024 release, which conflicts with 2023.",
+  "verified": true,
+  "verifyNotes": "Removed filler (page does not separate binder and filler) and the unsupported 19th release claim; rewrote about."
+ },
+ {
+  "brand": "Aganorsa Leaf",
+  "line": "Supreme Leaf International",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Corojo '99",
+  "wrapperCategory": "Corojo",
+  "wrapperOrigin": "Nicaragua",
+  "binder": null,
+  "filler": null,
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Robusto",
+    "length": 5.25,
+    "ring": 54
+   },
+   {
+    "name": "Euro Toro",
+    "length": 6,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "spice",
+   "sweet",
+   "earthy",
+   "creamy"
+  ],
+  "about": "A limited international release of Aganorsa Leaf's Supreme Leaf, with the same blend in new packaging.",
+  "released": null,
+  "production": "limited",
+  "sources": [
+   "https://www.smokeinn.com/Aganorsa-Supreme-Leaf-International/"
+  ],
+  "notes": "Limited to 2,024 numbered boxes of 10. Binder and filler not given. Release year not stated. May overlap with the existing Supreme Leaf entry.",
+  "verified": true,
+  "verifyNotes": "Filler removed (page names only Aganorsa Nicaraguan tobacco); flavors filled from the page."
+ }
+]

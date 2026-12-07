@@ -1,0 +1,702 @@
+[
+ {
+  "brand": "J.C. Newman",
+  "line": "Diamond Crown Julius Caeser The Troublemaker",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuadorian Habano",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": "Ecuador",
+  "binder": "Dominican",
+  "filler": "Caribbean and Central American tobaccos",
+  "country": "Dominican Republic",
+  "factory": "Tabacalera A. Fuente",
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Troublemaker (soft perfecto)",
+    "length": 5.75,
+    "ring": 52
+   }
+  ],
+  "flavors": [
+   "leather",
+   "coffee",
+   "earth",
+   "wood"
+  ],
+  "about": "A soft perfecto in the Diamond Crown Julius Caeser family with an Ecuadorian wrapper, rolled in the Dominican Republic. Cigar Aficionado scored it 91 points.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.coronacigar.com/diamond-crown-julius-caesar-the-troublemaker/",
+   "https://www.cigaraficionado.com/ratings/26193/name/diamond-crown-julius-caeser-troublemaker"
+  ],
+  "notes": "Strength conflict: Corona says Medium, Cigar Aficionado says Medium-Full (used the latter). Filler: Cigar Aficionado says Dominican, Corona says Caribbean and Central American. Factory comes from Corona only. Release year and limited status are not stated on either page, so left empty.",
+  "verified": true,
+  "verifyNotes": "Removed released 2025 and limited, which neither page states. Rewrote about (dropped unsupported J.C. Newman claim). Other fields match the sources."
+ },
+ {
+  "brand": "J.C. Newman",
+  "line": "Diamond Crown Natural",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Connecticut Shade, double fermented",
+  "wrapperCategory": "Connecticut",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Mild",
+  "body": null,
+  "sizes": [
+   {
+    "name": "No. 2",
+    "length": 7.5,
+    "ring": 54
+   },
+   {
+    "name": "No. 3",
+    "length": 6.5,
+    "ring": 54
+   },
+   {
+    "name": "No. 4",
+    "length": 5.5,
+    "ring": 54
+   },
+   {
+    "name": "No. 5",
+    "length": 4.5,
+    "ring": 54
+   },
+   {
+    "name": "No. 6",
+    "length": 6,
+    "ring": 64
+   },
+   {
+    "name": "No. 7",
+    "length": 6.75,
+    "ring": 54
+   },
+   {
+    "name": "No. 8",
+    "length": 5,
+    "ring": 58
+   }
+  ],
+  "flavors": [
+   "smooth",
+   "rich"
+  ],
+  "about": "A mild Diamond Crown line with a double-fermented Connecticut shade wrapper, hand made in the Dominican Republic under Carlos Fuente Jr.'s supervision.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://coronacigar.com/brands/diamond-crown/diamond-crown-natural",
+   "https://www.neptunecigar.com/diamond-crown-cigar"
+  ],
+  "notes": "Binder and filler not published on fetched pages (filler described only as aged Dominican Olor). A search summary said Neptune rates it medium, but I did not fetch that page. Discontinued status not stated.",
+  "verified": true,
+  "verifyNotes": "Matches the sources. Reworded about."
+ },
+ {
+  "brand": "J.C. Newman",
+  "line": "Diamond Crown The American",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Florida Sun Grown",
+  "wrapperCategory": "Natural/Sun Grown",
+  "wrapperOrigin": "United States (Florida)",
+  "binder": "Connecticut Broadleaf",
+  "filler": "Pennsylvania Mennonite and Connecticut Havana",
+  "country": "United States",
+  "factory": "El Reloj Cigar Factory, Tampa",
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "President",
+    "length": 7,
+    "ring": 47
+   },
+   {
+    "name": "Churchill",
+    "length": 7,
+    "ring": 47
+   },
+   {
+    "name": "Torpedo",
+    "length": 6.25,
+    "ring": 52
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 54
+   },
+   {
+    "name": "Double Robusto",
+    "length": 5.5,
+    "ring": 56
+   },
+   {
+    "name": "Robusto",
+    "length": 4.5,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "earthy"
+  ],
+  "about": "A medium-bodied American puro from J.C. Newman, hand rolled in Tampa. It was reintroduced in 2016.",
+  "released": 2016,
+  "production": null,
+  "sources": [
+   "https://www.jcnewman.com/the-american"
+  ],
+  "notes": "The maker's page lists The American as its own J.C. Newman brand and does not call it a Diamond Crown line; it is only linked to Diamond Crown in site navigation. The catalog may want it filed under J.C. Newman. The original brand dates to 1910 per search summary; 2016 is the relaunch year. Regular production is not stated on the page, so left empty.",
+  "verified": true,
+  "verifyNotes": "Removed production 'regular', not stated by the source. Rest matches the maker's page."
+ },
+ {
+  "brand": "Diplomáticos",
+  "line": "Genios Exclusivo Phoenicia",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Cuban",
+  "wrapperCategory": null,
+  "wrapperOrigin": "Cuba",
+  "binder": "Cuba",
+  "filler": "Cuba",
+  "country": "Cuba",
+  "factory": null,
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Genios",
+    "length": 5.5,
+    "ring": 52
+   }
+  ],
+  "flavors": [
+   "caramel",
+   "peach",
+   "apple",
+   "tea",
+   "cigar box",
+   "earth"
+  ],
+  "about": "A Cuban Diplomáticos regional edition made for Phoenicia Trading in Cyprus, in numbered cabinets of 50 with about 4,000 produced.",
+  "released": 2025,
+  "production": "limited",
+  "sources": [
+   "https://www.cigaraficionado.com/article/the-best-cigars-of-2025"
+  ],
+  "notes": "Only the Cigar Aficionado list was fetched. Box date September 2024, debut early 2025. Wrapper category left null since only 'Cuba' is published.",
+  "verified": true,
+  "verifyNotes": "Matches the Cigar Aficionado list. Limited is inferred from about 4,000 made for one retailer."
+ },
+ {
+  "brand": "Dominican Supreme",
+  "line": "Core",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://atlanticcigar.com/brands/Dominican-Supreme.html"
+  ],
+  "notes": "Atlantic Cigar's Dominican Supreme brand page lists only the Natural line (Toro, Torpedo, Robusto, Churchill) and no line called Core. Not confirmed as a separate cigar.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Dominican Supreme",
+  "line": "Habano",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuadorian Habano",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": "Ecuador",
+  "binder": null,
+  "filler": "Long leaf Dominican tobaccos",
+  "country": null,
+  "factory": null,
+  "strength": "Mild-Medium",
+  "body": null,
+  "sizes": [],
+  "flavors": [
+   "creamy",
+   "smooth"
+  ],
+  "about": "A Dominican Supreme blend with an Ecuadorian Habano wrapper over long leaf Dominican tobaccos, offered in four shapes.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://atlanticcigar.com/dominican-supreme-habano/"
+  ],
+  "notes": "Sizes named (Torpedo, Toro, Robusto, Churchill) but no dimensions published. Binder, country, factory not stated. Seen only on Atlantic Cigar, which may be a house brand.",
+  "verified": true,
+  "verifyNotes": "Removed production 'regular', not stated. Rest matches the Atlantic Cigar page. It is described as an economy bundle."
+ },
+ {
+  "brand": "Don Felo",
+  "line": "Don Felo",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": "Honduras",
+  "factory": null,
+  "strength": "Mild-Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Churchill",
+    "length": 7,
+    "ring": 48
+   },
+   {
+    "name": "Presidente",
+    "length": 7,
+    "ring": 50
+   },
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 50
+   }
+  ],
+  "flavors": [],
+  "about": "A Honduran puro sold by Mike's Cigars, with blends credited to Rancho Jamastran.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://mikescigars.com/cigars/brands/don-felo"
+  ],
+  "notes": "Handmade is only supported by a reviewer comment on the Presidente. Wrapper, binder, filler per size not given. Discontinued status not checked. A search summary mentioned Habano seed but the fetched page did not confirm it.",
+  "verified": true,
+  "verifyNotes": "Matches the Mike's Cigars page. Handmade is not stated by the maker text."
+ },
+ {
+  "brand": "Don Mateo",
+  "line": "Don Mateo",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Fetched retailer pages (J&R, Santa Clara) returned no product values. A search summary called it a budget bundle brand with conflicting origins, but handmade premium status was not confirmed on a fetched page.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Drew Estate",
+  "line": "Acid Blue",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": "La Gran Fabrica Drew Estate",
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Krush Blue",
+    "length": 4,
+    "ring": 32
+   },
+   {
+    "name": "Blondie",
+    "length": 4,
+    "ring": 38
+   },
+   {
+    "name": "Blondie Maduro",
+    "length": 4,
+    "ring": 38
+   },
+   {
+    "name": "1400cc",
+    "length": 5,
+    "ring": 50
+   },
+   {
+    "name": "Blondie Belicoso",
+    "length": 5,
+    "ring": 54
+   },
+   {
+    "name": "Kuba Kuba",
+    "length": 5,
+    "ring": 54
+   },
+   {
+    "name": "Kuba Kuba Maduro",
+    "length": 5,
+    "ring": 54
+   },
+   {
+    "name": "Deep Dish",
+    "length": 5,
+    "ring": 58
+   },
+   {
+    "name": "Kuba Deluxe",
+    "length": 6,
+    "ring": 50
+   },
+   {
+    "name": "Kuba Grande",
+    "length": 6,
+    "ring": 60
+   }
+  ],
+  "flavors": [
+   "smooth",
+   "sweet"
+  ],
+  "about": "An ACID line from Drew Estate, made from hand-selected leaves at La Gran Fabrica Drew Estate, in ten sizes.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://drewestate.com/products/acid/acid-blue/",
+   "http://drewestate.com/cigars/acid/"
+  ],
+  "notes": "The page says the line is rolled from hand-selected leaves but does not use the word handmade. Wrapper, binder, filler, strength not published there. Factory comes from the ACID index page, which covers the whole ACID range.",
+  "verified": true,
+  "verifyNotes": "Matches the maker's pages."
+ },
+ {
+  "brand": "Drew Estate",
+  "line": "Acid Gold",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": "La Gran Fabrica Drew Estate",
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Krush Gold",
+    "length": 4,
+    "ring": 32
+   },
+   {
+    "name": "Blondie Gold",
+    "length": 4,
+    "ring": 38
+   },
+   {
+    "name": "Atom Maduro",
+    "length": 5,
+    "ring": 50
+   },
+   {
+    "name": "Cold Infusion",
+    "length": 6.75,
+    "ring": 44
+   }
+  ],
+  "flavors": [],
+  "about": "An ACID line from Drew Estate in four sizes, made at La Gran Fabrica Drew Estate. The maker publishes no leaf or strength details.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://drewestate.com/products/acid/acid-gold/",
+   "http://drewestate.com/cigars/acid/"
+  ],
+  "notes": "No leaf, strength, or flavor details published on the page. Handmade not stated.",
+  "verified": true,
+  "verifyNotes": "Removed production 'regular', not stated."
+ },
+ {
+  "brand": "Drew Estate",
+  "line": "Acid Green",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": "La Gran Fabrica Drew Estate",
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Krush Green",
+    "length": 4,
+    "ring": 32
+   },
+   {
+    "name": "Blondie Candela",
+    "length": 4,
+    "ring": 38
+   },
+   {
+    "name": "Kuba Kuba Candela",
+    "length": 5,
+    "ring": 54
+   }
+  ],
+  "flavors": [
+   "grassy",
+   "earthy"
+  ],
+  "about": "An ACID line from Drew Estate that recalls Candela tobacco, in three sizes, made at La Gran Fabrica Drew Estate.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://drewestate.com/products/acid/acid-green/",
+   "http://drewestate.com/cigars/acid/"
+  ],
+  "notes": "Binder, filler, strength not published. Handmade not stated.",
+  "verified": true,
+  "verifyNotes": "Removed Candela wrapper claim: the page only says the blends harken back to Candela. Handmade and infused are not stated."
+ },
+ {
+  "brand": "Drew Estate",
+  "line": "Acid Purple",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": "La Gran Fabrica Drew Estate",
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Krush Purple",
+    "length": 4,
+    "ring": 32
+   },
+   {
+    "name": "Croqueta",
+    "length": 2.5,
+    "ring": 50
+   },
+   {
+    "name": "Plush",
+    "length": 5.5,
+    "ring": 50
+   },
+   {
+    "name": "Extra Ordinary Larry",
+    "length": 6,
+    "ring": 60
+   }
+  ],
+  "flavors": [],
+  "about": "An ACID line from Drew Estate featuring hand-selected Nicaraguan tobaccos, in four sizes, made at La Gran Fabrica Drew Estate.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://drewestate.com/products/acid/acid-morado/",
+   "http://drewestate.com/cigars/acid/"
+  ],
+  "notes": "Maker's page is titled Acid Morado. Country Nicaragua is from the phrase about Nicaraguan tobaccos, not a stated factory location. Wrapper, binder, filler, strength not published. Handmade not stated.",
+  "verified": true,
+  "verifyNotes": "Removed country Nicaragua: the page names only Nicaraguan tobaccos, not where it is rolled."
+ },
+ {
+  "brand": "Drew Estate",
+  "line": "Acid Subculture",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Not found on the Drew Estate ACID pages fetched (Blue, Gold, Green, Purple, and the index summary did not list its specs). Could not confirm it as a real line.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "East Coast Rollers",
+  "line": ".60 Caliber",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.neptunecigar.com/east-coast-rollers-cigar"
+  ],
+  "notes": "Neptune's East Coast Rollers page shows 0 lines and 0 cigars. Could not confirm.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "East Coast Rollers",
+  "line": "Angry Monks",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.neptunecigar.com/east-coast-rollers-cigar"
+  ],
+  "notes": "Neptune's East Coast Rollers page shows 0 lines and 0 cigars. Could not confirm.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "East Coast Rollers",
+  "line": "Belligerent Beaver",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.neptunecigar.com/east-coast-rollers-cigar"
+  ],
+  "notes": "Neptune's East Coast Rollers page shows 0 lines and 0 cigars. Could not confirm.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "East Coast Rollers",
+  "line": "Infamous Ace",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.neptunecigar.com/east-coast-rollers-cigar"
+  ],
+  "notes": "Neptune's East Coast Rollers page shows 0 lines and 0 cigars. Could not confirm.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "East Coast Rollers",
+  "line": "Pure Mayhem",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.neptunecigar.com/east-coast-rollers-cigar"
+  ],
+  "notes": "Neptune's East Coast Rollers page shows 0 lines and 0 cigars. Could not confirm.",
+  "verified": false,
+  "verifyNotes": ""
+ }
+]

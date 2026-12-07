@@ -1,0 +1,684 @@
+[
+ {
+  "brand": "My Father",
+  "line": "La Union Red",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuador Sumatra (Tatuaje blend) and Connecticut Broadleaf (My Father blend)",
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": "Nicaraguan long-filler including Pelo d'Oro",
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Prominente Especial",
+    "length": 7.25,
+    "ring": 50
+   }
+  ],
+  "flavors": [],
+  "about": "A limited-edition pairing from Pete Johnson of Tatuaje and the Garcia family of My Father, marking twenty years of working together. It is sold as a box with 20 cigars of each wrapper blend.",
+  "released": null,
+  "production": "limited",
+  "sources": [
+   "https://www.holts.com/cigars/all-cigar-brands/brand/my-father"
+  ],
+  "notes": "Holt's lists two wrapper blends in one release (Sumatra and Broadleaf), so no single wrapper category. Box holds 40 cigars, 20 of each blend. Binder, factory and release year not published there.",
+  "verified": true,
+  "verifyNotes": "Matches the Holt's page. Added box size (40 cigars) to the notes."
+ },
+ {
+  "brand": "My Father",
+  "line": "Le Bijou 1922 Connecticut",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuador Connecticut",
+  "wrapperCategory": "Connecticut",
+  "wrapperOrigin": "Ecuador",
+  "binder": null,
+  "filler": "Nicaraguan long-filler from Garcia family estates",
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Robusto",
+    "length": 5.25,
+    "ring": 52
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 54
+   }
+  ],
+  "flavors": [
+   "cedar",
+   "white pepper",
+   "almond",
+   "spice",
+   "earth"
+  ],
+  "about": "A Connecticut-wrapped limited version of My Father Le Bijou 1922, rolled in Esteli. Holt's says 1,500 boxes of each size were released.",
+  "released": null,
+  "production": "limited",
+  "sources": [
+   "https://www.holts.com/cigars/all-cigar-brands/brand/my-father"
+  ],
+  "notes": "Binder, factory and release year not published on the page.",
+  "verified": true,
+  "verifyNotes": "Matches the Holt's page."
+ },
+ {
+  "brand": "Neanderthal",
+  "line": "Neanderthal",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Search results only (not fetched pages) show Neanderthal is a line of RoMa Craft, not its own brand; the Famous Smoke source would not load. Not confirmed as a separate catalog entry.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Neos",
+  "line": "Neos Mini",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Neos is a cigarillo brand per search results; Neptune page gives no handmade status. Treated as small cigarillos, not confirmed premium handmade.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "AJ Fernandez",
+  "line": "New World",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Nicaraguan Oscuro",
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": "Jalapa",
+  "filler": "Long-filler from Ometepe, Condega and Esteli",
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Belicoso",
+    "length": 5.5,
+    "ring": 55
+   },
+   {
+    "name": "Gordo",
+    "length": 6,
+    "ring": 58
+   },
+   {
+    "name": "Robusto",
+    "length": 5.5,
+    "ring": 55
+   },
+   {
+    "name": "Toro",
+    "length": 6.5,
+    "ring": 55
+   }
+  ],
+  "flavors": [
+   "earth",
+   "espresso",
+   "spice",
+   "dark chocolate"
+  ],
+  "about": "An AJ Fernandez line with a Nicaraguan Oscuro wrapper and a Jalapa binder, made in Nicaragua.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/all-cigar-brands/new-world-by-aj-fernandez.html"
+  ],
+  "notes": "Holt's shows it out of stock; discontinued status not stated. The page's shape tag lists only Belicoso and Gordo but the text names four sizes. Holt's also lists separate New World Cameroon, Connecticut, Decenio, Dorado and Puro Especial.",
+  "verified": true,
+  "verifyNotes": "Removed the Columbus 1492 claim in 'about', which the fetched page does not state."
+ },
+ {
+  "brand": "Nica Libre",
+  "line": "Estopilla",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Shade-grown Corojo",
+  "wrapperCategory": "Corojo",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": "Nicaraguan long-filler",
+  "country": null,
+  "factory": null,
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [],
+  "flavors": [
+   "coffee",
+   "nut",
+   "white pepper"
+  ],
+  "about": "A Nica Libre line with a shade-grown Corojo wrapper, made with Aganorsa Leaf tobacco. Neptune calls it the brand's first round parejo.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.neptunecigar.com/cigar/nica-libre-estopilla"
+  ],
+  "notes": "Neptune says it does not sell this line. Binder, sizes and country not stated on the fetched page; Cigars International page was blocked (403).",
+  "verified": true,
+  "verifyNotes": "Matches the Neptune page."
+ },
+ {
+  "brand": "Notorious",
+  "line": "Notorious",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "The Famous Smoke source would not load and no other source was fetched, so premium handmade status is not confirmed.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Nub",
+  "line": "Cain Nub",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": "Nicaraguan ligero long-filler",
+  "country": "Nicaragua",
+  "factory": "Oliva",
+  "strength": "Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "460",
+    "length": 4,
+    "ring": 60
+   }
+  ],
+  "flavors": [
+   "black pepper",
+   "leather",
+   "cedar",
+   "cayenne",
+   "hickory",
+   "espresso"
+  ],
+  "about": "A 4 by 60 Nub-format cigar in the Cain line, made by Oliva in Nicaragua, with Nicaraguan ligero filler.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://holts.com/cigars/nub"
+  ],
+  "notes": "Holt's lists 460 F, Habano and Maduro versions with different wrappers, and conflicts on whether the Habano wrapper is Cuban-seed or Nicaraguan. This may duplicate a Cain line already in the catalog.",
+  "verified": true,
+  "verifyNotes": "Factory changed from 'Oliva, Esteli' to 'Oliva' (Esteli appears only on a sampler listing). Rewrote 'about'."
+ },
+ {
+  "brand": "Octane",
+  "line": "Hi-Octane Habano",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuador Habano",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": "Ecuador",
+  "binder": null,
+  "filler": null,
+  "country": "Nicaragua",
+  "factory": "AJ Fernandez",
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "An Octane blend from Alliance Cigar with an Ecuador Habano wrapper, made by AJ Fernandez in Nicaragua. It comes in three sizes.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.cigaraficionado.com/article/highlights-from-the-pca-trade-show"
+  ],
+  "notes": "Cigar Aficionado's PCA trade show article gives wrapper, maker and three sizes per blend. Exact sizes, binder, filler and rating are not published there.",
+  "verified": true,
+  "verifyNotes": "Wrapper and factory match the Cigar Aficionado article. Rewrote 'about' to drop an unsupported strength claim and the 'new at PCA 2026' remark. Country (Nicaragua) comes from the article's 'made in Nicaragua'."
+ },
+ {
+  "brand": "Octane",
+  "line": "Hi-Octane Maduro",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Mexican San Andres",
+  "wrapperCategory": "San Andrés",
+  "wrapperOrigin": "Mexico",
+  "binder": null,
+  "filler": null,
+  "country": "Nicaragua",
+  "factory": "AJ Fernandez",
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "An Octane blend from Alliance Cigar with a Mexican San Andres wrapper, made by AJ Fernandez in Nicaragua. It comes in three sizes.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.cigaraficionado.com/article/highlights-from-the-pca-trade-show"
+  ],
+  "notes": "Cigar Aficionado's PCA trade show article gives wrapper, maker and three sizes per blend. Exact sizes, binder, filler and rating are not published there.",
+  "verified": true,
+  "verifyNotes": "Wrapper and factory match the Cigar Aficionado article. Rewrote 'about' to drop an unsupported strength claim and the 'new at PCA 2026' remark. Country (Nicaragua) comes from the article's 'made in Nicaragua'."
+ },
+ {
+  "brand": "Octane",
+  "line": "Original Octane",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuador Sumatra maduro",
+  "wrapperCategory": "Sumatra",
+  "wrapperOrigin": "Ecuador",
+  "binder": null,
+  "filler": null,
+  "country": "Nicaragua",
+  "factory": "AJ Fernandez",
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "The original Octane blend from Alliance Cigar, with an Ecuador Sumatra maduro wrapper, made by AJ Fernandez in Nicaragua.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.cigaraficionado.com/article/highlights-from-the-pca-trade-show"
+  ],
+  "notes": "Cigar Aficionado's PCA trade show article gives wrapper, maker and three sizes per blend. Exact sizes, binder, filler and rating are not published there.",
+  "verified": true,
+  "verifyNotes": "Wrapper and factory match the Cigar Aficionado article. Rewrote 'about' to drop an unsupported strength claim and the 'new at PCA 2026' remark. Country (Nicaragua) comes from the article's 'made in Nicaragua'."
+ },
+ {
+  "brand": "Old Henry",
+  "line": "Fumadores",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuador Habano",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": "Ecuador",
+  "binder": null,
+  "filler": "Nicaraguan, long and short filler",
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Churchill",
+    "length": 5,
+    "ring": 50
+   },
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 50
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "cedar",
+   "coffee bean",
+   "smoked nuts",
+   "white pepper"
+  ],
+  "about": "An Old Henry line sold in 20-count bundles, with a Cuban-sandwich filler of long and short Nicaraguan tobacco.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/all-cigar-brands/brand/old-henry"
+  ],
+  "notes": "Holt's gives Fumadores sizes as 5x50 Churchill, 5x50 Robusto and 6x50 Toro. Binder not published.",
+  "verified": true,
+  "verifyNotes": "Added the Churchill size and rewrote 'about' to drop 'budget-priced'."
+ },
+ {
+  "brand": "Old Henry",
+  "line": "Maduro",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Connecticut Broadleaf",
+  "wrapperCategory": "Maduro/Broadleaf",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": "Nicaraguan long-filler",
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Churchill",
+    "length": 7,
+    "ring": 49
+   },
+   {
+    "name": "Robusto",
+    "length": 5.5,
+    "ring": 50
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 52
+   },
+   {
+    "name": "Torpedo",
+    "length": 6.125,
+    "ring": 52
+   }
+  ],
+  "flavors": [
+   "dark chocolate",
+   "espresso",
+   "black pepper",
+   "wood",
+   "molasses"
+  ],
+  "about": "The maduro line in the Old Henry range, wrapped in Connecticut Broadleaf.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/all-cigar-brands/brand/old-henry"
+  ],
+  "notes": "Holt's lists shapes Churchill, Gordo, Robusto, Toro and Torpedo for the core lines and six brand-level sizes, but no per-line dimensions or binder. Sizes kept only where the shape name matches a brand-level size; Gordo, Bully and Grandsire left out.",
+  "verified": true,
+  "verifyNotes": "Sizes trimmed to the four shapes Holt's lists that match brand-level sizes (dropped Bully and Grandsire). Release year added from the page."
+ },
+ {
+  "brand": "Old Henry",
+  "line": "Old Henry",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuador Habano (Rosado)",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": "Ecuador",
+  "binder": null,
+  "filler": "Vintage Nicaraguan long-filler",
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Churchill",
+    "length": 7,
+    "ring": 49
+   },
+   {
+    "name": "Robusto",
+    "length": 5.5,
+    "ring": 50
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 52
+   },
+   {
+    "name": "Torpedo",
+    "length": 6.125,
+    "ring": 52
+   }
+  ],
+  "flavors": [
+   "cedar",
+   "pepper",
+   "coffee bean",
+   "earth",
+   "spice",
+   "leather"
+  ],
+  "about": "The original Old Henry blend, with an Ecuador Habano (Rosado) wrapper and Nicaraguan long filler from Garcia family estates.",
+  "released": 2006,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/all-cigar-brands/brand/old-henry"
+  ],
+  "notes": "Holt's lists shapes Churchill, Gordo, Robusto, Toro and Torpedo for the core lines and six brand-level sizes, but no per-line dimensions or binder. Sizes kept only where the shape name matches a brand-level size; Gordo, Bully and Grandsire left out.",
+  "verified": true,
+  "verifyNotes": "Sizes trimmed to the four shapes Holt's lists that match brand-level sizes (dropped Bully and Grandsire). Release year added from the page. Flavors updated to the page's list; dropped 'flagship'."
+ },
+ {
+  "brand": "Old Henry",
+  "line": "Patriot",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuador Habano Claro",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": "Ecuador",
+  "binder": null,
+  "filler": "Well-aged Nicaraguan long-filler",
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Churchill",
+    "length": 7,
+    "ring": 49
+   },
+   {
+    "name": "Robusto",
+    "length": 5.5,
+    "ring": 50
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 52
+   },
+   {
+    "name": "Torpedo",
+    "length": 6.125,
+    "ring": 52
+   }
+  ],
+  "flavors": [
+   "cedar",
+   "nutmeg",
+   "cinnamon",
+   "smoked almond"
+  ],
+  "about": "A medium Old Henry line rolled in the entubado style with a triple cap.",
+  "released": 2026,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/all-cigar-brands/brand/old-henry"
+  ],
+  "notes": "Holt's lists shapes Churchill, Gordo, Robusto, Toro and Torpedo for the core lines and six brand-level sizes, but no per-line dimensions or binder. Sizes kept only where the shape name matches a brand-level size; Gordo, Bully and Grandsire left out.",
+  "verified": true,
+  "verifyNotes": "Sizes trimmed to the four shapes Holt's lists that match brand-level sizes (dropped Bully and Grandsire). Release year added from the page."
+ },
+ {
+  "brand": "Old Henry",
+  "line": "Pure Breed",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuador Sumatra (oscuro-grade)",
+  "wrapperCategory": "Sumatra",
+  "wrapperOrigin": "Ecuador",
+  "binder": null,
+  "filler": "Vintage Nicaraguan long-filler",
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Churchill",
+    "length": 7,
+    "ring": 49
+   },
+   {
+    "name": "Robusto",
+    "length": 5.5,
+    "ring": 50
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 52
+   },
+   {
+    "name": "Torpedo",
+    "length": 6.125,
+    "ring": 52
+   }
+  ],
+  "flavors": [
+   "molasses",
+   "cedar",
+   "coffee bean",
+   "spice",
+   "caramel"
+  ],
+  "about": "A small-batch Old Henry line with an Ecuador Sumatra wrapper.",
+  "released": 2014,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/all-cigar-brands/brand/old-henry"
+  ],
+  "notes": "Holt's lists shapes Churchill, Gordo, Robusto, Toro and Torpedo for the core lines and six brand-level sizes, but no per-line dimensions or binder. Sizes kept only where the shape name matches a brand-level size; Gordo, Bully and Grandsire left out.",
+  "verified": true,
+  "verifyNotes": "Sizes trimmed to the four shapes Holt's lists that match brand-level sizes (dropped Bully and Grandsire). Release year added from the page."
+ },
+ {
+  "brand": "Old Henry",
+  "line": "Watchman",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "San Andres (Oscuro)",
+  "wrapperCategory": "San Andrés",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": "Well-aged Nicaraguan long-filler",
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Churchill",
+    "length": 7,
+    "ring": 49
+   },
+   {
+    "name": "Robusto",
+    "length": 5.5,
+    "ring": 50
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 52
+   },
+   {
+    "name": "Torpedo",
+    "length": 6.125,
+    "ring": 52
+   }
+  ],
+  "flavors": [
+   "espresso",
+   "black pepper",
+   "earth",
+   "anise",
+   "wood"
+  ],
+  "about": "A dark, full Old Henry line rolled in the entubado style with a triple cap.",
+  "released": 2026,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/all-cigar-brands/brand/old-henry"
+  ],
+  "notes": "Holt's lists shapes Churchill, Gordo, Robusto, Toro and Torpedo for the core lines and six brand-level sizes, but no per-line dimensions or binder. Sizes kept only where the shape name matches a brand-level size; Gordo, Bully and Grandsire left out.",
+  "verified": true,
+  "verifyNotes": "Sizes trimmed to the four shapes Holt's lists that match brand-level sizes (dropped Bully and Grandsire). Release year added from the page."
+ },
+ {
+  "brand": "Olde Penn",
+  "line": "Olde Penn",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "The Famous Smoke source would not load and no other source was fetched, so premium handmade status is not confirmed.",
+  "verified": false,
+  "verifyNotes": ""
+ }
+]

@@ -1,0 +1,567 @@
+[
+ {
+  "brand": "Agio",
+  "line": "Agio Mehari's",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Could not confirm on a fetched page. Retailer listings found by search describe Mehari's as cigarillos, not a premium handmade line. Neptune product page returned only a brand index.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Agio",
+  "line": "Agio Panter",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Could not confirm on a fetched page. Search listings describe Panter as mini cigarillos and tins. Neptune product page returned only a brand index.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Aladino",
+  "line": "Aladino",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Brand name, not a line; the Aladino lines are covered separately. Famous Smoke page was not usable.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Aladino",
+  "line": "Aladino Declaration",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Not confirmed on a fetched page. Search results suggest it was renamed Aladino 250th, but the halfwheel page was blocked (403) and the Neptune page showed only a brand index.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "JRE",
+  "line": "Aladino Gorbusto",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": "Honduras",
+  "factory": "Aladino factory",
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Gorbusto",
+    "length": 4.5,
+    "ring": 60
+   }
+  ],
+  "flavors": [],
+  "about": "Gorbusto is a short, thick line from JRE Tobacco's Aladino brand, announced in April 2026 in three blends called Gori, Chimp and Orang. The page says it uses 100% Honduran tobacco grown on JRE's farm.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.cigarslover.com/aladino-presents-new-gorbusto-line/"
+  ],
+  "notes": "Page does not publish wrapper, binder, strength or flavors, and gives one size shared by all three blends (114 x 60 mm). Shipping was said to start after PCA 2026, so release year left empty.",
+  "verified": true,
+  "verifyNotes": "Factory changed to the page's wording; three blend names were listed as sizes, now one 4.5 x 60 size; release year removed (announced only); about rewritten."
+ },
+ {
+  "brand": "Aladino",
+  "line": "Aladino Habano",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Same cigar as Aladino Habano Vintage Selection (see that entry). Neptune product page returned only a brand index.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "JRE",
+  "line": "Aladino Limited Edition Cameroon",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Cameroon",
+    "length": 6,
+    "ring": 52
+   },
+   {
+    "name": "Cameroon Reserva",
+    "length": 6,
+    "ring": 52
+   }
+  ],
+  "flavors": [],
+  "about": "A limited edition from JRE Tobacco's Aladino brand, sold as Cameroon and Cameroon Reserva, both 6 x 52.",
+  "released": null,
+  "production": "limited",
+  "sources": [
+   "https://atlanticcigar.com/aladino-limited-editions/"
+  ],
+  "notes": "Page does not state wrapper, binder, filler, strength, country or year; Cameroon appears only in the name. Cameroon Reserva is in stock and Cameroon is out of stock. The page's general Aladino text says blends are from Honduras, but this is not tied to these two cigars.",
+  "verified": true,
+  "verifyNotes": "Removed country Honduras (page ties it only to the brand in general); about rewritten."
+ },
+ {
+  "brand": "Aladino",
+  "line": "Aladino Natural",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Not confirmed on a fetched page. Mardo Cigars page was rate limited (429) and Neptune page showed only a brand index. Search snippets conflict on wrapper (Natural vs Corojo).",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "JRE",
+  "line": "Aladino Habano Vintage Selection LE",
+  "found": false,
+  "officialName": "Aladino Habano Vintage Selection",
+  "wrapperLeaf": "Habano",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": "Honduras",
+  "binder": "Corojo",
+  "filler": "Corojo",
+  "country": "Honduras",
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 50
+   },
+   {
+    "name": "Elegante",
+    "length": 7,
+    "ring": 38
+   },
+   {
+    "name": "Rothschild",
+    "length": 4.5,
+    "ring": 48
+   }
+  ],
+  "flavors": [],
+  "about": "A limited edition from JRE Tobacco's Aladino brand with a Habano wrapper over Corojo binder and filler, all grown by the Eiroa family in Honduras. The name nods to the golden era of Cuban cigars.",
+  "released": null,
+  "production": "limited",
+  "sources": [
+   "https://atlanticcigar.com/aladino-habano-vintage-selection-le/"
+  ],
+  "notes": "Already in the catalog under another name. Page says the cigars were rolled in 2015-2016 but gives no release date. Strength and flavors not published. Grown at farms outside Danli, Honduras; factory not named.",
+  "verified": true,
+  "verifyNotes": "Removed release year 2015 (page only says rolled 2015-2016). Rest matches the source."
+ },
+ {
+  "brand": "Aladino",
+  "line": "Limited Editions",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "A grouping page for Aladino limited editions (Cameroon and Cameroon Reserva), not a separate line. Same cigar as the Aladino Limited Edition Cameroon entry.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "JRE",
+  "line": "Aladino Tatascan",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuadorian Connecticut",
+  "wrapperCategory": "Connecticut",
+  "wrapperOrigin": "Ecuador",
+  "binder": "Honduran Corojo",
+  "filler": "Honduran",
+  "country": "Honduras",
+  "factory": null,
+  "strength": "Mild-Medium",
+  "body": null,
+  "sizes": [],
+  "flavors": [
+   "caramel",
+   "cream",
+   "cedar",
+   "pepper",
+   "baking spices"
+  ],
+  "about": "A line from JRE Tobacco's Aladino family with an Ecuadorian Connecticut wrapper, Honduran Corojo binder and Honduran filler. The name refers to the head boss.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://cigarking.com/aladino-tatascan"
+  ],
+  "notes": "This page lists one blend only. Search results suggest other Tatascan series (Habano, Yellow, Red) exist but were not confirmed on a fetched page. Factory and year not published there.",
+  "verified": true,
+  "verifyNotes": "Removed unsupported 'value-priced'; about rewritten. Fields otherwise match the source."
+ },
+ {
+  "brand": "J.C. Newman",
+  "line": "Alcazar Maduro",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Connecticut Broadleaf",
+  "wrapperCategory": "Maduro/Broadleaf",
+  "wrapperOrigin": null,
+  "binder": "Nicaragua",
+  "filler": "Nicaragua",
+  "country": "Nicaragua",
+  "factory": "J.C. Newman PENSA",
+  "strength": "Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "No. 1",
+    "length": 8,
+    "ring": 52
+   },
+   {
+    "name": "No. 2",
+    "length": 7,
+    "ring": 50
+   },
+   {
+    "name": "No. 3",
+    "length": 6,
+    "ring": 50
+   },
+   {
+    "name": "No. 4",
+    "length": 5,
+    "ring": 52
+   },
+   {
+    "name": "No. 5",
+    "length": 6.5,
+    "ring": 52
+   }
+  ],
+  "flavors": [],
+  "about": "A bundle cigar from J.C. Newman with a Connecticut Broadleaf wrapper over Nicaraguan binder and filler, made at the PENSA factory in Nicaragua. The Alcazar brand dates to 1898.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.jcnewman.com/cigar/alcazar/"
+  ],
+  "notes": "Brand dates to 1898 and was revived by J.C. Newman; no year given for the revival. No flavor notes on the maker page. Wrapper origin given as Connecticut from the Broadleaf name; maker page does not state the growing region explicitly.",
+  "verified": true,
+  "verifyNotes": "Removed wrapper origin (not stated) and production 'regular' (not stated); about rewritten."
+ },
+ {
+  "brand": "All In!",
+  "line": "All In!",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Nothing found for this brand on any page or search. Holt's listing was not usable.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Amante",
+  "line": "Amante",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Sun Grown",
+  "wrapperCategory": "Natural/Sun Grown",
+  "wrapperOrigin": "Ecuador",
+  "binder": null,
+  "filler": "Dominican long-filler",
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Mild-Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "cedar",
+   "leather",
+   "espresso bean",
+   "raisin"
+  ],
+  "about": "A bundle cigar made in the Dominican Republic with an Ecuadorian sun grown wrapper over Dominican long filler.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/bundle-heaven/amante.html"
+  ],
+  "notes": "Binder, factory and year not published. Sold as a bundle of 20; Toro out of stock on the page.",
+  "verified": true,
+  "verifyNotes": "about rewritten (dropped 'budget'). Fields match the source."
+ },
+ {
+  "brand": "Amar",
+  "line": "Amar",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Not confirmed on a fetched page. Search results suggest Amar is an A.J. Fernandez line, but the JR Cigars page returned nothing and Cigars International blocked (403).",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Drew Estate",
+  "line": "Ambrosia",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": "Indonesian leaf",
+  "wrapperCategory": null,
+  "wrapperOrigin": "Indonesia",
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Clove Tiki",
+    "length": 4,
+    "ring": 32
+   },
+   {
+    "name": "Mother Earth",
+    "length": 6,
+    "ring": 50
+   },
+   {
+    "name": "Nectar",
+    "length": 5,
+    "ring": 42
+   },
+   {
+    "name": "Spice",
+    "length": 6,
+    "ring": 54
+   }
+  ],
+  "flavors": [
+   "clove",
+   "cinnamon",
+   "honey",
+   "sweet spice",
+   "herbal"
+  ],
+  "about": "A flavored line of four cigars from Drew Estate, Clove Tiki, Mother Earth, Nectar and Spice. The brand text says the tobaccos come from Nicaragua and Honduras and are aged with spices and botanicals.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.thecigarstore.com/Cigars/Ambrosia-Cigars.htm"
+  ],
+  "notes": "Already in the catalog as Drew Estate Ambrosia. Page names Drew Estate as maker but not the factory or rolling country, and gives no binder or release year. Wrapper stated as Indonesian for Mother Earth, Nectar and Spice; not stated for Clove Tiki. Flavors come from the retailer's per-cigar descriptions. Infused cigars.",
+  "verified": true,
+  "verifyNotes": "about rewritten to name the maker shown on the page; notes updated. Fields otherwise match."
+ },
+ {
+  "brand": "Amendola",
+  "line": "Core Blend",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Nicaraguan Habano (Naturale); dark maduro (Maturo)",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": "Nicaragua",
+  "binder": null,
+  "filler": null,
+  "country": "Nicaragua",
+  "factory": "Aganorsa",
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 52
+   }
+  ],
+  "flavors": [],
+  "about": "Amendola's core line comes in two blends, Naturale with a Nicaraguan Habano wrapper and Maturo with a dark maduro wrapper. The retailer lists Aganorsa in Esteli, Nicaragua as the factory.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://atlanticcigar.com/amendola-core-blend/"
+  ],
+  "notes": "Binder, filler, strength, flavors and year not published. Wrapper category shown is for Naturale only; Maturo is a maduro (Maturo listed out of stock). Page lists the factory as Aganorsa (TABSA) in Esteli.",
+  "verified": true,
+  "verifyNotes": "Factory shortened to Aganorsa; removed production 'regular' (not stated); about rewritten."
+ },
+ {
+  "brand": "Amendola",
+  "line": "NYC Series The West Side Story",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": "Medium-Full",
+  "sizes": [
+   {
+    "name": "Torpedo",
+    "length": 6,
+    "ring": 52
+   }
+  ],
+  "flavors": [],
+  "about": "A box from Amendola with two blends, ten with a Mexican San Andres tobacco and ten with a Brazilian Arapiraca tobacco. The page says both have a Dominican and Nicaraguan core.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://atlanticcigar.com/amendola-nyc-series-the-west-side-story/"
+  ],
+  "notes": "Page gives a medium to full-bodied profile, so body is set and strength left empty. Wrapper, binder and country not clearly stated. Brand founded 2017; series year not published.",
+  "verified": true,
+  "verifyNotes": "Removed strength (only a body description is given) and production 'regular'; about rewritten."
+ }
+]

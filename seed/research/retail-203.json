@@ -1,0 +1,410 @@
+[
+ {
+  "brand": "Romeo Y Julieta",
+  "line": "Viejo",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "San Andres Maduro",
+  "wrapperCategory": "San Andrés",
+  "wrapperOrigin": "Mexico",
+  "binder": "Honduran",
+  "filler": "Dominican, Honduran, Nicaraguan",
+  "country": "Honduras",
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 54
+   }
+  ],
+  "flavors": [
+   "black pepper",
+   "spice",
+   "leather",
+   "caramel",
+   "toasted nuts",
+   "cocoa",
+   "espresso"
+  ],
+  "about": "A box-pressed Romeo y Julieta with a dark San Andres maduro wrapper over a Honduran binder and a mixed-country filler.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.cigarplace.biz/romeo-y-julieta-viejo-e.html"
+  ],
+  "notes": "Source describes the wrapper as Mexican San Andres Maduro. Factory and release year not found. Only the 'E' Toro size was read.",
+  "verified": true,
+  "verifyNotes": "Source describes the wrapper as Mexican San Andres; set wrapper origin to Mexico. Rest matches."
+ },
+ {
+  "brand": "Room 101",
+  "line": "Big Payback Broadleaf",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.cigaraficionado.com/article/room101-the-big-payback-makes-a-comeback"
+  ],
+  "notes": "Retailer wording for Big Payback Maduro, which uses a Connecticut Broadleaf wrapper (Cigar Aficionado). Duplicates catalog line 'Big Payback Maduro'.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Room 101",
+  "line": "Breakfast in Portugal",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuadorian Connecticut",
+  "wrapperCategory": "Connecticut",
+  "wrapperOrigin": "Ecuador",
+  "binder": "Mexican",
+  "filler": "Dominican long filler",
+  "country": "Dominican Republic",
+  "factory": "Tabacalera William Ventura",
+  "strength": null,
+  "body": "Medium",
+  "sizes": [],
+  "flavors": [
+   "cinnamon",
+   "nutmeg",
+   "coffee",
+   "hay"
+  ],
+  "about": "A Matt Booth Room 101 blend with an Ecuadorian Connecticut wrapper over a Mexican binder and Dominican filler.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://cigarworld.com/news/room-101-breakfast-in-portugal-leemack912-cigar-review-s06-e17"
+  ],
+  "notes": "Review calls it medium-bodied with no official strength rating. Release year and sizes not found in fetched pages. Retailer listing (cigarfinder) rates the Connecticut-wrapper toro Mild-Medium with a medium body.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Room 101",
+  "line": "Breakfast in Portugal Connecticut",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://cigarfinder.com/product/618681-room101-breakfast-in-portugal-connecticut-toro-pack-of-5"
+  ],
+  "notes": "Cigora's wording for the base Breakfast in Portugal, which already has a Connecticut wrapper (same Ecuador Connecticut, Mexican binder, Dominican filler). Duplicates the 'Breakfast in Portugal' entry in this batch.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Room 101",
+  "line": "Breakfast in Portugal Maduro",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Maduro",
+  "wrapperCategory": "Maduro/Broadleaf",
+  "wrapperOrigin": null,
+  "binder": "Mexican San Andres",
+  "filler": "Dominican long filler",
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Mild-Medium",
+  "body": "Medium-Full",
+  "sizes": [
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "cinnamon",
+   "spice",
+   "cedar"
+  ],
+  "about": "The maduro version of Room 101 Breakfast in Portugal, with a glossy maduro wrapper, Mexican binder and Dominican filler.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://luxurycigarclub.com/products/room-101-breakfast-in-portugal-maduro",
+   "https://cigarfinder.com/product/448943-room101-breakfast-in-portugal-maduro-toro-pack-of-5"
+  ],
+  "notes": "Retailer lists strength Mild-Medium but the description says medium-to-full bodied. Wrapper variety and origin not published.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Room 101",
+  "line": "Ichiban Connecticut",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuadorian Connecticut",
+  "wrapperCategory": "Connecticut",
+  "wrapperOrigin": "Ecuador",
+  "binder": "Nicaraguan",
+  "filler": "Dominican long filler",
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Mild-Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "earthy",
+   "wheat",
+   "wood",
+   "raw tobacco"
+  ],
+  "about": "A Room 101 Ichiban blend with a golden Connecticut wrapper, made by hand in the Dominican Republic.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.cigarplace.biz/room-101-ichiban-connecticut-toro.html"
+  ],
+  "notes": "Binder given as Nicaraguan in the description but 'unspecified' in the spec table. Not the same as the 2015 retailer-exclusive Ichiban blends.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Room 101",
+  "line": "Ichiban Habano",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Habano",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": null,
+  "binder": "Dominican",
+  "filler": "Nicaraguan, Peruvian, Brazilian",
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [],
+  "flavors": [
+   "cedar",
+   "toast",
+   "cream"
+  ],
+  "about": "A medium-strength Room 101 Ichiban blend with a Habano wrapper and Dominican binder, made in the Dominican Republic.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://cigarfinder.com/product/675059-room101-hit-run-toro-20-cigars"
+  ],
+  "notes": "Spec list gives filler as Nicaraguan, Peruvian, Brazilian; the description says aged tobacco from three regions of Nicaragua. Toro size shown without dimensions. The 2015 Cigar Dojo review covers an older retailer-exclusive Ichiban with a different blend.",
+  "verified": true,
+  "verifyNotes": "Matches the cigarfinder page; filler conflict between spec list and description kept in notes."
+ },
+ {
+  "brand": "Room 101",
+  "line": "Ichiban Maduro",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Maduro Connecticut",
+  "wrapperCategory": "Maduro/Broadleaf",
+  "wrapperOrigin": null,
+  "binder": "Nicaraguan, Brazilian",
+  "filler": "Dominican, Honduran, Nicaraguan, Peruvian",
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "A Room 101 Ichiban blend with a dark Connecticut Broadleaf wrapper, made in the Dominican Republic.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://cigarfinder.com/product/676085-room101-hit-run-toro-20-cigars"
+  ],
+  "notes": "Sources conflict: spec list says Nicaraguan and Brazilian binder, description says habano binder; description names Dominican and Honduran fillers only. Toro size shown without dimensions.",
+  "verified": true,
+  "verifyNotes": "Page says Connecticut wrapper described as maduro, with no Broadleaf mention, so wrapper leaf changed from Connecticut Broadleaf. Rest matches."
+ },
+ {
+  "brand": "Room 101",
+  "line": "Miami Snow",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuador Connecticut",
+  "wrapperCategory": "Connecticut",
+  "wrapperOrigin": "Ecuador",
+  "binder": "Honduran",
+  "filler": "Honduran long filler including Habano seed",
+  "country": "Nicaragua",
+  "factory": "AJ Fernandez",
+  "strength": "Mild-Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "sweet cedar",
+   "nuts",
+   "cream",
+   "pepper"
+  ],
+  "about": "A limited edition Room 101 blend made by AJ Fernandez with an Ecuador Connecticut wrapper.",
+  "released": null,
+  "production": "limited",
+  "sources": [
+   "https://cigarfinder.com/product/672799-room101-miami-snow-toro-box-of-20",
+   "https://luxurycigarclub.com/products/room-101-miami-snow"
+  ],
+  "notes": "Retailer pages give Honduran binder and filler. Release year not found.",
+  "verified": true,
+  "verifyNotes": "Matches the cigarfinder page (Nicaragua, AJ Fernandez, Mild-Medium, limited). The luxurycigarclub page lacks those details."
+ },
+ {
+  "brand": "Room 101",
+  "line": "Muzzle Loader",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuadorian Habano",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": "Ecuador",
+  "binder": "Nicaraguan",
+  "filler": "Nicaraguan, Mexican",
+  "country": "Nicaragua",
+  "factory": "AJ Fernandez",
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Gordo",
+    "length": 6,
+    "ring": 60
+   }
+  ],
+  "flavors": [
+   "leather",
+   "wood"
+  ],
+  "about": "A limited edition Room 101 blend made at the AJ Fernandez factory, sold in a single Gordo size.",
+  "released": null,
+  "production": "limited",
+  "sources": [
+   "https://cigarfinder.com/product/669361-room101-muzzle-loader-gordo-pack-of-5"
+  ],
+  "notes": "Described as medium to full-bodied; no explicit strength rating. Release year not found.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Shrapnel",
+  "line": "Natural",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Indonesian Sumatra",
+  "wrapperCategory": "Sumatra",
+  "wrapperOrigin": "Indonesia",
+  "binder": null,
+  "filler": "Dominican",
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Cigarillo",
+    "length": 3.5,
+    "ring": 28
+   }
+  ],
+  "flavors": [],
+  "about": "A handmade cigarillo with a Sumatra wrapper and Dominican filler, sold in packs of 100 and boxes of 50.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.buitragocigars.com/shrapnel-natural-cigars"
+  ],
+  "notes": "Page says it is flavored lightly to enhance the tobacco, with no specific flavors named. Binder, factory and strength not listed on the page; a search snippet from Cigars International rated it Mild but that page was not fetched.",
+  "verified": true,
+  "verifyNotes": "Matches the Buitrago page."
+ },
+ {
+  "brand": "Shrapnel",
+  "line": "Sweets",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Could not confirm: Cigars International page refused (403) and no other fetchable page shows Shrapnel Sweets. Likely a flavored cigarillo.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Tatuaje",
+  "line": "Surrogates",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.cigarking.com/tatuaje-latelier-surrogates"
+  ],
+  "notes": "Surrogates is a Tatuaje sub-brand with many separate blends (Big Ten, Closing Time, Back Line and others), not a blend of its own. Individual blends are not in the catalog as lines.",
+  "verified": false,
+  "verifyNotes": ""
+ }
+]

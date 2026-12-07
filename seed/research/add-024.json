@@ -1,0 +1,572 @@
+[
+ {
+  "brand": "Quesada",
+  "line": "Redux de Luxe",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Corojo Colorado",
+  "wrapperCategory": "Corojo",
+  "wrapperOrigin": null,
+  "binder": "Sumatra",
+  "filler": "Nicaragua",
+  "country": "Dominican Republic",
+  "factory": "Tabacos de Exportación",
+  "strength": null,
+  "body": "Medium-Full",
+  "sizes": [
+   {
+    "name": "Perfecto",
+    "length": 5.75,
+    "ring": 52
+   }
+  ],
+  "flavors": [
+   "toast",
+   "red pepper",
+   "cinnamon",
+   "roasted nuts"
+  ],
+  "about": "A limited Quesada release sold only through Atlantic Cigar in November 2025, made in one perfecto shape. It was produced as 300 boxes of 10.",
+  "released": 2025,
+  "production": "limited",
+  "sources": [
+   "https://cigardojo.com/2025/11/cigar-dojo-quesada-return-with-redux-de-luxe/"
+  ],
+  "notes": "Article calls the shape both a perfecto and a double perfecto. Body given as medium to full; no strength rating. Binder origin not stated beyond Sumatra.",
+  "verified": true,
+  "verifyNotes": "Changed flavor \"toasted bread\" to \"toast\" as published. Rest matches the article."
+ },
+ {
+  "brand": "Quorum",
+  "line": "Classic",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Could not confirm a Quorum line called Classic. Holt's lists Quorum, Quorum Maduro and Quorum Shade only; Atlantic lists Quorum by size.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Quorum",
+  "line": "Core",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://atlanticcigar.com/brands/Quorum.html"
+  ],
+  "notes": "Atlantic's Quorum page lists only sizes of the one Quorum cigar, no separate Core line. Likely the same cigar as the Quorum entry.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "J.C. Newman",
+  "line": "Quorum",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": "Ecuador Sumatra",
+  "wrapperCategory": "Sumatra",
+  "wrapperOrigin": "Ecuador",
+  "binder": "Nicaragua",
+  "filler": "Nicaragua",
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Churchill",
+    "length": 7,
+    "ring": 48
+   },
+   {
+    "name": "Corona",
+    "length": 5.5,
+    "ring": 43
+   },
+   {
+    "name": "Double Gordo",
+    "length": 6,
+    "ring": 60
+   },
+   {
+    "name": "Robusto",
+    "length": 4.75,
+    "ring": 50
+   },
+   {
+    "name": "Short Robusto",
+    "length": 3.5,
+    "ring": 50
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "coffee bean",
+   "earth",
+   "spice"
+  ],
+  "about": "A value-priced Nicaraguan-made cigar sold in bundles of 20 for J.C. Newman. It has an Ecuadorian Sumatra wrapper and a medium strength.",
+  "released": null,
+  "production": "regular",
+  "sources": [
+   "https://www.holts.com/cigars/all-cigar-brands/quorum.html"
+  ],
+  "notes": "Already in the catalog as J.C. Newman Quorum. Holt's also lists Quorum Maduro and Quorum Shade as separate entries. Factory not named. Held out of stock at Holt's when checked.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Raices Cubanas",
+  "line": "1941 Nuevo Comienzo",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": "Fabrica de Tabacos Raíces Cubanas",
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "A line from Raices Cubanas offered in Robusto, Gran Toro and Gordo shapes. The maker describes it as medium to full.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.raicescubanas.com",
+   "https://cigardojo.com/2024/11/raices-cubanas-introduces-new-premium-cigar-lineup/"
+  ],
+  "notes": "Maker site gives no blend or dimensions.",
+  "verified": true,
+  "verifyNotes": "Matches the maker site (medium to full, three shapes). The article does not mention this line."
+ },
+ {
+  "brand": "Raices Cubanas",
+  "line": "C5 Black",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": "Fabrica de Tabacos Raíces Cubanas",
+  "strength": "Full",
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "A Raices Cubanas line made in Robusto, Belicoso, Toro, Gordo and Double Toro shapes. It is described as bold and full-bodied.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.raicescubanas.com",
+   "https://cigardojo.com/2024/11/raices-cubanas-introduces-new-premium-cigar-lineup/"
+  ],
+  "notes": "Maker says tobaccos come from two Honduran regions and the wrapper is from the upper plant; no itemized blend or dimensions. Strength comes from a full-bodied description.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Raices Cubanas",
+  "line": "Clasico",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": "Fabrica de Tabacos Raíces Cubanas",
+  "strength": "Mild-Medium",
+  "body": null,
+  "sizes": [],
+  "flavors": [
+   "creamy",
+   "toasted nuts",
+   "spice"
+  ],
+  "about": "A mild to medium Raices Cubanas line offered in Robusto, Belicoso, Toro, Churchill and Gordo shapes.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.raicescubanas.com",
+   "https://cigardojo.com/2024/11/raices-cubanas-introduces-new-premium-cigar-lineup/"
+  ],
+  "notes": "Maker site gives no blend or dimensions.",
+  "verified": true,
+  "verifyNotes": "Clasico flavors are from the maker site; matches."
+ },
+ {
+  "brand": "Raices Cubanas",
+  "line": "GRD3",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": "Fabrica de Tabacos Raíces Cubanas",
+  "strength": "Medium",
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "A medium-bodied Raices Cubanas line of three large ring gauge cigars.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.raicescubanas.com",
+   "https://cigardojo.com/2024/11/raices-cubanas-introduces-new-premium-cigar-lineup/"
+  ],
+  "notes": "Maker site names sizes only as 460, 660 and 770, which are not clearly length by ring, so sizes are left empty. Strength from a medium-bodied description.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Raices Cubanas",
+  "line": "Liga De Reyes",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": "Fabrica de Tabacos Raíces Cubanas",
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "A Raices Cubanas line blending seven tobaccos, offered in Robusto, Belicoso, Toro, Churchill, Salomon and Gordo shapes.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.raicescubanas.com",
+   "https://cigardojo.com/2024/11/raices-cubanas-introduces-new-premium-cigar-lineup/"
+  ],
+  "notes": "No strength or itemized blend published on pages fetched.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Rainmaker",
+  "line": "Rainmaker",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuador Connecticut",
+  "wrapperCategory": "Connecticut",
+  "wrapperOrigin": "Ecuador",
+  "binder": null,
+  "filler": "Dominican Republic",
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Mild",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "cedar",
+   "pepper",
+   "nutty",
+   "creamy"
+  ],
+  "about": "A mild, low-priced handmade cigar from the Dominican Republic with an Ecuadorian Connecticut wrapper. Sold in bundles of 20.",
+  "released": null,
+  "production": "regular",
+  "sources": [
+   "https://www.holts.com/cigars/all-cigar-brands/rainmaker.html"
+  ],
+  "notes": "Holt's calls it handmade but not premium; bundle brand, one size listed, out of stock when checked.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Ramrod",
+  "line": "Ramrod",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Famous Smoke is blocked and no other source was fetched; web search was unavailable. Not confirmed.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Raíces Cubanas",
+  "line": "Short Link",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://cigardojo.com/2024/11/raices-cubanas-introduces-new-premium-cigar-lineup/",
+   "https://www.raicescubanas.com"
+  ],
+  "notes": "The article's listing for Short Link was blank and the maker site has no entry, so it could not be confirmed. Brand spelled Raices Cubanas in other entries.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Reinado",
+  "line": "Grand Apex",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Mexican San Andrés",
+  "wrapperCategory": "San Andrés",
+  "wrapperOrigin": "Mexico",
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Robusto Extra",
+    "length": 5.5,
+    "ring": 52
+   }
+  ],
+  "flavors": [
+   "dark chocolate",
+   "earth",
+   "vanilla"
+  ],
+  "about": "A Reinado cigar with a toothy Mexican San Andrés wrapper, made by Antonio Lam. Atlantic lists it in a Robusto Extra size.",
+  "released": null,
+  "production": "regular",
+  "sources": [
+   "https://atlanticcigar.com/reinado-grand-apex/"
+  ],
+  "notes": "Binder, filler, country and strength not published on the page.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Rigoletto",
+  "line": "Rigoletto",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Famous Smoke is blocked and no other source was fetched; web search was unavailable. Not confirmed.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Rock-A-Feller",
+  "line": "Limited Editions",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": "limited",
+  "sources": [
+   "https://atlanticcigar.com/rock-a-feller-limited-editions/"
+  ],
+  "notes": "This is a group page for separate releases (Art of Magic Wand Lonsdale 7x44, Art of Magic Cardician Toro), not one line. No blend details published. Each release would need its own entry.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Rocky Patel",
+  "line": "Matrix TAA Exclusive 2026",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Only seen as a name in Neptune's brand index; product page content could not be fetched.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Rocky Patel",
+  "line": "Olde World Corojo",
+  "found": true,
+  "officialName": "Olde World Reserve Corojo",
+  "wrapperLeaf": "Honduran Corojo",
+  "wrapperCategory": "Corojo",
+  "wrapperOrigin": "Honduras",
+  "binder": null,
+  "filler": "Nicaragua",
+  "country": "Honduras",
+  "factory": null,
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Robusto",
+    "length": 5.5,
+    "ring": 54
+   },
+   {
+    "name": "Toro",
+    "length": 6.5,
+    "ring": 52
+   }
+  ],
+  "flavors": [
+   "cedar",
+   "chestnut",
+   "hickory",
+   "almond",
+   "cayenne"
+  ],
+  "about": "The Corojo blend in Rocky Patel's Olde World Reserve family, with a Honduran Corojo wrapper and Nicaraguan long filler. Holt's lists Robusto and Toro sizes.",
+  "released": null,
+  "production": "regular",
+  "sources": [
+   "https://www.holts.com/cigars/all-cigar-brands/rocky-patel-olde-world-reserve-corojo.html"
+  ],
+  "notes": "Official name appears to be Olde World Reserve Corojo; check it is not already covered by the catalog's Olde World Reserve entry. Country is from Holt's.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Rocky Patel",
+  "line": "Olde World Maduro",
+  "found": true,
+  "officialName": "Olde World Reserve Maduro",
+  "wrapperLeaf": "Costa Rican Maduro",
+  "wrapperCategory": "Maduro/Broadleaf",
+  "wrapperOrigin": "Costa Rica",
+  "binder": null,
+  "filler": "Nicaragua, Costa Rica",
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Robusto",
+    "length": 5.5,
+    "ring": 54
+   },
+   {
+    "name": "Toro",
+    "length": 6.5,
+    "ring": 52
+   }
+  ],
+  "flavors": [
+   "pepper",
+   "earth",
+   "espresso",
+   "leather"
+  ],
+  "about": "The Maduro blend in Rocky Patel's Olde World Reserve family, with a dark Costa Rican wrapper. Holt's lists Robusto and Toro sizes.",
+  "released": null,
+  "production": "regular",
+  "sources": [
+   "https://www.holts.com/cigars/all-cigar-brands/rocky-patel-olde-world-reserve-maduro.html"
+  ],
+  "notes": "Official name appears to be Olde World Reserve Maduro; check it is not already covered by the catalog's Olde World Reserve entry. Holt's says handmade in Estelí, Nicaragua.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ }
+]

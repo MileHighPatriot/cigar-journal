@@ -1,0 +1,585 @@
+[
+ {
+  "brand": "Rocky Patel",
+  "line": "The Edge Corojo",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Corojo",
+  "wrapperCategory": "Corojo",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": "Nicaraguan",
+  "country": "Honduras",
+  "factory": null,
+  "strength": "Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Battalion",
+    "length": 6,
+    "ring": 60
+   },
+   {
+    "name": "Robusto",
+    "length": 5.5,
+    "ring": 50
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 52
+   },
+   {
+    "name": "Torpedo",
+    "length": 6,
+    "ring": 52
+   }
+  ],
+  "flavors": [
+   "cedar",
+   "spice"
+  ],
+  "about": "The Corojo version of Rocky Patel's The Edge, made in Honduras. A Maduro version is sold alongside it.",
+  "released": null,
+  "production": "regular",
+  "sources": [
+   "https://www.holts.com/cigars/all-cigar-brands/rocky-patel-the-edge.html",
+   "https://www.rockypatel.com/cigar/the-edge-corojo/"
+  ],
+  "notes": "Wrapper origin and binder not published on pages fetched. Rocky Patel's own page lists more sizes (Missile, Double Corona, B52, Howitzer) that the retailer does not show for Corojo, so they are left out.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Rojas",
+  "line": "Street Tacos Mictlan",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.neptunecigar.com/cigar/regius-white-label"
+  ],
+  "notes": "Only seen as a name and link on Neptune's brand index. Product page gave no details, so not confirmed.",
+  "verified": false,
+  "verifyNotes": "Not rechecked; found is false."
+ },
+ {
+  "brand": "Joya de Nicaragua",
+  "line": "Rosalones Connecticut",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuadorian Connecticut seed",
+  "wrapperCategory": "Connecticut",
+  "wrapperOrigin": "Ecuador",
+  "binder": "Nicaraguan",
+  "filler": "Nicaraguan",
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 50
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 52
+   }
+  ],
+  "flavors": [],
+  "about": "A Connecticut-seed wrapper blend from Joya de Nicaragua, imported by SAG Imports, with Nicaraguan interior tobaccos. It is the milder of two Rosalones versions.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.cigaraficionado.com/article/highlights-from-the-pca-trade-show"
+  ],
+  "notes": "Article says only 'milder' than the Reserva, so no strength rating recorded. Binder and filler are described only as Nicaraguan interior tobaccos. Reserva (Nicaraguan Habano Criollo wrapper) is a separate version. Sizes priced at $6.99 and $7.99.",
+  "verified": true,
+  "verifyNotes": "Rewrote about to drop the unsupported 'older brands' claim."
+ },
+ {
+  "brand": "Royal Symbols",
+  "line": "Royal Symbols",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuador Habano",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": "Ecuador",
+  "binder": null,
+  "filler": "Dominican long filler",
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Churchill",
+    "length": 7,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "cedar",
+   "coffee bean",
+   "cocoa",
+   "pepper",
+   "baking spices"
+  ],
+  "about": "A handmade bundle cigar rolled in the Dominican Republic with an Ecuadorian Habano wrapper.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/all-cigar-brands/royal-symbols.html"
+  ],
+  "notes": "Sold as a bundle. Page does not use the word premium and does not name the binder.",
+  "verified": true,
+  "verifyNotes": "Production set to null; page only shows it out of stock. Rest matches."
+ },
+ {
+  "brand": "Rustico",
+  "line": "Habano",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuadorian Cuban Seed Habano",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": "Ecuador",
+  "binder": null,
+  "filler": null,
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "A Dominican-made cigar with an Ecuadorian Cuban seed Habano wrapper, sold in Toro, Robusto and Gordo.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://atlanticcigar.com/brands/Rustico-Habano.html"
+  ],
+  "notes": "Binder, filler, strength, dimensions not published on the page. Page does not confirm a bundle or regular status.",
+  "verified": true,
+  "verifyNotes": "Removed unsupported bundle and production claims."
+ },
+ {
+  "brand": "AJ Fernandez",
+  "line": "San Lotano Connecticut",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuadorian-grown Connecticut seed",
+  "wrapperCategory": "Connecticut",
+  "wrapperOrigin": "Ecuador",
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": "Mild-Medium",
+  "body": null,
+  "sizes": [],
+  "flavors": [
+   "nuts",
+   "wood",
+   "creamy"
+  ],
+  "about": "A mild to medium blend in the AJ Fernandez San Lotano Requiem lineup, sold in Toro, Robusto, Gran Toro and Churchill sizes.",
+  "released": null,
+  "production": "regular",
+  "sources": [
+   "https://atlanticcigar.com/brands/San-Lotano-Connecticut.html"
+  ],
+  "notes": "Dimensions, binder, filler not published on the page.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "AJ Fernandez",
+  "line": "San Lotano Habano",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "A San Lotano blend by AJ Fernandez, sold in Churchill, Toro, Robusto and Gran Toro.",
+  "released": null,
+  "production": "regular",
+  "sources": [
+   "https://atlanticcigar.com/brands/San-Lotano-Habano.html"
+  ],
+  "notes": "Wrapper, binder, filler, strength, dimensions not published on the page. Retailer text says only that it is aimed at full-bodied smokers, so no strength rating recorded.",
+  "verified": true,
+  "verifyNotes": "Strength set to null (only an inference); rewrote about."
+ },
+ {
+  "brand": "AJ Fernandez",
+  "line": "San Lotano Maduro",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "San Andres maduro",
+  "wrapperCategory": "San Andrés",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": "Nicaragua",
+  "factory": "Tabacalera Fernandez",
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "A box-pressed AJ Fernandez blend with a San Andres maduro wrapper, in Churchill, Toro, Robusto and Gran Toro.",
+  "released": null,
+  "production": "regular",
+  "sources": [
+   "https://atlanticcigar.com/brands/San-Lotano-Maduro.html"
+  ],
+  "notes": "Binder, filler, strength, dimensions not published on the page.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "San Lotano",
+  "line": "Requiem",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.famous-smoke.com/brands"
+  ],
+  "notes": "Brand page would not load; could not confirm. Atlantic Cigar lists San Lotano Requiem lineup as the Connecticut, Habano and Maduro blends, so this may be the same cigars.",
+  "verified": false,
+  "verifyNotes": "Not rechecked; found is false."
+ },
+ {
+  "brand": "AJ Fernandez",
+  "line": "San Lotano Small Batch Habano",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "A small-batch Habano by AJ Fernandez under the San Lotano name, in Gordo, Toro and Robusto.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://atlanticcigar.com/san-lotano-small-batch-habano/"
+  ],
+  "notes": "Page gives no blend, strength, dimensions or limited status.",
+  "verified": true,
+  "verifyNotes": "Production set to null; the page does not say limited."
+ },
+ {
+  "brand": "Santa Fe",
+  "line": "Santa Fe",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.famous-smoke.com/brands"
+  ],
+  "notes": "Famous Smoke brand page would not load; no other source fetched, so not confirmed.",
+  "verified": false,
+  "verifyNotes": "Not rechecked; found is false."
+ },
+ {
+  "brand": "Sarzedas",
+  "line": "Sarzedas",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.famous-smoke.com/brands"
+  ],
+  "notes": "Famous Smoke brand page would not load; no other source fetched, so not confirmed.",
+  "verified": false,
+  "verifyNotes": "Not rechecked; found is false."
+ },
+ {
+  "brand": "Savoy",
+  "line": "Savoy",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Connecticut Shade",
+  "wrapperCategory": "Connecticut",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": "Dominican long filler",
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Churchill",
+    "length": 7,
+    "ring": 50
+   },
+   {
+    "name": "Gordo",
+    "length": 6,
+    "ring": 60
+   },
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 50
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 50
+   },
+   {
+    "name": "Torpedo",
+    "length": 6.5,
+    "ring": 52
+   }
+  ],
+  "flavors": [
+   "cedar",
+   "almond",
+   "toast",
+   "coffee bean",
+   "creamy"
+  ],
+  "about": "A handmade bundle cigar from the Dominican Republic with a Connecticut Shade wrapper.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/all-cigar-brands/savoy.html"
+  ],
+  "notes": "Binder not published. Sold in bundles of 20; page shows it out of stock.",
+  "verified": true,
+  "verifyNotes": "Production set to null; page only shows it out of stock. Rest matches."
+ },
+ {
+  "brand": "Dunbarton",
+  "line": "Sin Compromiso Core",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Seleccion No. 2 Torpedo",
+    "length": 6,
+    "ring": 52
+   },
+   {
+    "name": "Seleccion No. 4 Parejo",
+    "length": 5,
+    "ring": 54
+   },
+   {
+    "name": "Seleccion No. 5 Parejo",
+    "length": 6,
+    "ring": 54
+   },
+   {
+    "name": "Seleccion No. 7 Parejo",
+    "length": 7,
+    "ring": 56
+   },
+   {
+    "name": "Seleccion Intrepido",
+    "length": 5.63,
+    "ring": 46
+   },
+   {
+    "name": "Seleccion Paladin de Saka",
+    "length": 7,
+    "ring": 52
+   }
+  ],
+  "flavors": [],
+  "about": "A line from Dunbarton Tobacco & Trust, the company founded by Steve Saka, sold as numbered Seleccion sizes.",
+  "released": null,
+  "production": "regular",
+  "sources": [
+   "https://atlanticcigar.com/sin-compromiso/"
+  ],
+  "notes": "Listing page only: no blend, country, factory, strength or flavors. Whether the line is called Core is not shown; the page lists Seleccion sizes.",
+  "verified": true,
+  "verifyNotes": "Removed award and score claims the page did not show; rewrote about."
+ },
+ {
+  "brand": "Skandinavik",
+  "line": "Skandinavik",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.famous-smoke.com/brands"
+  ],
+  "notes": "Famous Smoke brand page would not load; no other source fetched, so not confirmed.",
+  "verified": false,
+  "verifyNotes": "Not rechecked; found is false."
+ },
+ {
+  "brand": "Smokin' Sandwich",
+  "line": "Smokin' Sandwich",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/all-cigar-brands/smokin-sandwich.html"
+  ],
+  "notes": "Holt's lists it as a bundle with a Sumatra wrapper, Mild-Medium, Dominican Republic, Churchill 7x50, Robusto 5x50, Toro 6x50, but nothing says it is handmade premium, so not confirmed.",
+  "verified": false,
+  "verifyNotes": "Not rechecked; found is false."
+ },
+ {
+  "brand": "Sobremesa",
+  "line": "Core",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://atlanticcigar.com/sobremesa/"
+  ],
+  "notes": "Atlantic page lists only Solita sizes (Red, Toro, Robusto, Short Churchill, Churchill en Cedros); no line called Core was confirmed.",
+  "verified": false,
+  "verifyNotes": "Not rechecked; found is false."
+ },
+ {
+  "brand": "Soledad",
+  "line": "Soledad",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.famous-smoke.com/brands"
+  ],
+  "notes": "Famous Smoke brand page would not load; no other source fetched, so not confirmed.",
+  "verified": false,
+  "verifyNotes": "Not rechecked; found is false."
+ }
+]

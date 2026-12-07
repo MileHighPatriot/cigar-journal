@@ -1,0 +1,330 @@
+[
+ {
+  "brand": "AJ Fernandez",
+  "line": "Empress of Cuba Connecticut",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Connecticut",
+  "wrapperCategory": "Connecticut",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 52
+   }
+  ],
+  "flavors": [],
+  "about": "A Nicaraguan-made AJ Fernandez cigar with a Connecticut wrapper, listed by a retailer in a 5 x 52 robusto.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.buitragocigars.com/aj-fernandez-empress-of-cuba-connecticut-cigars-16ct-box/"
+  ],
+  "notes": "Only a retailer page was fetched. Binder, filler and flavor notes not published there. Thompson page not read.",
+  "verified": true,
+  "verifyNotes": "Page shows only the Robusto 5 x 52; removed the claim of toro and churchill sizes from about. Wrapper, country and strength match."
+ },
+ {
+  "brand": "AJ Fernandez",
+  "line": "Empress of Cuba Habano",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Habano",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 52
+   }
+  ],
+  "flavors": [],
+  "about": "A Nicaraguan-made AJ Fernandez cigar with a Habano wrapper, listed by a retailer in a 6 x 52 toro.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://buitragocigars.com/aj-fernandez-empress-of-cuba-habano-toro-cigars-16ct-box"
+  ],
+  "notes": "Only a retailer page was fetched. Binder, filler and flavor notes not published there.",
+  "verified": true,
+  "verifyNotes": "Page shows only the Toro 6 x 52; removed the claim of other sizes from about. Wrapper, country and strength match."
+ },
+ {
+  "brand": "AJ Fernandez",
+  "line": "Empress of Cuba Maduro",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [
+   "cocoa",
+   "espresso",
+   "earth",
+   "charred wood"
+  ],
+  "about": "A Maduro version of the AJ Fernandez Empress of Cuba cigar, reviewed by Cigar World.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.cigarworld.com/cigars/review/empress-of-cuba/"
+  ],
+  "notes": "Review page gives no wrapper, blend, size or strength. Only the name and tasting notes are confirmed.",
+  "verified": true,
+  "verifyNotes": "Matches the sources. Review confirms the Maduro name and the cocoa, espresso, earth and charred wood notes; no blend, size or strength published."
+ },
+ {
+  "brand": "AJ Fernandez",
+  "line": "Havoc",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "No page fetched in this run shows Havoc (JR and Cigars.com pages returned empty or 404).",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "AJ Fernandez",
+  "line": "Last Call Habano Corticas",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Corticas is a size of the Last Call line, which the catalog already has (Last Call, Last Call Maduro). Not fetched.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "AJ Fernandez",
+  "line": "New World by AJ Fernandez",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Same cigar as catalog line New World.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "AJ Fernandez",
+  "line": "Nicaraguan Series",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Nicaraguan",
+  "wrapperCategory": null,
+  "wrapperOrigin": "Nicaragua",
+  "binder": "Nicaraguan",
+  "filler": "Nicaraguan",
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Rothschild",
+    "length": 4.5,
+    "ring": 52
+   },
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 52
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 52
+   },
+   {
+    "name": "Churchill",
+    "length": 7,
+    "ring": 48
+   }
+  ],
+  "flavors": [
+   "earth",
+   "dark chocolate",
+   "chili pepper",
+   "malted milk",
+   "caramel",
+   "raisins",
+   "almond",
+   "hazelnut",
+   "coffee",
+   "dark berry",
+   "allspice",
+   "black pepper"
+  ],
+  "about": "A Nicaraguan puro blended by AJ Fernandez from aged Nicaraguan tobaccos, listed in four sizes.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.cigarplace.biz/all-brands/nicaraguan-series-by-aj-fernandez.html"
+  ],
+  "notes": "Release year not stated. Retail search snippets called it medium-bodied. Page also lists a sampler, not counted as a size.",
+  "verified": true,
+  "verifyNotes": "Size 4.5 x 52 is named Rothschild on the page, not Corona Gorda; fixed. Other fields match."
+ },
+ {
+  "brand": "AJ Fernandez",
+  "line": "Ramon Allones Special Selection",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "No page fetched in this run shows Ramon Allones Special Selection (Cigars International refused). Search snippets only; may be a real separate line, worth a recheck.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "AJ Fernandez",
+  "line": "Rosa de Guadalupe",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Mexican San Andres",
+  "wrapperCategory": "San Andrés",
+  "wrapperOrigin": "Mexico",
+  "binder": "Nicaraguan",
+  "filler": "Nicaraguan",
+  "country": "Nicaragua",
+  "factory": "Tabacalera AJ Fernandez Cigars de Nicaragua S.A.",
+  "strength": "Medium",
+  "body": "Medium-Full",
+  "sizes": [
+   {
+    "name": "Gordo",
+    "length": 6,
+    "ring": 60
+   },
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 56
+   },
+   {
+    "name": "Toro",
+    "length": 6.2,
+    "ring": 54
+   }
+  ],
+  "flavors": [
+   "chocolate",
+   "baking spice",
+   "stone fruit",
+   "pepper",
+   "leather",
+   "dried fruit",
+   "earth",
+   "bread",
+   "cedar",
+   "coffee"
+  ],
+  "about": "An AJ Fernandez blend with a Mexican San Andres wrapper over Nicaraguan binder and filler, released in 2019.",
+  "released": 2019,
+  "production": null,
+  "sources": [
+   "https://blindmanspuff.com/?p=37307"
+  ],
+  "notes": "Strength Medium; reviewers there rated body Medium-Full. Flavors are panel notes on the Toro.",
+  "verified": true,
+  "verifyNotes": "Removed production 'regular', which the page does not state; set body to Medium-Full as the page rates it. Other fields match."
+ },
+ {
+  "brand": "AJ Fernandez",
+  "line": "San Lotano Requiem",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Family name; catalog already has San Lotano Requiem Connecticut, Habano and Maduro.",
+  "verified": false,
+  "verifyNotes": ""
+ }
+]

@@ -1,0 +1,490 @@
+[
+ {
+  "brand": "Oliva",
+  "line": "Protege Habano",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Not confirmed: the retailer pages (Cigars International, Thompson) refused automated reading and no other fetchable page showed this wrapper line.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Oliva",
+  "line": "Protege Maduro",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Not confirmed: the retailer pages refused automated reading and no other fetchable page showed it.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Oliva",
+  "line": "Protege Sumatra",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Not confirmed: the retailer pages refused automated reading and no other fetchable page showed it.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Oliva",
+  "line": "Saison Maduro",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Not confirmed: Cigars International, Cigora and Pipes and Cigars pages refused automated reading and no other fetchable page showed it. Search snippets suggest a Broadleaf maduro wrapper, but nothing was fetched.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Oliva",
+  "line": "Serie G Cameroon",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Cameroon",
+  "wrapperCategory": "Cameroon",
+  "wrapperOrigin": "Cameroon",
+  "binder": "Nicaragua",
+  "filler": "Nicaragua",
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Mild-Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Robusto",
+    "length": 4.5,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "nutty",
+   "cedar",
+   "coffee"
+  ],
+  "about": "An Oliva Serie G cigar with a Cameroon wrapper, made in Nicaragua.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://atlanticcigar.com/oliva-serie-g-cameroon-robusto/"
+  ],
+  "notes": "Atlantic Cigar lists the binder as Nicaraguan but its text says Cuban-seed Habano binder; kept Nicaragua. Atlantic rates it mild to medium. Only the Robusto size has dimensions on the page. The earlier claim of a rename from Grand Cameroon was not on the fetched page and was removed. The Cigar Aficionado page was not re-fetched.",
+  "verified": true,
+  "verifyNotes": "Removed unsupported rename claim, set strength Mild-Medium from Atlantic, dropped the Cigar Aficionado source (not fetched), rewrote about."
+ },
+ {
+  "brand": "Oliva",
+  "line": "Wrath by Oliva Cameroon",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Cameroon",
+  "wrapperCategory": "Cameroon",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 50
+   },
+   {
+    "name": "Churchill",
+    "length": 7,
+    "ring": 50
+   },
+   {
+    "name": "Gordo",
+    "length": 6,
+    "ring": 60
+   }
+  ],
+  "flavors": [],
+  "about": "A Wrath by Oliva cigar with a Cameroon wrapper, listed as made in Nicaragua.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.buitragocigars.com/wrath-cameroon-by-oliva/"
+  ],
+  "notes": "Single retailer page (Buitrago). Binder, filler, strength not published. Wrapper origin not stated. Flavor profile listed only as complex and bold, so flavors left empty.",
+  "verified": true,
+  "verifyNotes": "Removed unsupported 'Nicaraguan tobacco blend' claim from about. Rest matches the source."
+ },
+ {
+  "brand": "Oliva",
+  "line": "Wrath by Oliva Habano",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Not confirmed: Thompson page refused reading and no fetchable page showed a Habano Wrath.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Oliva",
+  "line": "Wrath by Oliva Maduro",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Nicaraguan Maduro",
+  "wrapperCategory": "Maduro/Broadleaf",
+  "wrapperOrigin": "Nicaragua",
+  "binder": null,
+  "filler": null,
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 54
+   },
+   {
+    "name": "Churchill",
+    "length": 7,
+    "ring": 50
+   },
+   {
+    "name": "Gordo",
+    "length": 6,
+    "ring": 60
+   }
+  ],
+  "flavors": [],
+  "about": "A Wrath by Oliva cigar with a Nicaraguan maduro wrapper, rated full-bodied by the retailer.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://buitragocigars.com/wrath-maduro-by-oliva"
+  ],
+  "notes": "Only one retailer page fetched (Buitrago): Nicaraguan maduro wrapper. A search snippet from another retailer claimed a Connecticut Broadleaf wrapper and Mexican binder, but that page was not fetched. Binder and filler not published on the fetched page.",
+  "verified": true,
+  "verifyNotes": "Tidied about. Fields match the Buitrago page."
+ },
+ {
+  "brand": "Oliveros",
+  "line": "Gran Retorno Habano",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Nicaraguan Habano",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": "Nicaragua",
+  "binder": "Nicaragua",
+  "filler": "Nicaragua",
+  "country": "Nicaragua",
+  "factory": "Plasencia S.A.",
+  "strength": "Medium",
+  "body": "Medium",
+  "sizes": [
+   {
+    "name": "Swing",
+    "length": 6,
+    "ring": 50
+   },
+   {
+    "name": "Banjo",
+    "length": 4.5,
+    "ring": 52
+   },
+   {
+    "name": "Fiddle",
+    "length": 6,
+    "ring": 54
+   }
+  ],
+  "flavors": [
+   "earth",
+   "cream",
+   "red licorice",
+   "red pepper"
+  ],
+  "about": "A Nicaraguan puro in the Oliveros Gran Retorno line with a Habano wrapper, released in 2020.",
+  "released": 2020,
+  "production": null,
+  "sources": [
+   "https://cigar-coop.com/2021/06/cigar-review-oliveros-gran-retorno-habano-swing-2020-by-boutique-blends-cigars.html"
+  ],
+  "notes": "Cigar Coop's own text is inconsistent (Habano wrapper in the blend box, 'maduro wrapper' in the vitola section). Search snippets said some retailers list an Ecuadorian Habano wrapper; not fetched. Production status not published.",
+  "verified": true,
+  "verifyNotes": "Removed unsupported 'extra-aged' claim from about. Fields match Cigar Coop."
+ },
+ {
+  "brand": "Oliveros",
+  "line": "Gran Retorno Maduro",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Nicaraguan maduro",
+  "wrapperCategory": "Maduro/Broadleaf",
+  "wrapperOrigin": "Nicaragua",
+  "binder": "Nicaragua",
+  "filler": "Nicaragua",
+  "country": "Nicaragua",
+  "factory": "Plasencia S.A.",
+  "strength": "Medium",
+  "body": "Medium",
+  "sizes": [
+   {
+    "name": "Swing",
+    "length": 6,
+    "ring": 50
+   },
+   {
+    "name": "Banjo",
+    "length": 4.5,
+    "ring": 52
+   },
+   {
+    "name": "Fiddle",
+    "length": 6,
+    "ring": 54
+   }
+  ],
+  "flavors": [
+   "coffee",
+   "earth",
+   "fruit",
+   "cedar",
+   "black pepper"
+  ],
+  "about": "The maduro-wrapped Nicaraguan puro in Oliveros's Gran Retorno line, released in 2020.",
+  "released": 2020,
+  "production": null,
+  "sources": [
+   "https://cigar-coop.com/2021/04/cigar-review-oliveros-gran-retorno-maduro-swing-2020-by-boutique-blends-cigars.html"
+  ],
+  "notes": "Cigar Coop says strength rises to medium-full in the second half. Its spec list shows a Honduran Connecticut wrapper, which conflicts with its own text and was treated as an error.",
+  "verified": true,
+  "verifyNotes": "Added Banjo and Fiddle sizes listed on the page. Rest matches."
+ },
+ {
+  "brand": "Omar Ortez",
+  "line": "Connecticut",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuadorian Connecticut",
+  "wrapperCategory": "Connecticut",
+  "wrapperOrigin": "Ecuador",
+  "binder": "Nicaragua",
+  "filler": "Nicaragua",
+  "country": "Nicaragua",
+  "factory": "Agroindustrial Nicaraguense de Tabacos S.A.",
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 54
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 54
+   },
+   {
+    "name": "Magnum",
+    "length": 6,
+    "ring": 60
+   }
+  ],
+  "flavors": [],
+  "about": "A Connecticut-wrapped addition to the Omar Ortez line, distributed by Altadis U.S.A. and rolled in Nicaragua.",
+  "released": 2022,
+  "production": null,
+  "sources": [
+   "https://cigar-coop.com/2022/07/cigar-news-altadis-u-s-a-to-launch-omar-ortez-connecticuts.html"
+  ],
+  "notes": "Strength and flavors not stated in the fetched article.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Oscar Valladares",
+  "line": "Earth By Oscar Daily Edition",
+  "found": true,
+  "officialName": "Earth by Oscar Daily Edition",
+  "wrapperLeaf": "Honduran Sun Grown Corojo",
+  "wrapperCategory": "Corojo",
+  "wrapperOrigin": "Honduras",
+  "binder": "Honduras",
+  "filler": "Honduras (Copan), Nicaragua",
+  "country": "Honduras",
+  "factory": null,
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "hearty woods",
+   "cooking spices",
+   "black pepper",
+   "cinnamon",
+   "sweetness",
+   "earth"
+  ],
+  "about": "A Daily Edition blend by Oscar Valladares with a Honduran sun-grown Corojo wrapper and Honduran and Nicaraguan filler.",
+  "released": null,
+  "production": "limited",
+  "sources": [
+   "https://cigarsdaily.com/product/earth-by-oscar-daily-edition-corojo-robusto-5x50"
+  ],
+  "notes": "Cigars Daily lists a Daily Edition Limited Production, a Cigars Daily exclusive. The 6x52 Toro was not confirmed.",
+  "verified": true,
+  "verifyNotes": "Set production to limited from the Cigars Daily page. Dropped the Cigar World source (not fetched). Rest matches."
+ },
+ {
+  "brand": "Padron",
+  "line": "Black",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Duplicate: the Padron Black series is already in the catalog as Black No. 52, 89, 100, 200, PB-97 and PB-99; 'Black' alone is the family name, not a blend.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Padron",
+  "line": "Black Maduro",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Duplicate: the Padron Black series is already in the catalog as Black PB-97, PB-99 and the Black No. lines; this is the maduro wrapper of that family, not its own blend.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Padron",
+  "line": "Black Natural",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Duplicate: the Padron Black series is already in the catalog as Black No. 52, 89, 100, 200, PB-97 and PB-99; this is the natural wrapper of that family, not its own blend.",
+  "verified": false,
+  "verifyNotes": ""
+ }
+]

@@ -1,0 +1,571 @@
+[
+  {
+    "brand": "Dolce Vita",
+    "line": "Cafe Edition Barberpole",
+    "found": true,
+    "officialName": null,
+    "wrapperLeaf": "Connecticut Broadleaf",
+    "wrapperCategory": null,
+    "wrapperOrigin": null,
+    "binder": null,
+    "filler": "Dominican",
+    "country": "Dominican Republic",
+    "factory": null,
+    "strength": "Mild",
+    "body": null,
+    "sizes": [
+      {
+        "name": "Robusto Grande",
+        "length": 5,
+        "ring": 54
+      }
+    ],
+    "flavors": [
+      "coffee"
+    ],
+    "about": "A coffee-themed barberpole cigar with two wrapper shades twisted together, rolled in the Dominican Republic.",
+    "released": null,
+    "production": null,
+    "sources": [
+      "https://www.buitragocigars.com/dolce-vita-cafe-coffee-barberpole-cigars-edition-robusto-grande-20ct.-box"
+    ],
+    "notes": "Buitrago names a Connecticut Broadleaf wrapper; a second retailer (not fetched in this check) reportedly differs. Binder not published.",
+    "verified": true,
+    "verifyNotes": "Removed Torpedo size and the CigarFinder source (not seen on the fetched page); wrapper category set to null because Connecticut Broadleaf is ambiguous. Rest matches."
+  },
+  {
+    "brand": "Dolce Vita",
+    "line": "Cafe Edition Connecticut",
+    "found": false,
+    "officialName": null,
+    "wrapperLeaf": null,
+    "wrapperCategory": null,
+    "wrapperOrigin": null,
+    "binder": null,
+    "filler": null,
+    "country": null,
+    "factory": null,
+    "strength": null,
+    "body": null,
+    "sizes": [],
+    "flavors": [],
+    "about": "",
+    "released": null,
+    "production": null,
+    "sources": [],
+    "notes": "No page fetched shows a dedicated Cafe Edition Connecticut line; only mentioned in passing on the Maduro page. Thompson refused.",
+    "verified": false,
+    "verifyNotes": ""
+  },
+  {
+    "brand": "Dolce Vita",
+    "line": "Cafe Edition Maduro",
+    "found": false,
+    "officialName": null,
+    "wrapperLeaf": null,
+    "wrapperCategory": null,
+    "wrapperOrigin": null,
+    "binder": null,
+    "filler": null,
+    "country": null,
+    "factory": null,
+    "strength": null,
+    "body": null,
+    "sizes": [],
+    "flavors": [],
+    "about": "",
+    "released": null,
+    "production": null,
+    "sources": [],
+    "notes": "CigarFinder page seen but does not say handmade; no source confirms it as a handmade line. Thompson refused (403).",
+    "verified": false,
+    "verifyNotes": ""
+  },
+  {
+    "brand": "Dolce Vita",
+    "line": "Exotic",
+    "found": false,
+    "officialName": null,
+    "wrapperLeaf": null,
+    "wrapperCategory": null,
+    "wrapperOrigin": null,
+    "binder": null,
+    "filler": null,
+    "country": null,
+    "factory": null,
+    "strength": null,
+    "body": null,
+    "sizes": [],
+    "flavors": [],
+    "about": "",
+    "released": null,
+    "production": null,
+    "sources": [],
+    "notes": "No page found for this line.",
+    "verified": false,
+    "verifyNotes": ""
+  },
+  {
+    "brand": "Dolce Vita",
+    "line": "Liqueurs",
+    "found": true,
+    "officialName": null,
+    "wrapperLeaf": "Connecticut",
+    "wrapperCategory": "Connecticut",
+    "wrapperOrigin": null,
+    "binder": null,
+    "filler": "Dominican",
+    "country": "Dominican Republic",
+    "factory": null,
+    "strength": "Mild-Medium",
+    "body": null,
+    "sizes": [
+      {
+        "name": "Toro",
+        "length": 6,
+        "ring": 50
+      }
+    ],
+    "flavors": [
+      "amaretto"
+    ],
+    "about": "A liqueur-infused Connecticut-wrapped cigar rolled in the Dominican Republic; the page reviewed is the Amaretto Toro.",
+    "released": null,
+    "production": null,
+    "sources": [
+      "https://www.buitragocigars.com/dolce-vita-liqueurs-connecticut-toro---amaretto-cigars-20ct.-box"
+    ],
+    "notes": "Only the Amaretto Toro was seen; other liqueur flavors not confirmed. Thompson page refused (403).",
+    "verified": true,
+    "verifyNotes": "Matches the sources (Amaretto Toro page only)."
+  },
+  {
+    "brand": "Dolce Vita",
+    "line": "Mini",
+    "found": true,
+    "officialName": "Dolce Vita Minis",
+    "wrapperLeaf": "Connecticut",
+    "wrapperCategory": "Connecticut",
+    "wrapperOrigin": null,
+    "binder": null,
+    "filler": "Dominican",
+    "country": "Dominican Republic",
+    "factory": null,
+    "strength": "Mild-Medium",
+    "body": null,
+    "sizes": [
+      {
+        "name": "Cigarillo",
+        "length": 3.5,
+        "ring": 20
+      }
+    ],
+    "flavors": [],
+    "about": "A small handmade cigarillo with a Connecticut wrapper and Dominican filler, sold in 100-count boxes.",
+    "released": null,
+    "production": null,
+    "sources": [
+      "https://buitragocigars.com/dolce-vita-minis-mini-cigarillos---cafe-light-connecticut-100ct.-box"
+    ],
+    "notes": "Page seen is the Cafe Light Connecticut variant; Minis come in several variants. A cigarillo, so borderline as a premium line.",
+    "verified": true,
+    "verifyNotes": "Matches the Cafe Light Connecticut page; page lists no flavor notes. Handmade per page."
+  },
+  {
+    "brand": "Don Augusto",
+    "line": "Connecticut",
+    "found": false,
+    "officialName": null,
+    "wrapperLeaf": null,
+    "wrapperCategory": null,
+    "wrapperOrigin": null,
+    "binder": null,
+    "filler": null,
+    "country": null,
+    "factory": null,
+    "strength": null,
+    "body": null,
+    "sizes": [],
+    "flavors": [],
+    "about": "",
+    "released": null,
+    "production": null,
+    "sources": [],
+    "notes": "No fetchable page found; Thompson refused (403).",
+    "verified": false,
+    "verifyNotes": ""
+  },
+  {
+    "brand": "Don Augusto",
+    "line": "Maduro",
+    "found": false,
+    "officialName": null,
+    "wrapperLeaf": null,
+    "wrapperCategory": null,
+    "wrapperOrigin": null,
+    "binder": null,
+    "filler": null,
+    "country": null,
+    "factory": null,
+    "strength": null,
+    "body": null,
+    "sizes": [],
+    "flavors": [],
+    "about": "",
+    "released": null,
+    "production": null,
+    "sources": [],
+    "notes": "No fetchable page found; Thompson refused (403).",
+    "verified": false,
+    "verifyNotes": ""
+  },
+  {
+    "brand": "Don Lino",
+    "line": "Casa Verde",
+    "found": true,
+    "officialName": null,
+    "wrapperLeaf": "Candela",
+    "wrapperCategory": "Candela",
+    "wrapperOrigin": null,
+    "binder": "Dominican",
+    "filler": "Dominican",
+    "country": "Dominican Republic",
+    "factory": null,
+    "strength": "Mild",
+    "body": null,
+    "sizes": [
+      {
+        "name": "Robusto",
+        "length": 5,
+        "ring": 50
+      },
+      {
+        "name": "Toro",
+        "length": 6,
+        "ring": 50
+      },
+      {
+        "name": "Churchill",
+        "length": 7,
+        "ring": 50
+      }
+    ],
+    "flavors": [
+      "green tea",
+      "hay",
+      "buttered toast",
+      "fennel"
+    ],
+    "about": "A mild Candela-wrapped bundle cigar from the Don Lino range, with all-Dominican binder and filler.",
+    "released": null,
+    "production": null,
+    "sources": [
+      "https://www.holts.com/cigars/bundle-heaven/don-lino-casa-verde.html"
+    ],
+    "notes": "Holt's page used (Holt's carries Don Lino). Wrapper origin not published.",
+    "verified": true,
+    "verifyNotes": "Matches the source. Binder 'Dominican' comes from the page's all-Dominican blend statement."
+  },
+  {
+    "brand": "Don Lino",
+    "line": "Fumas",
+    "found": true,
+    "officialName": null,
+    "wrapperLeaf": "Sumatra",
+    "wrapperCategory": "Sumatra",
+    "wrapperOrigin": null,
+    "binder": null,
+    "filler": null,
+    "country": "Dominican Republic",
+    "factory": null,
+    "strength": "Medium",
+    "body": null,
+    "sizes": [
+      {
+        "name": "Robusto",
+        "length": 5,
+        "ring": 50
+      },
+      {
+        "name": "Toro",
+        "length": 6,
+        "ring": 50
+      },
+      {
+        "name": "Churchill",
+        "length": 7,
+        "ring": 50
+      }
+    ],
+    "flavors": [
+      "wood",
+      "nougat",
+      "cedar",
+      "earth"
+    ],
+    "about": "A medium Don Lino bundle cigar with a Sumatra wrapper, rolled in the Dominican Republic.",
+    "released": null,
+    "production": null,
+    "sources": [
+      "https://www.holts.com/cigars/bundle-heaven/don-lino-fumas.html"
+    ],
+    "notes": "Page says tobaccos are grown in Nicaragua and calls the filler a Cuban-sandwich blend; binder not published. A Connecticut version (Fumas Connecticut) also exists at Holt's, not researched.",
+    "verified": true,
+    "verifyNotes": "Matches the sources."
+  },
+  {
+    "brand": "Don Lino",
+    "line": "Habanitos",
+    "found": false,
+    "officialName": null,
+    "wrapperLeaf": null,
+    "wrapperCategory": null,
+    "wrapperOrigin": null,
+    "binder": null,
+    "filler": null,
+    "country": null,
+    "factory": null,
+    "strength": null,
+    "body": null,
+    "sizes": [],
+    "flavors": [],
+    "about": "",
+    "released": null,
+    "production": null,
+    "sources": [],
+    "notes": "No fetched page shows it (Mike's search empty); a search snippet said it may be discontinued.",
+    "verified": false,
+    "verifyNotes": ""
+  },
+  {
+    "brand": "Don Lino",
+    "line": "Millennium",
+    "found": true,
+    "officialName": null,
+    "wrapperLeaf": "Cuban-seed Sun Grown",
+    "wrapperCategory": "Natural/Sun Grown",
+    "wrapperOrigin": null,
+    "binder": null,
+    "filler": "Aged Dominican long filler",
+    "country": "Dominican Republic",
+    "factory": null,
+    "strength": "Medium",
+    "body": null,
+    "sizes": [
+      {
+        "name": "Robusto",
+        "length": 5,
+        "ring": 50
+      },
+      {
+        "name": "Toro",
+        "length": 6,
+        "ring": 50
+      },
+      {
+        "name": "Churchill",
+        "length": 7,
+        "ring": 50
+      }
+    ],
+    "flavors": [
+      "cedar",
+      "spice",
+      "leather",
+      "coffee bean",
+      "cocoa"
+    ],
+    "about": "A medium Don Lino cigar with a Cuban-seed sun grown wrapper and aged Dominican long filler.",
+    "released": null,
+    "production": null,
+    "sources": [
+      "https://www.holts.com/cigars/all-cigar-brands/don-lino-millennium.html"
+    ],
+    "notes": "Binder not published.",
+    "verified": true,
+    "verifyNotes": "Matches the sources."
+  },
+  {
+    "brand": "Don Lino",
+    "line": "Trojan Horse",
+    "found": true,
+    "officialName": null,
+    "wrapperLeaf": "Ecuador Habano (Habano Rosado)",
+    "wrapperCategory": "Habano",
+    "wrapperOrigin": "Ecuador",
+    "binder": null,
+    "filler": "Dominican long filler",
+    "country": "Dominican Republic",
+    "factory": null,
+    "strength": "Medium",
+    "body": null,
+    "sizes": [
+      {
+        "name": "Robusto",
+        "length": 5,
+        "ring": 50
+      },
+      {
+        "name": "Toro",
+        "length": 6,
+        "ring": 50
+      },
+      {
+        "name": "Churchill",
+        "length": 7,
+        "ring": 50
+      },
+      {
+        "name": "Gordo",
+        "length": 6,
+        "ring": 60
+      },
+      {
+        "name": "Torpedo",
+        "length": 6.5,
+        "ring": 52
+      },
+      {
+        "name": "Gladiator",
+        "length": 7,
+        "ring": 60
+      }
+    ],
+    "flavors": [
+      "cedar",
+      "cocoa",
+      "coffee bean",
+      "oak",
+      "spice"
+    ],
+    "about": "A medium Don Lino cigar with an Ecuadorian Habano Rosado wrapper over Dominican long filler, sold in six sizes.",
+    "released": null,
+    "production": null,
+    "sources": [
+      "https://www.holts.com/cigars/bundle-heaven/don-lino-trojan-horse.html"
+    ],
+    "notes": "Binder not published. Gladiator listed as sold out.",
+    "verified": true,
+    "verifyNotes": "Matches the sources. Page text says five sizes but lists six; six kept."
+  },
+  {
+    "brand": "Don Osvaldo",
+    "line": "Cheroots Connecticut",
+    "found": false,
+    "officialName": null,
+    "wrapperLeaf": null,
+    "wrapperCategory": null,
+    "wrapperOrigin": null,
+    "binder": null,
+    "filler": null,
+    "country": null,
+    "factory": null,
+    "strength": null,
+    "body": null,
+    "sizes": [],
+    "flavors": [],
+    "about": "",
+    "released": null,
+    "production": null,
+    "sources": [],
+    "notes": "CigarFinder page shows a 3 x 38 cheroot with combo filler; not shown as a handmade premium line.",
+    "verified": false,
+    "verifyNotes": ""
+  },
+  {
+    "brand": "Don Osvaldo",
+    "line": "Cheroots Maduro",
+    "found": false,
+    "officialName": null,
+    "wrapperLeaf": null,
+    "wrapperCategory": null,
+    "wrapperOrigin": null,
+    "binder": null,
+    "filler": null,
+    "country": null,
+    "factory": null,
+    "strength": null,
+    "body": null,
+    "sizes": [],
+    "flavors": [],
+    "about": "",
+    "released": null,
+    "production": null,
+    "sources": [],
+    "notes": "No page found; cheroot not shown as handmade premium.",
+    "verified": false,
+    "verifyNotes": ""
+  },
+  {
+    "brand": "Don Osvaldo",
+    "line": "Cheroots Natural",
+    "found": false,
+    "officialName": null,
+    "wrapperLeaf": null,
+    "wrapperCategory": null,
+    "wrapperOrigin": null,
+    "binder": null,
+    "filler": null,
+    "country": null,
+    "factory": null,
+    "strength": null,
+    "body": null,
+    "sizes": [],
+    "flavors": [],
+    "about": "",
+    "released": null,
+    "production": null,
+    "sources": [],
+    "notes": "No page found; cheroot not shown as handmade premium.",
+    "verified": false,
+    "verifyNotes": ""
+  },
+  {
+    "brand": "Don Osvaldo",
+    "line": "Maduro",
+    "found": false,
+    "officialName": null,
+    "wrapperLeaf": null,
+    "wrapperCategory": null,
+    "wrapperOrigin": null,
+    "binder": null,
+    "filler": null,
+    "country": null,
+    "factory": null,
+    "strength": null,
+    "body": null,
+    "sizes": [],
+    "flavors": [],
+    "about": "",
+    "released": null,
+    "production": null,
+    "sources": [],
+    "notes": "No fetchable page found; Thompson refused (403).",
+    "verified": false,
+    "verifyNotes": ""
+  },
+  {
+    "brand": "Don Osvaldo",
+    "line": "Sumatra",
+    "found": false,
+    "officialName": null,
+    "wrapperLeaf": null,
+    "wrapperCategory": null,
+    "wrapperOrigin": null,
+    "binder": null,
+    "filler": null,
+    "country": null,
+    "factory": null,
+    "strength": null,
+    "body": null,
+    "sizes": [],
+    "flavors": [],
+    "about": "",
+    "released": null,
+    "production": null,
+    "sources": [],
+    "notes": "No fetchable page found; Thompson refused (403).",
+    "verified": false,
+    "verifyNotes": ""
+  }
+]

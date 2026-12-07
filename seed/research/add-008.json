@@ -1,0 +1,640 @@
+[
+ {
+  "brand": "Casa Carrillo",
+  "line": "Ascend",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Higher-priming Ecuador Habano",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": "Ecuador",
+  "binder": "Nicaragua (Estelí)",
+  "filler": "Nicaragua",
+  "country": "Dominican Republic",
+  "factory": "Casa Carrillo",
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Saddle",
+    "length": 5,
+    "ring": 50
+   },
+   {
+    "name": "Ridge",
+    "length": 6,
+    "ring": 52
+   },
+   {
+    "name": "Peak",
+    "length": 6.25,
+    "ring": 58
+   }
+  ],
+  "flavors": [],
+  "about": "Ascend is a Casa Carrillo line with an Ecuadorian Habano wrapper, a Nicaraguan binder from Estelí, and Nicaraguan fillers. It was previewed at the 2026 PCA show and began shipping to retailers in July 2026.",
+  "released": 2026,
+  "production": null,
+  "sources": [
+   "https://www.cigaraficionado.com/article/casa-carrillo-ships-ascend"
+  ],
+  "notes": "Cigar Aficionado says it registers on the stronger side of medium-bodied, not a formal rating, so strength is null. Retailers also list it as E.P. Carrillo Ascend or Perez-Carrillo Ascend; Casa Carrillo is the brand on the maker's release. Shipping to retailers began July 21, 2026 after a delay from box production problems.",
+  "verified": true,
+  "verifyNotes": "Matches the sources. Wrapper text now says higher-priming, and the unconfirmed Sumatra remark was dropped from notes."
+ },
+ {
+  "brand": "Casa Carrillo",
+  "line": "Inch Iron",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Pennsylvania broadleaf",
+  "wrapperCategory": "Maduro/Broadleaf",
+  "wrapperOrigin": "United States (Pennsylvania)",
+  "binder": "Mexico San Andrés",
+  "filler": "United States and Dominican Republic (mostly Connecticut and Pennsylvania)",
+  "country": "Dominican Republic",
+  "factory": "Casa Carrillo",
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "No. 56",
+    "length": 5,
+    "ring": 56
+   },
+   {
+    "name": "No. 60",
+    "length": 5.875,
+    "ring": 60
+   },
+   {
+    "name": "No. 64",
+    "length": 6.125,
+    "ring": 64
+   }
+  ],
+  "flavors": [],
+  "about": "Inch Iron is a Casa Carrillo cigar in the Inch family with a Pennsylvania broadleaf wrapper and a Mexican San Andrés binder. It is rolled in Santiago, Dominican Republic.",
+  "released": 2026,
+  "production": null,
+  "sources": [
+   "https://www.cigaraficionado.com/article/stronger-inch-from-casa-carrillo"
+  ],
+  "notes": "The article (Nov 23, 2026) describes the blend as made for power but gives no strength rating, so strength is null. It says the cigars are shipping now with no exact release date; 2026 comes from the article date.",
+  "verified": true,
+  "verifyNotes": "Matches the sources. Removed the best-of-2025 source, which was not fetched; factory name trimmed to what the article says."
+ },
+ {
+  "brand": "Casa del Tabaco",
+  "line": "Casa del Tabaco",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Small Batch Cigar page returned 403; no other page fetched confirmed it. Not confirmed.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Aganorsa Leaf",
+  "line": "Casa Fernandez Buena Cosecha Corojo",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Nicaraguan Corojo (Corojo 99)",
+  "wrapperCategory": "Corojo",
+  "wrapperOrigin": "Nicaragua",
+  "binder": "Nicaragua",
+  "filler": "Nicaragua",
+  "country": "Nicaragua",
+  "factory": "TABSA",
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Torpedo",
+    "length": 6.25,
+    "ring": 54
+   }
+  ],
+  "flavors": [],
+  "about": "Buena Cosecha Corojo is a Casa Fernandez Nicaraguan cigar with a Corojo 99 wrapper, rolled at the TABSA factory. It was shown at the 2017 IPCPR trade show.",
+  "released": 2017,
+  "production": null,
+  "sources": [
+   "https://atlanticcigar.com/casa-fernandez-buena-cosecha-corojo-torpedo/",
+   "https://atlanticcigar.com/brands/Casa-Fernandez-Buena-Cosecha-Corojo.html"
+  ],
+  "notes": "Only the Torpedo page gave a length and ring. The brand page also lists Canonazo Toro and Robusto sizes without dimensions. The torpedo page says Medium to Full.",
+  "verified": true,
+  "verifyNotes": "Removed 'Aganorsa Leaf' from filler (not on the pages); about rewritten. Rest matches the sources."
+ },
+ {
+  "brand": "Aganorsa Leaf",
+  "line": "Casa Fernandez Guardian of the Farm Night Watch",
+  "found": false,
+  "officialName": "Guardian of the Farm Nightwatch",
+  "wrapperLeaf": "Jalapa Corojo Maduro",
+  "wrapperCategory": "Corojo",
+  "wrapperOrigin": "Nicaragua (Jalapa)",
+  "binder": "Corojo and Criollo (Jalapa and Estelí)",
+  "filler": "Corojo and Criollo (Jalapa and Estelí)",
+  "country": "Nicaragua",
+  "factory": "Tabacos Valle de Jalapa S.A.",
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Campeon",
+    "length": 6,
+    "ring": 52
+   },
+   {
+    "name": "JJ",
+    "length": 5.5,
+    "ring": 50
+   },
+   {
+    "name": "Orpheus",
+    "length": 6,
+    "ring": 44
+   },
+   {
+    "name": "Rambo",
+    "length": 4.5,
+    "ring": 48
+   }
+  ],
+  "flavors": [
+   "pepper",
+   "earth",
+   "dried fruit",
+   "coffee",
+   "chocolate",
+   "brown sugar"
+  ],
+  "about": "Night Watch is the second cigar in the Casa Fernandez Guardian of the Farm lineup, with a Jalapa Corojo Maduro wrapper. It is described as much stronger than the original Guardian of the Farm.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.cigarplace.biz/all-brands/casa-fernandez-cigars/guardian-of-the-farm-nightwatch-1.html",
+   "https://atlanticcigar.com/casa-fernandez-guardian-of-the-farm-night-watch/"
+  ],
+  "notes": "Already in the catalog under another name. Atlantic Cigar lists the JJ as 5-1/4x50 and Cigar Place lists 5-1/2x50; the 5.5 length is from Cigar Place. Release year is not published on the fetched pages.",
+  "verified": true,
+  "verifyNotes": "Production set to null (not stated) and about rewritten to drop the unsupported Aganorsa claim. Rest matches Cigar Place."
+ },
+ {
+  "brand": "Casa Royale",
+  "line": "Casa Royale",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Connecticut Shade",
+  "wrapperCategory": "Connecticut",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": "Dominican and Nicaraguan long-fillers",
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Mild-Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 50
+   },
+   {
+    "name": "Imperial",
+    "length": 6,
+    "ring": 50
+   },
+   {
+    "name": "Churchill",
+    "length": 7,
+    "ring": 50
+   },
+   {
+    "name": "King",
+    "length": 6,
+    "ring": 60
+   }
+  ],
+  "flavors": [
+   "almond",
+   "coffee",
+   "baking spices"
+  ],
+  "about": "Casa Royale is a handmade Dominican line sold by Holt's with a Connecticut Shade wrapper and Dominican and Nicaraguan long fillers.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/all-cigar-brands/casa-royale.html"
+  ],
+  "notes": "Binder and factory are not published. A Gordo and a Toro shape are listed without dimensions.",
+  "verified": true,
+  "verifyNotes": "Rewrote about to remove sales wording and removed the unsupported house-line remark. Fields match the Holt's page."
+ },
+ {
+  "brand": "Castano",
+  "line": "Castano",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Sun Grown",
+  "wrapperCategory": "Natural/Sun Grown",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": "Long filler (not specified)",
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Churchill",
+    "length": 7,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "nutmeg",
+   "cayenne",
+   "toast",
+   "spice"
+  ],
+  "about": "Castano is a handmade Dominican long-filler cigar with a Sun Grown wrapper, sold by Holt's as a bundle in a Churchill size.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/bundle-heaven/castano.html"
+  ],
+  "notes": "Only a Holt's bundle listing was found; binder and filler origin are not published.",
+  "verified": true,
+  "verifyNotes": "Matches the Holt's page; about reworded."
+ },
+ {
+  "brand": "Charter Oak",
+  "line": "Broadleaf",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Holt's all-brands listing page and a search did not confirm a distinct Broadleaf line page; a search summary suggests a Connecticut Broadleaf wrapper over Nicaraguan filler, but no page was fetched. Not confirmed.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Charter Oak",
+  "line": "Connecticut",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.coronacigar.com/brands/charter-oak/charter-oak-shade/"
+  ],
+  "notes": "Likely the same cigar as Charter Oak Shade (retailers name it Charter Oak Connecticut Shade). See the Charter Oak Shade entry.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Foundation",
+  "line": "Charter Oak Shade",
+  "found": true,
+  "officialName": "Charter Oak Connecticut Shade",
+  "wrapperLeaf": "Connecticut Shade",
+  "wrapperCategory": "Connecticut",
+  "wrapperOrigin": null,
+  "binder": "Sumatra",
+  "filler": "Nicaragua",
+  "country": null,
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Rothschild",
+    "length": 4.5,
+    "ring": 50
+   },
+   {
+    "name": "Petite Corona",
+    "length": 5.25,
+    "ring": 42
+   },
+   {
+    "name": "Lonsdale",
+    "length": 6.25,
+    "ring": 46
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 52
+   },
+   {
+    "name": "Grande",
+    "length": 6,
+    "ring": 60
+   }
+  ],
+  "flavors": [],
+  "about": "Charter Oak Shade is a Foundation Cigar Company line with a Connecticut Shade wrapper, a Sumatra binder, and Nicaraguan filler.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.coronacigar.com/brands/charter-oak/charter-oak-shade/",
+   "https://atlanticcigar.com/charter-oak-shade/"
+  ],
+  "notes": "Corona lists three sizes and Atlantic Cigar five; sizes here come from Atlantic. No fetched page states where it is rolled or which factory, so country and factory are null. Corona rates it medium-bodied. Corona also notes a 93 rating from Cigar Aficionado.",
+  "verified": true,
+  "verifyNotes": "Country set to null (only filler origin is published). Rest matches Corona Cigar and Atlantic Cigar."
+ },
+ {
+  "brand": "Cloud Hopper",
+  "line": "Edition One",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Famous Smoke blocked the page; a search turned up Cloud Hopper by Edition One (Warped), Nicaraguan, but no page was fetched and Cigars International returned 403. Not confirmed.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Conuco",
+  "line": "Conuco",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Famous Smoke blocked the page and no other page was fetched. Search summaries suggest a Honduran-wrapper line made with Rocky Patel for Famous Smoke, unconfirmed.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Cornelius & Anthony",
+  "line": "Mistress",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuadorian Habano",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": "Ecuador",
+  "binder": "United States",
+  "filler": "United States",
+  "country": "Nicaragua",
+  "factory": "La Zona",
+  "strength": "Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Corona Gorda",
+    "length": 5.5,
+    "ring": 46
+   },
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 52
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 50
+   },
+   {
+    "name": "Gordo",
+    "length": 6,
+    "ring": 60
+   }
+  ],
+  "flavors": [],
+  "about": "Mistress is a Cornelius & Anthony cigar made at La Zona in Estelí, Nicaragua, with an Ecuadorian Habano wrapper. It was an IPCPR show exclusive in limited production.",
+  "released": null,
+  "production": "limited",
+  "sources": [
+   "https://blindmanspuff.com/cigar-news-cornelius-anthony-announce-the-gent-mistress/"
+  ],
+  "notes": "The source text says Pennsylvania filler in one place and USA in the details list, so filler is given as United States. The source does not state the year in the fetched text, so release year is null. Exclusive to show attendees until the next year's show.",
+  "verified": true,
+  "verifyNotes": "Filler simplified to United States, release year removed (not in fetched text), about rewritten."
+ },
+ {
+  "brand": "Cornelius & Anthony",
+  "line": "The Gent",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuadorian Rosado",
+  "wrapperCategory": "Rosado",
+  "wrapperOrigin": "Ecuador",
+  "binder": "United States",
+  "filler": "Nicaragua and Honduras",
+  "country": "Nicaragua",
+  "factory": "La Zona",
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Corona Gorda",
+    "length": 5.5,
+    "ring": 46
+   },
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 52
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 50
+   },
+   {
+    "name": "Gordo",
+    "length": 6,
+    "ring": 60
+   }
+  ],
+  "flavors": [],
+  "about": "The Gent is a Cornelius & Anthony cigar made at La Zona in Estelí, Nicaragua, with an Ecuadorian Rosado wrapper and a box-pressed shape. It was an IPCPR show exclusive in limited production.",
+  "released": null,
+  "production": "limited",
+  "sources": [
+   "https://blindmanspuff.com/cigar-news-cornelius-anthony-announce-the-gent-mistress/"
+  ],
+  "notes": "Box-pressed. The fetched text does not state the year, so release year is null.",
+  "verified": true,
+  "verifyNotes": "Release year removed (not in fetched text), about rewritten. Rest matches."
+ },
+ {
+  "brand": "Cortesia",
+  "line": "Cortesia",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Sumatra",
+  "wrapperCategory": "Sumatra",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": "Aged long filler (not specified)",
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Churchill",
+    "length": 7,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "dark chocolate",
+   "coffee bean",
+   "cedar",
+   "spice"
+  ],
+  "about": "Cortesia is a handmade Dominican cigar with a Sumatra wrapper, sold by Holt's as a bundle in a Churchill size.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://holts.com/cigars/bundle-heaven/cortesia.html"
+  ],
+  "notes": "Bundle listing only; binder and factory are not published. The page showed it out of stock.",
+  "verified": true,
+  "verifyNotes": "Matches the Holt's page; about reworded."
+ },
+ {
+  "brand": "CroMagnon",
+  "line": "Aquitaine",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Famous Smoke blocked the page and Cigars International returned 403. A search shows RoMa Craft CroMagnon Aquitaine exists (Ecuadorian Habano wrapper), but it was not confirmed on a fetched page. Not confirmed.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "CroMagnon",
+  "line": "CroMagnon",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Famous Smoke blocked the page; the original CroMagnon line was not confirmed on a fetched page, and it appears to have been reworked since 2022 per search summaries. Not confirmed.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Cu-Avana Punisher",
+  "line": "Cu-Avana Punisher",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Famous Smoke blocked the page. Search summaries describe a Nicaraguan Habano line, but no page was fetched. Not confirmed.",
+  "verified": false,
+  "verifyNotes": ""
+ }
+]

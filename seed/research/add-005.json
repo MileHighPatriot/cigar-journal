@@ -1,0 +1,598 @@
+[
+ {
+  "brand": "Barn Cured",
+  "line": "Barn Cured",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuadorian Sumatra",
+  "wrapperCategory": "Sumatra",
+  "wrapperOrigin": "Ecuador",
+  "binder": null,
+  "filler": null,
+  "country": "Nicaragua",
+  "factory": "A.J. Fernandez",
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "A cigar from Alliance Cigar, made in Nicaragua by A.J. Fernandez. The standard version has an Ecuadorian Sumatra wrapper; two sibling versions use Ecuadorian Habano and Mexican San Andres wrappers.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.cigaraficionado.com/article/highlights-from-the-pca-trade-show"
+  ],
+  "notes": "Article does not name the sizes, binder, filler or strength and says only that the blends are Nicaragua-heavy. Heritage Red (Ecuador Habano) and Heritage Black (Mexican San Andres) are sibling versions, not covered here. Release year not stated.",
+  "verified": true,
+  "verifyNotes": "Removed the 2026 trade show claim, which the fetched article text did not support. Wrapper, country and maker match the Cigar Aficionado article; blend, sizes and strength still unpublished there."
+ },
+ {
+  "brand": "Bauza",
+  "line": "Bauza",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuadorian Sumatra",
+  "wrapperCategory": "Sumatra",
+  "wrapperOrigin": "Ecuador",
+  "binder": "Dominican Republic",
+  "filler": "Dominican Republic",
+  "country": "Dominican Republic",
+  "factory": "Fuente factory (Tabacalera A. Fuente)",
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Pyramid",
+    "length": 5.5,
+    "ring": 55
+   },
+   {
+    "name": "Robusto",
+    "length": 5.5,
+    "ring": 50
+   },
+   {
+    "name": "Casa Grande",
+    "length": 6.75,
+    "ring": 48
+   },
+   {
+    "name": "Jaguar",
+    "length": 6.5,
+    "ring": 42
+   },
+   {
+    "name": "Grecos",
+    "length": 5.5,
+    "ring": 42
+   },
+   {
+    "name": "Petit Corona",
+    "length": 5,
+    "ring": 38
+   }
+  ],
+  "flavors": [
+   "cedar",
+   "cereal",
+   "toasted nuts",
+   "leather",
+   "coffee",
+   "spice"
+  ],
+  "about": "A Dominican cigar line rolled at the Fuente factory, with an Ecuadorian Sumatra wrapper over Dominican binder and filler.",
+  "released": null,
+  "production": "regular",
+  "sources": [
+   "https://mikescigars.com/brands/bauza",
+   "https://www.holts.com/cigars/all-cigar-brands/bauza.html"
+  ],
+  "notes": "Mike's says medium to full, Holt's says Medium-Full. Holt's lists only Petit Corona and Pyramid, Mike's lists six sizes (plus a lighter collection set, not included). Release year not published. Mike's does not name the factory; Holt's says Fuente factory. Holt's gives Sumatra for the wrapper; Mike's says only Ecuador.",
+  "verified": true,
+  "verifyNotes": "Rewrote about (removed unsupported 'long-running'). Binder and filler Dominican per Mike's; other fields match Holt's and Mike's."
+ },
+ {
+  "brand": "Bayamo",
+  "line": "Superiores",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Sumatra",
+  "wrapperCategory": "Sumatra",
+  "wrapperOrigin": "Ecuador",
+  "binder": null,
+  "filler": "Nicaragua (Jalapa longfiller)",
+  "country": "Honduras",
+  "factory": "Tabacalera Raices Cubanas",
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Churchill",
+    "length": 7,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "light spice",
+   "sweet finish"
+  ],
+  "about": "A Honduran-made handrolled cigar sold by Famous Smoke. The spec table lists an Ecuadorian Sumatra wrapper and medium strength.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.famous-smoke.com/bayamo-superiores-churchill-cigars-natural"
+  ],
+  "notes": "The page conflicts with itself: the spec table says Ecuadorian Sumatra wrapper, while one paragraph says Honduran Criollo wrapper and a Sumatra binder. Binder left null. Only the Churchill page was read; other sizes not checked. Discontinued status not checked.",
+  "verified": true,
+  "verifyNotes": "Removed 'inexpensive' and 'bundle' from about, which the page did not support. Other fields match the page; its wrapper conflict is noted."
+ },
+ {
+  "brand": "Bella Cuba",
+  "line": "Bella Cuba",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Sumatra",
+  "wrapperCategory": "Sumatra",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": "Dominican Republic (Cuban-sandwich blend)",
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Churchill",
+    "length": 7,
+    "ring": 50
+   },
+   {
+    "name": "Media Noche",
+    "length": 6.5,
+    "ring": 46
+   },
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 50
+   },
+   {
+    "name": "Toro",
+    "length": 6.5,
+    "ring": 52
+   }
+  ],
+  "flavors": [
+   "coffee bean",
+   "nuts",
+   "pepper"
+  ],
+  "about": "A Dominican cigar line with a Sumatra wrapper, sold in 20-count bundles in four sizes.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/bundle-heaven/bella-cuba.html"
+  ],
+  "notes": "Holt's page says it was out of stock. Binder, factory and release year not published.",
+  "verified": true,
+  "verifyNotes": "Removed 'budget' from about. Other fields match the Holt's page."
+ },
+ {
+  "brand": "Bella Cuba",
+  "line": "Candela",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Candela",
+  "wrapperCategory": "Candela",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": "Dominican Republic (Cuban-sandwich blend)",
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Mild",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Churchill",
+    "length": 7,
+    "ring": 50
+   },
+   {
+    "name": "Media Noche",
+    "length": 6.5,
+    "ring": 46
+   },
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 50
+   },
+   {
+    "name": "Toro",
+    "length": 6.5,
+    "ring": 52
+   }
+  ],
+  "flavors": [
+   "cashew",
+   "white pepper",
+   "green tea",
+   "toast"
+  ],
+  "about": "A mild Bella Cuba line with a green Candela wrapper, made in the Dominican Republic and sold in bundles of 20 in four sizes.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/new-arrivals/bella-cuba-candela.html"
+  ],
+  "notes": "Holt's does not name the factory or binder and listed it as out of stock. Release year not published.",
+  "verified": true,
+  "verifyNotes": "Reworded about to drop unsupported 'handmade'. Other fields match the Holt's page."
+ },
+ {
+  "brand": "Bella Cuba",
+  "line": "Connecticut",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Connecticut Shade",
+  "wrapperCategory": "Connecticut",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": "Dominican Republic (Cuban-sandwich blend)",
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Mild",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Churchill",
+    "length": 7,
+    "ring": 50
+   },
+   {
+    "name": "Media Noche",
+    "length": 6.5,
+    "ring": 46
+   },
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 50
+   },
+   {
+    "name": "Toro",
+    "length": 6.5,
+    "ring": 52
+   }
+  ],
+  "flavors": [
+   "cashew",
+   "almond",
+   "coffee bean"
+  ],
+  "about": "A mild Bella Cuba line with a Connecticut Shade wrapper, made in the Dominican Republic and sold in bundles of 20 in four sizes.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/bundle-heaven/bella-cuba-shade.html"
+  ],
+  "notes": "Holt's does not name the binder or factory and listed it as out of stock. Release year not published.",
+  "verified": true,
+  "verifyNotes": "Reworded about to drop unsupported 'handcrafted'. Other fields match the Holt's page."
+ },
+ {
+  "brand": "Bella Cuba",
+  "line": "Maduro",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Sumatra",
+  "wrapperCategory": "Sumatra",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": "Dominican Republic, Nicaragua",
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Churchill",
+    "length": 7,
+    "ring": 50
+   },
+   {
+    "name": "Media Noche",
+    "length": 6.5,
+    "ring": 46
+   },
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 50
+   },
+   {
+    "name": "Toro",
+    "length": 6.5,
+    "ring": 52
+   }
+  ],
+  "flavors": [
+   "dark cocoa",
+   "molasses",
+   "cedar",
+   "pepper"
+  ],
+  "about": "A medium Bella Cuba line with a dark, oily Sumatra wrapper over a blend of Dominican and Nicaraguan tobaccos, sold in bundles of 20.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/new-arrivals/bella-cuba-maduro.html"
+  ],
+  "notes": "Holt's calls the wrapper a dark and oily Sumatra and does not use the word maduro for it, so the category follows the stated leaf. Binder, factory and release year not published. Listed out of stock.",
+  "verified": true,
+  "verifyNotes": "Changed wrapperCategory from Maduro/Broadleaf to Sumatra, the leaf the page names. Other fields match."
+ },
+ {
+  "brand": "Belleza",
+  "line": "Belleza",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Searched for it and found no page for a cigar by this name.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Benavides",
+  "line": "Amor Verdadero",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Source page (Small Batch) returned 403 and searches found no page for this line, so it could not be confirmed.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Benavides",
+  "line": "El Seductor Connecticut",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Source page (Small Batch) returned 403 and searches found no page for this line, so it could not be confirmed.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Benavides",
+  "line": "El Seductor Maduro",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Source page (Small Batch) returned 403 and searches found no page for this line, so it could not be confirmed.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Benavides",
+  "line": "Kilambe",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Source page (Small Batch) returned 403 and searches found no page for this line, so it could not be confirmed.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Benavides",
+  "line": "Mogoton",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Search snippets from Privada Cigar Club mention a Benavides Mogoton Maduro (6 x 52, San Andres wrapper), but the product page returned 429 and was not read, and Small Batch returned 403, so nothing was confirmed on a fetched page.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Benavides",
+  "line": "Nicaraguita",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Source page (Small Batch) returned 403 and searches found no page for this line, so it could not be confirmed.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Benavides",
+  "line": "Omaju",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Source page (Small Batch) returned 403 and searches found no page for this line, so it could not be confirmed.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Benavides",
+  "line": "Paris Midnight",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Searches show Paris Midnight is a Casa Nicaragua Tobacco Group line, not confirmed as a Benavides line, and no page was fetched.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Bigfoot",
+  "line": "Bigfoot",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Searched and found no page for a cigar brand of this name; Famous Smoke brand page was not reachable.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Black Dahlia",
+  "line": "Black Dahlia",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Searches only turned up Gran Habano S.T.K. Black Dahlia, which is a line of a different brand; could not confirm a separate Black Dahlia brand or that it is the same item.",
+  "verified": false,
+  "verifyNotes": ""
+ }
+]

@@ -1,0 +1,475 @@
+[
+ {
+  "brand": "La Perla Habana",
+  "line": "1515",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuadorian Habano",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": "Ecuador",
+  "binder": "Ecuadorian Sumatra",
+  "filler": "Nicaragua (Esteli, Condega, Jalapa), Cuban-seed",
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 52
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 50
+   },
+   {
+    "name": "Torpedo",
+    "length": 6.25,
+    "ring": 52
+   }
+  ],
+  "flavors": [
+   "cedar",
+   "leather",
+   "toasted nuts",
+   "dark chocolate",
+   "toffee",
+   "espresso",
+   "black pepper"
+  ],
+  "about": "A Nicaraguan-rolled La Perla Habana blend with an Ecuadorian Habano wrapper and Ecuadorian Sumatra binder, handcrafted by AJ Fernandez.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://kohnhed.com/2015/06/27/la-perla-habana-1515-cigar-review/"
+  ],
+  "notes": "Release year and factory not published; the page only says handcrafted in Nicaragua by AJ Fernandez. Reviewer says it starts medium and finishes full; reviewer only believes it is regular production.",
+  "verified": true,
+  "verifyNotes": "Matches the review on wrapper, binder, filler, sizes, strength. Removed release year 2015 (only the review date) and production (reviewer unsure); trimmed flavors to ones the review names."
+ },
+ {
+  "brand": "La Perla Habana",
+  "line": "Black Pearl Morado",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "No fetchable page confirming this as its own blend; only retailer pages (blocked, 403) or search snippets, so nothing recorded. Likely a real line; retry with another source.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "La Perla Habana",
+  "line": "Black Pearl Original",
+  "found": true,
+  "officialName": "Black Pearl",
+  "wrapperLeaf": "Brazilian",
+  "wrapperCategory": null,
+  "wrapperOrigin": "Brazil",
+  "binder": null,
+  "filler": "Nicaraguan long-filler",
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Belicoso",
+    "length": 6.25,
+    "ring": 52
+   },
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 52
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "toast",
+   "caramel",
+   "charred cedar",
+   "earth"
+  ],
+  "about": "The Black Pearl blend from La Perla Habana, handmade in Nicaragua with a dark Brazilian wrapper and Nicaraguan long filler.",
+  "released": null,
+  "production": "regular",
+  "sources": [
+   "https://www.holts.com/cigars/all-cigar-brands/la-perla-habana-black-pearl.html"
+  ],
+  "notes": "Holt's lists only Black Pearl with no sub-lines, so treated as the original. Binder not published on that page.",
+  "verified": true,
+  "verifyNotes": "Holt's page matches strength, sizes, filler. Shortened wrapper text, added country Nicaragua and flavors from the page."
+ },
+ {
+  "brand": "La Perla Habana",
+  "line": "Black Pearl Oro",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "No fetchable page confirming this as its own blend; only retailer pages (blocked, 403) or search snippets, so nothing recorded. Likely a real line; retry with another source.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "La Perla Habana",
+  "line": "Black Pearl Rojo",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "No fetchable page confirming this as its own blend; only retailer pages (blocked, 403) or search snippets, so nothing recorded. Likely a real line; retry with another source.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "La Perla Habana",
+  "line": "Black Pearl White",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "No fetchable page confirming this as its own blend; only retailer pages (blocked, 403) or search snippets, so nothing recorded. Likely a real line; retry with another source.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "La Perla Habana",
+  "line": "Cazadores",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Habano Criollo",
+  "wrapperCategory": "Criollo",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": "Dominican, Nicaraguan",
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 50
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 50
+   },
+   {
+    "name": "Torpedo",
+    "length": 6,
+    "ring": 52
+   },
+   {
+    "name": "Churchill",
+    "length": 7,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "cedar",
+   "pepper",
+   "earth",
+   "nuts"
+  ],
+  "about": "A La Perla Habana bundle line with a Habano Criollo wrapper over Dominican and Nicaraguan fillers, listed as made in the Dominican Republic.",
+  "released": null,
+  "production": "regular",
+  "sources": [
+   "https://www.ilovecigar.com/product/la-perla-habana-cazadores/"
+  ],
+  "notes": "Sold as a pack of 20 bundles. Catalog has La Perla Habana Classic; no source links the two. Binder not listed.",
+  "verified": true,
+  "verifyNotes": "Matches the page; wording of about tidied and bundle packaging noted."
+ },
+ {
+  "brand": "La Perla Habana",
+  "line": "Cazadores Connecticut",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "No fetchable page confirming this as its own blend; only retailer pages (blocked, 403) or search snippets, so nothing recorded. Likely a real line; retry with another source.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "La Perla Habana",
+  "line": "Morado Pearlas",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "No fetchable page confirming this as its own blend; only retailer pages (blocked, 403) or search snippets, so nothing recorded. Likely a real line; retry with another source.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "La Perla Habana",
+  "line": "Oro Pearlas",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "No fetchable page confirming this as its own blend; only retailer pages (blocked, 403) or search snippets, so nothing recorded. Likely a real line; retry with another source.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "La Perla Habana",
+  "line": "White Pearl",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "No fetchable page confirming this as its own blend; only retailer pages (blocked, 403) or search snippets, so nothing recorded. Likely a real line; retry with another source. May be the same as Black Pearl White (i.e. one retailer says it was renamed).",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "La Perla Habana",
+  "line": "WIDE",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Robusto",
+    "length": 5.1,
+    "ring": 55
+   },
+   {
+    "name": "Torpedo",
+    "length": 5.5,
+    "ring": 62
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 60
+   }
+  ],
+  "flavors": [
+   "cocoa"
+  ],
+  "about": "A wide-ring La Perla Habana line made in Nicaragua, offered in 55, 62 and 60 ring sizes.",
+  "released": null,
+  "production": "regular",
+  "sources": [
+   "https://app.boxpressd.com/cigars/6QnXe0nvbxrL"
+  ],
+  "notes": "Boxpressd lists wrapper, binder, filler as unknown. Cocoa comes from one user review there, not a maker or retailer.",
+  "verified": true,
+  "verifyNotes": "Matches Boxpressd page; about reworded."
+ },
+ {
+  "brand": "La Unica",
+  "line": "#500",
+  "found": true,
+  "officialName": "La Unica No. 500",
+  "wrapperLeaf": "Connecticut",
+  "wrapperCategory": "Connecticut",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": "Long filler",
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "No. 500",
+    "length": 5.5,
+    "ring": 42
+   }
+  ],
+  "flavors": [],
+  "about": "A 5.5 by 42 corona from J.C. Newman's La Unica brand with a Connecticut wrapper, sold in 20-count cabinets and made in the Dominican Republic.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://lmcigars.com/product/la-unica-no-500/"
+  ],
+  "notes": "Page says it was created by Stanford Newman and Carlos Fuente Sr. and keeps its original 1986 blend, but gives no release year. Strength given only as 'smooth'. Factory and binder not published. A maduro version exists but was not checked.",
+  "verified": true,
+  "verifyNotes": "Matches page on wrapper, filler, country, size. Removed strength (only 'smooth') and release year 1986 (blend year, not release) and production."
+ },
+ {
+  "brand": "Latitude Zero",
+  "line": "El Valle",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Connecticut Broadleaf",
+  "wrapperCategory": "Maduro/Broadleaf",
+  "wrapperOrigin": null,
+  "binder": "Nicaraguan",
+  "filler": "Dominican Republic, Nicaragua",
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Gordo",
+    "length": 6,
+    "ring": 60
+   }
+  ],
+  "flavors": [],
+  "about": "A Latitude Zero blend with a Connecticut Broadleaf wrapper, Nicaraguan binder and Dominican and Nicaraguan fillers, made in Nicaragua.",
+  "released": null,
+  "production": "regular",
+  "sources": [
+   "https://cigarfinder.com/product/447918-latitude-zero-el-valle-gordo-boxof-20"
+  ],
+  "notes": "Only the Gordo size was read; the page says it comes in three sizes.",
+  "verified": true,
+  "verifyNotes": "Matches the cigarfinder page; about tidied."
+ },
+ {
+  "brand": "Latitude Zero",
+  "line": "Los Rios",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "No fetchable page confirming this as its own blend; only retailer pages (blocked, 403) or search snippets, so nothing recorded. Likely a real line; retry with another source.",
+  "verified": false,
+  "verifyNotes": ""
+ }
+]

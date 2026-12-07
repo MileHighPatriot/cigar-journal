@@ -1,0 +1,647 @@
+[
+ {
+  "brand": "Epic Cigars",
+  "line": "Epic San Andres Project E",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "San Andres",
+  "wrapperCategory": "San Andrés",
+  "wrapperOrigin": null,
+  "binder": "Indonesian Sumatra",
+  "filler": "Dominican, Nicaraguan",
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Gran Ola",
+    "length": 6.5,
+    "ring": 54
+   }
+  ],
+  "flavors": [
+   "cocoa",
+   "coffee",
+   "spice",
+   "pepper",
+   "roasted nut"
+  ],
+  "about": "A limited Epic Cigars release with a San Andres wrapper, shown at IPCPR 2016. It comes in one size, the 6.5 by 54 Gran Ola.",
+  "released": 2016,
+  "production": "limited",
+  "sources": [
+   "https://stogiepress.com/epic-cigars-project-e-san-andres-rough-cut-cigar-review/"
+  ],
+  "notes": "Review does not name country or factory. Reviewer says medium to full body, not a strength rating. Wrapper origin not confirmed on a fetched page.",
+  "verified": true,
+  "verifyNotes": "Matches the sources. Dropped 'chocolate' (review says cocoa) from flavors."
+ },
+ {
+  "brand": "Epic Cigars",
+  "line": "Epic TEN Cameroon",
+  "found": true,
+  "officialName": "Epic TEN",
+  "wrapperLeaf": "Cameroon",
+  "wrapperCategory": "Cameroon",
+  "wrapperOrigin": null,
+  "binder": "Nicaraguan",
+  "filler": "Nicaraguan",
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Box-Pressed Toro",
+    "length": 6,
+    "ring": 54
+   }
+  ],
+  "flavors": [
+   "pepper",
+   "baking spice",
+   "earth",
+   "cream",
+   "wood",
+   "cinnamon"
+  ],
+  "about": "A limited tenth-anniversary release from Epic Cigars in 2020, a Cameroon wrapper over Nicaraguan binder and filler. About 10,000 cigars were made in 10-count boxes.",
+  "released": 2020,
+  "production": "limited",
+  "sources": [
+   "https://stogiepress.com/cigar-review-epic-cigars-ten-rated-94/"
+  ],
+  "notes": "Strength is the reviewer's impression by the final third, not a maker rating. Factory and country of manufacture not named on the fetched page. Blend was developed with A.J. Fernandez per the review.",
+  "verified": true,
+  "verifyNotes": "Added country Nicaragua from the review. Rest matches."
+ },
+ {
+  "brand": "ER Fine",
+  "line": "ER Fine",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Same brand as the ER Fine Cigars entry (Ed Reed's cigars); brand index page did not load, so no separate line confirmed.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "ER Fine Cigars",
+  "line": "Core",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Nicaraguan",
+  "wrapperCategory": null,
+  "wrapperOrigin": "Nicaragua",
+  "binder": "Nicaragua",
+  "filler": "Nicaragua",
+  "country": "Nicaragua",
+  "factory": "Plasencia",
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "sweet cream",
+   "baking spice",
+   "dark roast coffee",
+   "pepper"
+  ],
+  "about": "A Nicaraguan-tobacco robusto from ER Fine Cigars, made by Plasencia.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://atlanticcigar.com/er-fine-cigars-original-robusto-5x50",
+   "https://atlanticcigar.com/er-fine-cigars/"
+  ],
+  "notes": "Retailer page names the cigar Original Robusto 5x50; it is the only size fetched, and the line may have others. Retailer rates it medium to full. Wrapper category not published.",
+  "verified": true,
+  "verifyNotes": "Removed unsupported claims from about (Ed Reed's original blend, long filler, Colorado wrapper) and set production to null. Fields otherwise match."
+ },
+ {
+  "brand": "Espinosa",
+  "line": "601 Blue Maduro",
+  "found": true,
+  "officialName": "601 Blue Maduro",
+  "wrapperLeaf": "USA Connecticut Broadleaf",
+  "wrapperCategory": "Maduro/Broadleaf",
+  "wrapperOrigin": "USA (Connecticut)",
+  "binder": "Nicaraguan",
+  "filler": "Nicaraguan",
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Robusto",
+    "length": 5.25,
+    "ring": 52
+   },
+   {
+    "name": "Toro",
+    "length": 6.25,
+    "ring": 54
+   },
+   {
+    "name": "Torpedo",
+    "length": 6.25,
+    "ring": 52
+   },
+   {
+    "name": "Prominente",
+    "length": 5.5,
+    "ring": 56
+   },
+   {
+    "name": "Short Churchill",
+    "length": 6.5,
+    "ring": 50
+   }
+  ],
+  "flavors": [],
+  "about": "A semi box-pressed core Espinosa cigar in the 601 line, with a dark Connecticut Broadleaf wrapper over a Nicaraguan binder and filler.",
+  "released": null,
+  "production": "regular",
+  "sources": [
+   "https://espinosacigars.com/core-lines/601-blue-maduro/"
+  ],
+  "notes": "Maker page gives no strength, factory, country or release year. Maker page describes it as a mix of sweetness and spice.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Espinosa",
+  "line": "601 Green Oscuro",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Nicaraguan",
+  "wrapperCategory": null,
+  "wrapperOrigin": "Nicaragua",
+  "binder": "Nicaraguan",
+  "filler": "Nicaraguan",
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": "Full",
+  "sizes": [
+   {
+    "name": "Corona",
+    "length": 5,
+    "ring": 42
+   },
+   {
+    "name": "Tronco",
+    "length": 5,
+    "ring": 52
+   },
+   {
+    "name": "La Fuerza",
+    "length": 5.5,
+    "ring": 54
+   },
+   {
+    "name": "La Punta",
+    "length": 5.5,
+    "ring": 52
+   },
+   {
+    "name": "Trabuco",
+    "length": 6.5,
+    "ring": 58
+   }
+  ],
+  "flavors": [
+   "spicy"
+  ],
+  "about": "The fullest cigar in Espinosa's 601 line, an all-Nicaraguan blend with a thick dark wrapper.",
+  "released": null,
+  "production": "regular",
+  "sources": [
+   "https://espinosacigars.com/core-lines/601-green-oscuro/"
+  ],
+  "notes": "Maker calls it the fullest bodied cigar in the 601 line but gives no strength rating, so body is set and strength left empty. No factory, country or release year.",
+  "verified": true,
+  "verifyNotes": "Wrapper simplified to Nicaraguan, strength moved to body (maker gives no rating)."
+ },
+ {
+  "brand": "Espinosa",
+  "line": "601 La Bomba Warhead TAA Exclusive 2026",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Mexican San Andres Maduro",
+  "wrapperCategory": "San Andrés",
+  "wrapperOrigin": "Mexico",
+  "binder": "Nicaragua",
+  "filler": "Nicaragua",
+  "country": "Nicaragua",
+  "factory": "San Lotano",
+  "strength": "Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "6 x 55",
+    "length": 6,
+    "ring": 55
+   }
+  ],
+  "flavors": [
+   "chocolate",
+   "baking spice"
+  ],
+  "about": "A limited 2026 box-pressed release of Espinosa's La Bomba Warhead made for the TAA exclusive series, with a Mexican San Andres maduro wrapper over Nicaraguan binder and filler.",
+  "released": 2026,
+  "production": "limited",
+  "sources": [
+   "https://www.neptunecigar.com/cigar/601-la-bomba-warhead-taa-exclusive-2026"
+  ],
+  "notes": "Neptune lists one 6 x 55 size, sold out. Flavors come from reviewer comments on the retailer page. 'Box-pressed' and 'limited' are from the original entry and were not seen on the fetched page text.",
+  "verified": true,
+  "verifyNotes": "Filled wrapper, binder, filler, factory, strength and size from the Neptune page. Flavors from reviewers."
+ },
+ {
+  "brand": "Euro Sticks",
+  "line": "Euro Sticks",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Brand page would not load; handmade premium status not confirmed. Reviews seen elsewhere describe cheap small cigars, not confirmed on a fetched page.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Excalibur",
+  "line": "Black Broadleaf",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Brand page did not load; no fetched page confirms a line named Black Broadleaf under Excalibur. Not confirmed.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Excalibur",
+  "line": "Excalibur",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Generic brand-level entry; the real line is Excalibur 1066, covered in its own entry.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Hoyo de Monterrey",
+  "line": "Excalibur 1066",
+  "found": true,
+  "officialName": "Excalibur 1066",
+  "wrapperLeaf": "Cameroon (Colorado Maduro shade)",
+  "wrapperCategory": "Cameroon",
+  "wrapperOrigin": "Cameroon",
+  "binder": "USA Connecticut Broadleaf",
+  "filler": "Honduras, Nicaragua, Piloto Cubano",
+  "country": "Honduras",
+  "factory": "General Cigars/ST Group",
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Lancelot",
+    "length": 7.25,
+    "ring": 54
+   },
+   {
+    "name": "Dark Knight",
+    "length": 5.75,
+    "ring": 54
+   }
+  ],
+  "flavors": [
+   "sweet",
+   "spicy",
+   "pepper",
+   "leather",
+   "cedar",
+   "earthy"
+  ],
+  "about": "A Cameroon-wrapped Excalibur line made in Honduras by General Cigars, with a Connecticut Broadleaf binder.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.neptunecigar.com/cigar/excalibur-1066",
+   "https://www.holts.com/cigars/all-cigar-brands/excalibur-1066.html"
+  ],
+  "notes": "Neptune shows Lancelot 7.25 x 54 and rates it Medium; Holt's shows Dark Knight 5.75 x 54 and rates it Full. Holt's filler also lists Dominican. Holt's shows it out of stock; production status unclear.",
+  "verified": true,
+  "verifyNotes": "Added Holt's flavors and note; rest matches."
+ },
+ {
+  "brand": "Hoyo de Monterrey",
+  "line": "Excalibur 1066 Maduro",
+  "found": true,
+  "officialName": "Excalibur 1066 Maduro",
+  "wrapperLeaf": "USA Connecticut Broadleaf",
+  "wrapperCategory": "Maduro/Broadleaf",
+  "wrapperOrigin": "USA (Connecticut)",
+  "binder": "USA Connecticut Broadleaf",
+  "filler": "Honduras, Nicaragua, Piloto Cubano",
+  "country": "Honduras",
+  "factory": "General Cigars/ST Group",
+  "strength": "Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Dark Knight",
+    "length": 5.75,
+    "ring": 54
+   }
+  ],
+  "flavors": [
+   "sweet",
+   "spicy",
+   "chocolate",
+   "earthy",
+   "black pepper"
+  ],
+  "about": "A Connecticut Broadleaf maduro version of the Excalibur 1066, made in Honduras by General Cigars.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.neptunecigar.com/cigars/excalibur-1066-maduro-dark-knight"
+  ],
+  "notes": "Neptune lists the Dark Knight I (5.75 x 54), sold out; other sizes are not on the page. Chocolate, earthy and pepper come from a customer review. Production status not stated.",
+  "verified": true,
+  "verifyNotes": "Added factory from Neptune and adjusted flavors to the listing (sweet, spicy) plus review notes."
+ },
+ {
+  "brand": "Excalibur",
+  "line": "Illusione",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Brand page did not load; Illusione is a separate brand, so this does not read as an Excalibur line. Not confirmed.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Factory 1939",
+  "line": "Factory 1939",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Brand page did not load; a search snippet mentions Famous Smoke Nicaraguan long-filler blends but no fetched page confirmed the line or its blend.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Family X Loyalty",
+  "line": "Fenrir",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Sumatra",
+  "wrapperCategory": "Sumatra",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": "Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Pipe Size",
+    "length": 3.5,
+    "ring": 52
+   }
+  ],
+  "flavors": [],
+  "about": "A boutique Family X Loyalty cigar with a Sumatra wrapper and a closed foot and pigtail, in a 3.5 by 52 size.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://atlanticcigar.com/family-x-loyalty-fenrir/"
+  ],
+  "notes": "Page names wrapper and strength only; no binder, filler, factory or release year.",
+  "verified": true,
+  "verifyNotes": "Set production to null (not on page)."
+ },
+ {
+  "brand": "Family X Loyalty",
+  "line": "Freki",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": "Nicaraguan",
+  "country": null,
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Pipe Size",
+    "length": 3.5,
+    "ring": 52
+   }
+  ],
+  "flavors": [
+   "citrus",
+   "white pepper",
+   "vanilla",
+   "dark chocolate",
+   "cedar",
+   "floral",
+   "earth"
+  ],
+  "about": "A boutique Family X Loyalty cigar in a short 3.5 by 52 size with a Nicaraguan filler.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://atlanticcigar.com/family-x-loyalty-freki/"
+  ],
+  "notes": "Wrapper and binder not published on the page.",
+  "verified": true,
+  "verifyNotes": "Set production to null (not on page)."
+ },
+ {
+  "brand": "Family X Loyalty",
+  "line": "Geri",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuadorian Habano",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": "Ecuador",
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": "Mild-Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Pipe Size",
+    "length": 3.5,
+    "ring": 52
+   }
+  ],
+  "flavors": [
+   "cedar",
+   "honey",
+   "lemon zest",
+   "lime",
+   "nutmeg",
+   "white pepper",
+   "dark chocolate",
+   "vanilla"
+  ],
+  "about": "A boutique Family X Loyalty cigar with an Ecuadorian Habano wrapper in a short 3.5 by 52 size.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://atlanticcigar.com/family-x-loyalty-geri/"
+  ],
+  "notes": "Page says strength moves from mild to medium. Binder and filler not published.",
+  "verified": true,
+  "verifyNotes": "Set production to null (not on page)."
+ },
+ {
+  "brand": "Family X Loyalty",
+  "line": "Hati",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": "Mild",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Gran Toro",
+    "length": 6,
+    "ring": 54
+   },
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 50
+   },
+   {
+    "name": "Pipe Size",
+    "length": 3.5,
+    "ring": 52
+   }
+  ],
+  "flavors": [
+   "cocoa",
+   "chocolate milk",
+   "dark chocolate",
+   "nutty",
+   "peppery",
+   "sweet"
+  ],
+  "about": "A mild Family X Loyalty cigar that is not a traditional Connecticut wrapper blend, in three sizes.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://atlanticcigar.com/family-x-loyalty-hati/"
+  ],
+  "notes": "Wrapper, binder and filler not named. Page calls it mild yet surprisingly strong in flavor and body.",
+  "verified": true,
+  "verifyNotes": "Set production to null (not on page). Strength kept as Mild; the page says mild yet strong in body."
+ }
+]

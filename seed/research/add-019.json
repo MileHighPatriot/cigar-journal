@@ -1,0 +1,615 @@
+[
+ {
+  "brand": "La Tribu",
+  "line": "Core",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuadorian Habano",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": "Ecuador",
+  "binder": null,
+  "filler": "Nicaragua, Dominican Republic",
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Robusto",
+    "length": 5.5,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "almond",
+   "marzipan",
+   "cedar",
+   "darjeeling tea",
+   "mineral"
+  ],
+  "about": "A Habano-wrapped La Tribu cigar rolled in the Dominican Republic, shown by Atlantic Cigar in a 5 1/2 x 50 Robusto.",
+  "released": null,
+  "production": "regular",
+  "sources": [
+   "https://atlanticcigar.com/brands/La-Tribu.html",
+   "https://atlanticcigar.com/la-tribu-robusto"
+  ],
+  "notes": "Binder conflicts on the retailer page (spec says Nicaragua, text says Dominican), so left empty. Only the Robusto size was confirmed with dimensions. Flavors come from customer reviews on the retailer page. Factory not published.",
+  "verified": true,
+  "verifyNotes": "Fetched Atlantic Robusto page. Rewrote about; removed the unconfirmed cedar-aged, size list and Cuba institute claims. Fields otherwise match."
+ },
+ {
+  "brand": "La Tribu",
+  "line": "Serie de Couleurs BLEU",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Mexican San Andrés",
+  "wrapperCategory": "San Andrés",
+  "wrapperOrigin": "Mexico",
+  "binder": "Nicaraguan",
+  "filler": "Nicaraguan, including aged Estelí and Jalapa leaf",
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Corona Gorda",
+    "length": 5.625,
+    "ring": 46
+   }
+  ],
+  "flavors": [
+   "cocoa",
+   "espresso",
+   "earth",
+   "spice"
+  ],
+  "about": "A Nicaraguan cigar with a Mexican San Andres wrapper in the La Tribu Serie de Couleurs, blended with Aganorsa Leaf.",
+  "released": null,
+  "production": "regular",
+  "sources": [
+   "https://atlanticcigar.com/la-tribu-serie-de-couleurs-bleu-corona-gorda-5-5-8x46"
+  ],
+  "notes": "Page says 'Full, medium-to-full bodied'; entered as Medium-Full. Only the Corona Gorda was checked. Factory not named.",
+  "verified": true,
+  "verifyNotes": "Fetched Atlantic page. Rewrote about to drop the unconfirmed box-pressed claim. Fields match."
+ },
+ {
+  "brand": "La Tribu",
+  "line": "Serie de Couleurs NOIR",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "6 x 56",
+    "length": 6,
+    "ring": 56
+   }
+  ],
+  "flavors": [],
+  "about": "A La Tribu Serie de Couleurs cigar that Atlantic Cigar lists as an Aganorsa Leaf blend, shown in a 6 x 56 size.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://atlanticcigar.com/brands/la-tribu-serie-de-couleurs-noir/"
+  ],
+  "notes": "Retailer brand page only. Wrapper, binder, filler and country are not published there. Vitola name not given, so the size is labeled by its measurements.",
+  "verified": true,
+  "verifyNotes": "Fetched Atlantic brand page. Rewrote about and cleared production, since the page does not say it is regular production."
+ },
+ {
+  "brand": "La Tribu",
+  "line": "Serie de Couleurs ROUGE",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuadorian Habano Rosado",
+  "wrapperCategory": "Rosado",
+  "wrapperOrigin": "Ecuador",
+  "binder": "Nicaraguan",
+  "filler": "Nicaraguan",
+  "country": "Nicaragua",
+  "factory": "HVC",
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 54
+   }
+  ],
+  "flavors": [
+   "cedar",
+   "earth",
+   "natural sweetness",
+   "spice"
+  ],
+  "about": "A long-filler Nicaraguan cigar with an Ecuadorian Habano Rosado wrapper in the La Tribu Serie de Couleurs, credited to Reinier Lorenzo and made at the HVC factory.",
+  "released": null,
+  "production": "regular",
+  "sources": [
+   "https://atlanticcigar.com/la-tribu-serie-de-couleurs-rouge-toro-6x54"
+  ],
+  "notes": "Only the Toro was checked.",
+  "verified": true,
+  "verifyNotes": "Fetched Atlantic page. Matches the sources."
+ },
+ {
+  "brand": "Drew Estate",
+  "line": "La Vieja Habana Connecticut",
+  "found": true,
+  "officialName": "La Vieja Habana Connecticut Shade",
+  "wrapperLeaf": "Connecticut Shade",
+  "wrapperCategory": "Connecticut",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": "Nicaraguan (Jalapa Valley and Estelí)",
+  "country": null,
+  "factory": null,
+  "strength": "Mild",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Celebracion National",
+    "length": 7,
+    "ring": 52
+   }
+  ],
+  "flavors": [],
+  "about": "A mild Drew Estate cigar with a Connecticut shade wrapper and filler from Jalapa Valley and Esteli in Nicaragua.",
+  "released": null,
+  "production": "regular",
+  "sources": [
+   "https://atlanticcigar.com/la-vieja-habana-connecticut/",
+   "https://www.neptunecigar.com/cigars/la-vieja-habana-connecticut-shade-celebracion-national"
+  ],
+  "notes": "Atlantic page lists only the Celebracion National and says it is out of stock; the 7 x 52 size comes from the Neptune page title. Binder, country and factory not on the fetched pages. Official name from the Neptune title.",
+  "verified": true,
+  "verifyNotes": "Atlantic page confirms Connecticut shade wrapper, Nicaraguan Jalapa and Esteli filler, mild, Drew Estate. Neptune page text did not show details; the 7 x 52 size is from its title only. Country Nicaragua not stated outright, so cleared was already null."
+ },
+ {
+  "brand": "Last Resort",
+  "line": "Last Resort",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "The Famous Smoke page would not load. No fetched page confirms this is a premium handmade line; it appeared only as a bundle listing, so not confirmed.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Last Resort",
+  "line": "Last Resort Maduro",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "The Famous Smoke page would not load. No fetched page confirms this is a premium handmade line; it appeared only as a bundle listing, so not confirmed.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Le Virtu",
+  "line": "Core",
+  "found": true,
+  "officialName": "Le Virtu Red Label Corojo Edicion Limitada",
+  "wrapperLeaf": "Nicaraguan Corojo (Colorado)",
+  "wrapperCategory": "Corojo",
+  "wrapperOrigin": "Nicaragua (Jalapa Valley)",
+  "binder": "Nicaraguan",
+  "filler": "Honduran, Nicaraguan (five-year-aged)",
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Toro",
+    "length": 6.25,
+    "ring": 52
+   },
+   {
+    "name": "Robusto",
+    "length": 4.75,
+    "ring": 52
+   }
+  ],
+  "flavors": [
+   "cedar",
+   "leather",
+   "roasted nuts"
+  ],
+  "about": "A small-batch, hand-rolled Nicaraguan cigar with a Corojo wrapper, limited to 10,000 cigars per size.",
+  "released": null,
+  "production": "limited",
+  "sources": [
+   "https://atlanticcigar.com/le-virtu-red-label-toro-6-1-4x52",
+   "https://atlanticcigar.com/le-virtu-red-label-corojo-edicion-limitada/"
+  ],
+  "notes": "Page calls it medium-bodied yet lists medium to full strength. Factory not named. Release year not published.",
+  "verified": true,
+  "verifyNotes": "Fetched Atlantic Toro page. Matches the sources."
+ },
+ {
+  "brand": "LeRoy Neiman Collection",
+  "line": "LeRoy Neiman 2024 Collector's Edition",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Havana Rosado",
+  "wrapperCategory": "Rosado",
+  "wrapperOrigin": null,
+  "binder": "Florida Sun Grown",
+  "filler": "Aged Latin American tobaccos",
+  "country": "United States",
+  "factory": "El Reloj Cigar Factory (Tampa)",
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Churchill",
+    "length": 7,
+    "ring": 50
+   }
+  ],
+  "flavors": [],
+  "about": "A yearly limited-edition J.C. Newman cigar carrying a LeRoy Neiman painting, rolled at the El Reloj factory in Tampa.",
+  "released": null,
+  "production": "limited",
+  "sources": [
+   "https://www.jcnewman.com/cigar/leroy-neiman/"
+  ],
+  "notes": "Strength not published for this year. Wrapper origin not given on the maker page; retailer sources conflicted, so left empty. Small Batch page returned 403.",
+  "verified": true,
+  "verifyNotes": "Fetched J.C. Newman page. Cleared release year since the page gives none (the year is only in the edition name); rewrote about to drop the unconfirmed foundation claim."
+ },
+ {
+  "brand": "LeRoy Neiman Collection",
+  "line": "LeRoy Neiman 2025 Collector's Edition",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Havana Rosado",
+  "wrapperCategory": "Rosado",
+  "wrapperOrigin": null,
+  "binder": "Florida Sun Grown",
+  "filler": "Aged Latin American tobaccos",
+  "country": "United States",
+  "factory": "El Reloj Cigar Factory (Tampa)",
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Torpedo",
+    "length": 6.25,
+    "ring": 52
+   }
+  ],
+  "flavors": [],
+  "about": "A yearly limited-edition J.C. Newman cigar carrying a LeRoy Neiman painting, rolled at the El Reloj factory in Tampa.",
+  "released": null,
+  "production": "limited",
+  "sources": [
+   "https://www.jcnewman.com/cigar/leroy-neiman/",
+   "https://www.coronacigar.com/brands/j-c-newman-cigar-co/leroy-neiman-2025-collectors-edition/"
+  ],
+  "notes": "Strength not published for this year. Wrapper origin not given.",
+  "verified": true,
+  "verifyNotes": "Fetched J.C. Newman page. Cleared release year since the page gives none (the year is only in the edition name); rewrote about to drop the unconfirmed foundation claim."
+ },
+ {
+  "brand": "LeRoy Neiman Collection",
+  "line": "LeRoy Neiman 2026 Collector's Edition",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Havana Rosado",
+  "wrapperCategory": "Rosado",
+  "wrapperOrigin": null,
+  "binder": "Florida Sun Grown",
+  "filler": "Aged Latin American tobaccos",
+  "country": "United States",
+  "factory": "El Reloj Cigar Factory (Tampa)",
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Toro Grande",
+    "length": 6.5,
+    "ring": 56
+   }
+  ],
+  "flavors": [],
+  "about": "A yearly limited-edition J.C. Newman cigar carrying a LeRoy Neiman painting, rolled at the El Reloj factory in Tampa.",
+  "released": null,
+  "production": "limited",
+  "sources": [
+   "https://www.jcnewman.com/cigar/leroy-neiman/",
+   "https://www.coronacigar.com/brands/j-c-newman-cigar-co/leroy-neiman-2026-collectors-edition/"
+  ],
+  "notes": "Maker page labels the shape both Toro Grande and Torpedo; Corona says Toro Grande. Run of 15,000 per Corona. Wrapper origin not given.",
+  "verified": true,
+  "verifyNotes": "Fetched J.C. Newman page. Cleared release year since the page gives none (the year is only in the edition name); rewrote about to drop the unconfirmed foundation claim."
+ },
+ {
+  "brand": "Licenciados",
+  "line": "Licenciados",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Connecticut Shade",
+  "wrapperCategory": "Connecticut",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": "Dominican long fillers",
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Mild",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Churchill",
+    "length": 7,
+    "ring": 50
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "coffee bean",
+   "cedar",
+   "nuts"
+  ],
+  "about": "A mild, handmade Dominican everyday cigar sold by Holt's.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/all-cigar-brands/licenciados.html",
+   "https://mikescigars.com/cigars/brands/licenciados"
+  ],
+  "notes": "Mike's lists many more sizes and wrappers (Cameroon, Maduro, Habana 2000) under the brand; only the Holt's line is entered here. Binder, factory, release year not published.",
+  "verified": true,
+  "verifyNotes": "Fetched Holt's page. Matches the sources."
+ },
+ {
+  "brand": "Drew Estate",
+  "line": "Liga Privada Aniversario",
+  "found": true,
+  "officialName": "Liga Privada 10-Year Aniversario",
+  "wrapperLeaf": "Connecticut River Valley Criollo (near-oscuro)",
+  "wrapperCategory": "Criollo",
+  "wrapperOrigin": "United States (Connecticut)",
+  "binder": "Mexican San Andrés",
+  "filler": "Nicaraguan, Honduran",
+  "country": "Nicaragua",
+  "factory": "La Gran Fabrica Drew Estate",
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 52
+   }
+  ],
+  "flavors": [],
+  "about": "A limited-edition cigar marking ten years of Liga Privada, with an uncut covered foot and a coiled fishtail head. It ships in 10-count wooden boxes.",
+  "released": 2018,
+  "production": "limited",
+  "sources": [
+   "https://www.cigaraficionado.com/article/drew-estate-celebrates-10-years-of-liga-privada-with-special-cigar"
+  ],
+  "notes": "From the 2018 launch article; later sizes and a Pennsylvania filler variant were not verified from a fetched page. Strength not published there.",
+  "verified": true,
+  "verifyNotes": "Fetched Cigar Aficionado article. Matches the sources."
+ },
+ {
+  "brand": "Liga Privada",
+  "line": "Liga Privada Unicos",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Neptune page returned only a brand index entry; no details found and no fetched page confirms the line.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Liga Undercrown",
+  "line": "Liga Undercrown 10",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Mexican San Andrés (maduro)",
+  "wrapperCategory": "San Andrés",
+  "wrapperOrigin": "Mexico",
+  "binder": "Connecticut Broadleaf",
+  "filler": "Nicaraguan",
+  "country": "Nicaragua",
+  "factory": "La Gran Fábrica Drew Estate",
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 52
+   }
+  ],
+  "flavors": [
+   "earth",
+   "black pepper",
+   "cacao",
+   "dark fruit",
+   "baking spice"
+  ],
+  "about": "A maduro Toro made to mark ten years of the Undercrown brand.",
+  "released": 2021,
+  "production": null,
+  "sources": [
+   "https://atlanticcigar.com/liga-undercrown-uc10-maduro-toro"
+  ],
+  "notes": "Only the Toro was fetched; other sizes (Robusto, Corona Doble, Corona Viva) not verified. Strength shown as the retailer's medium to full.",
+  "verified": true,
+  "verifyNotes": "Fetched Atlantic page. Matches the sources."
+ },
+ {
+  "brand": "Liga Undercrown",
+  "line": "Liga Undercrown Connecticut Shade",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuadorian Connecticut Shade",
+  "wrapperCategory": "Connecticut",
+  "wrapperOrigin": "Ecuador",
+  "binder": null,
+  "filler": null,
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "creamy",
+   "nutty"
+  ],
+  "about": "A Drew Estate Undercrown cigar with an Ecuadorian Connecticut shade wrapper, added to the line for 2015.",
+  "released": 2015,
+  "production": null,
+  "sources": [
+   "https://atlanticcigar.com/liga-undercrown-connecticut-shade-toro-especial"
+  ],
+  "notes": "Only the Toro was fetched. Atlantic's URL calls it Toro Especial.",
+  "verified": true,
+  "verifyNotes": "Fetched Atlantic page. Page lists binder and filler together as Sumatra / Dominican Republic, Nicaragua, so both were cleared. Rewrote about; flavors reduced to the page's creamy nutty description."
+ },
+ {
+  "brand": "Liga Undercrown",
+  "line": "Liga Undercrown El Tigre Dominicano",
+  "found": true,
+  "officialName": "Undercrown El Tigre Dominicano",
+  "wrapperLeaf": "Ecuador Sumatra",
+  "wrapperCategory": "Sumatra",
+  "wrapperOrigin": "Ecuador",
+  "binder": "Connecticut Corojo H99 Hybrid",
+  "filler": "Dominican HVA and C-98",
+  "country": "Nicaragua",
+  "factory": "La Gran Fabrica",
+  "strength": null,
+  "body": "Medium-Full",
+  "sizes": [
+   {
+    "name": "Corona Viva",
+    "length": 5.75,
+    "ring": 46
+   },
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 50
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 50
+   },
+   {
+    "name": "Gordo",
+    "length": 6,
+    "ring": 60
+   }
+  ],
+  "flavors": [
+   "white pepper",
+   "roasted espresso",
+   "earthy",
+   "spice"
+  ],
+  "about": "A box-pressed Undercrown with a Sumatra wrapper and Dominican-forward filler, unveiled at the 2026 PCA show.",
+  "released": 2026,
+  "production": null,
+  "sources": [
+   "https://drewestate.com/411-news/announcing-drew-estate-undercrown-el-tigre-dominicano/"
+  ],
+  "notes": "Maker gives body as medium-full but no strength rating. Ships April 2026. Other retailers differ on binder and filler.",
+  "verified": true,
+  "verifyNotes": "Fetched Drew Estate page. Matches the sources."
+ },
+ {
+  "brand": "Liga Undercrown",
+  "line": "Liga Undercrown Maduro",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Neptune brand page lists the name only; no detail pages fetched and web search budget ran out, so not confirmed.",
+  "verified": false,
+  "verifyNotes": ""
+ }
+]

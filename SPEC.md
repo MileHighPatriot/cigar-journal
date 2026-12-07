@@ -970,6 +970,26 @@ Kohlton asked for a complete redesign: new colors, a futuristic look, and advanc
 - **Voice notes are not built.** Browser speech-to-text is not in Chrome on iPhone, and on a laptop it sends audio to a third party, which the no-third-party rule forbids. The microphone key on the iPhone keyboard already dictates into any note. He chose to skip it and keep the rule (2026-12-06).
 - **Tests:** `tests/panel.test.ts` covers the radar geometry, a smoke's shape, the flavor families, the session state, and the command matching.
 
+### More cigars: the December 2026 sweep (2026-12-06)
+
+Kohlton wants the Cigars tab to hold about 6,000 cigars. Two rounds on this day added 511, for 4,176 cigars in 364 brands. No cigar already in the catalog was changed or removed. `SEED_VERSION` is 6. The first round (below) added 253. The second, from retailer pages he saved by hand, added 226.
+
+- **Gap count.** 30 research agents compared the catalog with makers' sites, eight retailers, and new-release coverage: 20 worked through the 267 brands on file, 10 looked for brands not on file. They reported 767 lines. 252 were already in the catalog under their maker (Aladino under JRE, San Lotano under AJ Fernandez, and so on) and 15 were doubles, leaving 499 candidates.
+- **The count is a floor.** Cigars International, Famous Smoke, JR, and often Holt's and halfwheel refuse automated reading, and Neptune's long pages were cut off partway. Agents were told not to work around a block. Reaching 6,000 needs another way to read those retailers' brand lists.
+- **Research and checking.** 28 batches of about 18 (`seed/research/add-001.json` to `add-028.json`), each researched by one agent and re-checked against its sources by a second. 269 were confirmed. The other 230 were sizes of lines already on file, samplers, machine-made, or could not be confirmed, and are kept in the files as `found: false`.
+- **Clean-up before the build.** 58 confirmed entries from sub-brands were filed under the maker the catalog already uses, with the sub-brand in the line name. 19 more turned out to be cigars already on file under a slightly different or official name and were marked `found: false`, so every existing cigar keeps its id.
+- **How full the new entries are.** Of the confirmed ones: wrapper on 213, filler on 178, country on 186, strength on 166, sizes on 214, tasting notes on 144, factory on 97. Empty fields had no source.
+- **Checks.** The rebuilt catalog was compared with the last one: 0 gone, 0 changed, 250 added. Search in WebKit answers in under 60 ms at 3,915 cigars. The app download grew by about 0.3 MB.
+
+**Second round: the saved retailer pages.** The stores that refuse agents open fine in his own browser, so he saved seven brand index pages (Cigars International, Thompson, Cigora, JR, Famous Smoke, Holt's, Cigars Daily) into `~/project-support/cigar-journal-qa/retailer-pages/`.
+
+- **Parsing and cleaning.** `retail_gap.py` pulled 2,190 lines the catalog seemed to lack. `retail_clean.py` cut that to 1,159: 386 already on file (same name, a spelling variant, or the words in another order), 208 brand-only rows, 179 with no brand that could be worked out, 117 store labels and machine-made brands (knock-offs, staff picks, house bundles), 88 spelling doubles, 53 junk rows. Sub-brands were filed under the maker the catalog uses.
+- **Research.** 81 batches (`retail-001.json` to `retail-081.json`), researched and then re-checked as before, with each batch given the catalog's lines for its brands so a store's wording for a cigar on file is caught. 592 were such doubles. 147 were confirmed.
+- **The search limit.** About a third of the way in, the agents' web searches ran out, and entries were being marked not found only because nothing could be looked up. Those 526 were run again in 40 batches (`retail-101.json` to `retail-140.json`), which confirmed 79 more before the searches ran out again. The 91 entries that had still never been looked up were run a third time in 7 batches (`retail-201.json` to `retail-207.json`): 32 confirmed, 59 looked up and not confirmed (doubles, bundle and store lines, or no readable page). About 280 entries in all had no page an agent could read (mostly lines sold only by the stores that refuse agents). They are kept as `found: false` with the reason in `notes`.
+- **A fault in the build, fixed.** `load_research` let the last file win for a brand and line, so a later sweep's `found: false` note for a double erased the cigar's own research. That had dropped four cigars from the first round (Excalibur 1066, Excalibur 1066 Maduro, Inch Iron, La Union Red) and emptied one older entry. A `found: false` entry now never overrides a `found: true` one. `integrate.py` checks each new set of files against everything on file before a build.
+- **How full the 515 confirmed entries of both rounds are:** wrapper 446, sizes 424, filler 387, country 366, strength 353, tasting notes 338, factory 147.
+- **Checks after both rounds:** against the last saved catalog, 0 gone, 0 changed, 511 added. Search answers in under 60 ms at 4,176 cigars. The app download is about 0.5 MB larger than before the sweep.
+
 ## 24. Ideas noticed during planning (not in Phase 1)
 
 - "Changes since last backup" export, so the weekly AirDrop stays small as photos pile up.

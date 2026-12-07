@@ -1,0 +1,621 @@
+[
+ {
+  "brand": "Argyle",
+  "line": "White Glove",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuador Habano (sun grown)",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": "Ecuador",
+  "binder": null,
+  "filler": "Dominican, Nicaraguan",
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 50
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "sweet peppers",
+   "leather",
+   "cedar"
+  ],
+  "about": "A medium-strength Dominican cigar with an Ecuadorian Habano wrapper and a Dominican and Nicaraguan long filler.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/all-cigar-brands/brand/argyle"
+  ],
+  "notes": "Holt's names Churchill, Gordo, Robusto and Toro but gives dimensions only for Robusto and Toro (from sampler contents); binder and factory not published.",
+  "verified": true,
+  "verifyNotes": "Added Robusto and Toro dimensions from the page; trimmed about. Other fields match."
+ },
+ {
+  "brand": "Artisan Cigars",
+  "line": "Artisan Honduran",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Famous Smoke pages would not load (site challenge); not confirmed on a fetched page.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Artisan Cigars",
+  "line": "Artisan Nicaraguan",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Famous Smoke pages would not load (site challenge); not confirmed on a fetched page.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Artisan Tabak",
+  "line": "Core Series",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Cameroon, Connecticut, Habano Nicaraguan or Maduro (four wrapper versions)",
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Corto Gordo",
+    "length": 4.5,
+    "ring": 60
+   }
+  ],
+  "flavors": [],
+  "about": "A Nicaraguan line made by AJ Fernandez and offered in four wrapper versions. Atlantic Cigar lists a Corto Gordo size.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://atlanticcigar.com/artisan-tabak-core-series/"
+  ],
+  "notes": "Atlantic describes it as stout but gives no strength rating. Binder, filler, country rolled, flavors not published on the page. Each wrapper may be its own blend; not split here.",
+  "verified": true,
+  "verifyNotes": "Set country to Nicaragua (page says Nicaraguan cigars); production set to null because the page does not say."
+ },
+ {
+  "brand": "Artisan Tabak",
+  "line": "Fuego",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": "Nicaragua",
+  "factory": "Fuego factory, Esteli",
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Gordo",
+    "length": 6,
+    "ring": 60
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 52
+   }
+  ],
+  "flavors": [],
+  "about": "A budget-priced barberpole cigar made at the Fuego factory in Esteli, Nicaragua, credited to blender Jesus Fuego.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://atlanticcigar.com/artisan-tabak-fuego/"
+  ],
+  "notes": "Page title reads Fuego Barberpole. Wrapper, binder, filler, strength not published. Both sizes show out of stock; not confirmed discontinued.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Arturo Fuente",
+  "line": "Anejo River Valley Rare Earth",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Seen only as a 'New' menu entry on Neptune (no details fetched); product pages failed to give wrapper or blend, and it may be an edition of the existing Anejo line.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Arturo Fuente",
+  "line": "Montesino",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Connecticut Shade",
+  "wrapperCategory": "Connecticut",
+  "wrapperOrigin": null,
+  "binder": "Dominican",
+  "filler": "Dominican",
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 50
+   }
+  ],
+  "flavors": [],
+  "about": "A Fuente family line first made at the Fuente factory in the Dominican Republic, blended with aged tobaccos. Atlantic Cigar lists a Connecticut Shade natural in a Toro size.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://atlanticcigar.com/montesino-toro-natural"
+  ],
+  "notes": "Atlantic says some Montesino now use an Ecuadorian sun grown wrapper. A search summary of other retailers gave a Nicaraguan binder and a Broadleaf maduro version; those pages were not fetched, so not used.",
+  "verified": true,
+  "verifyNotes": "Reworded about; fields match the page."
+ },
+ {
+  "brand": "Arturo Fuente",
+  "line": "Opus X Dubai",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "The only listed source returned 404 and no other page could be fetched, so the line, wrapper, strength and flavors are unconfirmed.",
+  "verified": false,
+  "verifyNotes": "Source page returned 404; no fetched source supports any field, so details were cleared and found set to false."
+ },
+ {
+  "brand": "Aspira",
+  "line": "Aspira",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Famous Smoke page blocked; a search snippet called it short filler, so not confirmed as premium long filler.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Avanti",
+  "line": "Avanti",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Not confirmed on a fetched page; search results describe Avanti as machine-made, no-binder cigars.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Avowed",
+  "line": "The Vow 11.25",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuadorian Habano",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": "Ecuador",
+  "binder": "Ecuadorian Habano",
+  "filler": "Dominican Piloto Cubano, Criollo 98, Corojo 99, San Vicente, Brazilian Cubra",
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Grand Robusto",
+    "length": 5.5,
+    "ring": 55
+   }
+  ],
+  "flavors": [
+   "salted butter",
+   "milk chocolate",
+   "soft pretzel",
+   "brazil nuts",
+   "french oak"
+  ],
+  "about": "A Grand Robusto added to Avowed's The Vow collection, with a whole Brazilian Cubra leaf in the filler. The name comes from the date the blend was finalized, November 25, 2024.",
+  "released": 2025,
+  "production": "regular",
+  "sources": [
+   "https://cigardojo.com/2025/10/the-vow-expands-collection-with-11-25-release/"
+  ],
+  "notes": "Announced October 9, 2025. Country, factory and strength not stated.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Axe",
+  "line": "Axe",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Famous Smoke page blocked and no other source found.",
+  "verified": false,
+  "verifyNotes": ""
+ },
+ {
+  "brand": "Babalu",
+  "line": "Babalu",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Sun Grown",
+  "wrapperCategory": "Natural/Sun Grown",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": "Dominican, Nicaraguan",
+  "country": "Dominican Republic",
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Churchill",
+    "length": 7,
+    "ring": 50
+   },
+   {
+    "name": "Gordo",
+    "length": 6,
+    "ring": 60
+   },
+   {
+    "name": "Robusto",
+    "length": 5,
+    "ring": 50
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 50
+   }
+  ],
+  "flavors": [
+   "cedar",
+   "earth",
+   "chestnut",
+   "spice"
+  ],
+  "about": "A handmade Dominican bundle cigar sold by Holt's in four sizes. It has a sun grown wrapper and a Dominican and Nicaraguan filler.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/bundle-heaven/babalu.html"
+  ],
+  "notes": "Binder, factory, wrapper origin not published. Out of stock at fetch time.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Bahia",
+  "line": "Blu",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Corojo",
+  "wrapperCategory": "Corojo",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": "Aged Nicaraguan long filler",
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Mild-Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Churchill",
+    "length": 7.5,
+    "ring": 50
+   },
+   {
+    "name": "Robusto",
+    "length": 5.25,
+    "ring": 54
+   },
+   {
+    "name": "Toro",
+    "length": 6,
+    "ring": 50
+   },
+   {
+    "name": "Torpedo",
+    "length": 6.25,
+    "ring": 54
+   }
+  ],
+  "flavors": [
+   "cedar",
+   "toast",
+   "leather",
+   "red pepper"
+  ],
+  "about": "A handmade Nicaraguan bundle cigar from Esteli with a Corojo wrapper, rated mild to medium.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/bundle-heaven/bahia-blu.html"
+  ],
+  "notes": "Binder and wrapper origin not published.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Bahia",
+  "line": "Maduro",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Connecticut Broadleaf",
+  "wrapperCategory": "Maduro/Broadleaf",
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": "Cuban-seed tobacco grown in Nicaragua",
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Medium-Full",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Corona Gigante",
+    "length": 7,
+    "ring": 54
+   },
+   {
+    "name": "Pancho",
+    "length": 5.5,
+    "ring": 52
+   },
+   {
+    "name": "Torpedo",
+    "length": 6,
+    "ring": 54
+   }
+  ],
+  "flavors": [
+   "coffee",
+   "earth",
+   "pepper"
+  ],
+  "about": "A handmade Nicaraguan bundle cigar with a Connecticut Broadleaf wrapper, rated medium to full.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/bundle-heaven/bahia-maduro.html"
+  ],
+  "notes": "Binder not published.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Bahia",
+  "line": "Trinidad",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Nicaraguan Criollo",
+  "wrapperCategory": "Criollo",
+  "wrapperOrigin": "Nicaragua",
+  "binder": null,
+  "filler": "Cuban-seed Nicaraguan long filler from Esteli and Condega",
+  "country": "Nicaragua",
+  "factory": null,
+  "strength": "Medium",
+  "body": null,
+  "sizes": [
+   {
+    "name": "Corona Gigante",
+    "length": 7,
+    "ring": 48
+   },
+   {
+    "name": "Pancho",
+    "length": 5.5,
+    "ring": 52
+   },
+   {
+    "name": "Torpedo",
+    "length": 6.25,
+    "ring": 52
+   }
+  ],
+  "flavors": [
+   "cedar",
+   "cinnamon",
+   "leather"
+  ],
+  "about": "A handmade Nicaraguan bundle cigar with an aged Criollo wrapper, rated medium.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://www.holts.com/cigars/bundle-heaven/bahia-trinidad.html"
+  ],
+  "notes": "Binder not published. Page also mentions Churchill, Robusto and Torpedo shapes.",
+  "verified": true,
+  "verifyNotes": "Matches the sources."
+ },
+ {
+  "brand": "Oliva",
+  "line": "Baptiste Habano",
+  "found": true,
+  "officialName": null,
+  "wrapperLeaf": "Ecuadorian-grown Habano",
+  "wrapperCategory": "Habano",
+  "wrapperOrigin": "Ecuador",
+  "binder": null,
+  "filler": "Nicaraguan long filler",
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [
+   {
+    "name": "Presidente",
+    "length": 7,
+    "ring": 52
+   },
+   {
+    "name": "Grand Robusto",
+    "length": 6,
+    "ring": 60
+   },
+   {
+    "name": "Toro",
+    "length": 5.5,
+    "ring": 54
+   },
+   {
+    "name": "Torpedo",
+    "length": 5.5,
+    "ring": 54
+   }
+  ],
+  "flavors": [
+   "cedar",
+   "black coffee",
+   "pepper"
+  ],
+  "about": "An Oliva-made line sold through Famous Smoke Shop, described in a 2016 article as full-bodied with an Ecuadorian-grown Habano wrapper.",
+  "released": null,
+  "production": null,
+  "sources": [
+   "https://cigardojo.com/2016/05/baptiste-oliva-new-shop-exclusive-famous-smoke-shop/"
+  ],
+  "notes": "Article dated May 2016; says full-bodied but gives no formal strength rating; binder, country rolled and factory not stated.",
+  "verified": true,
+  "verifyNotes": "Reworded about; fields match the article."
+ },
+ {
+  "brand": "Baptiste",
+  "line": "Baptiste Maduro",
+  "found": false,
+  "officialName": null,
+  "wrapperLeaf": null,
+  "wrapperCategory": null,
+  "wrapperOrigin": null,
+  "binder": null,
+  "filler": null,
+  "country": null,
+  "factory": null,
+  "strength": null,
+  "body": null,
+  "sizes": [],
+  "flavors": [],
+  "about": "",
+  "released": null,
+  "production": null,
+  "sources": [],
+  "notes": "Famous Smoke page blocked; Maduro version not confirmed on a fetched page.",
+  "verified": false,
+  "verifyNotes": ""
+ }
+]

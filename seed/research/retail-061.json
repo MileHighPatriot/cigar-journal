@@ -1,0 +1,718 @@
+[
+  {
+    "brand": "Rocky Patel",
+    "line": "ITC Emerald",
+    "found": false,
+    "officialName": null,
+    "wrapperLeaf": null,
+    "wrapperCategory": null,
+    "wrapperOrigin": null,
+    "binder": null,
+    "filler": null,
+    "country": null,
+    "factory": null,
+    "strength": null,
+    "body": null,
+    "sizes": [],
+    "flavors": [],
+    "about": "",
+    "released": null,
+    "production": null,
+    "sources": [],
+    "notes": "Rocky Patel's catalog pages show no ITC line; Thompson, Cigars International and Cigar Page refused automated reading. No fetched page shows this cigar.",
+    "verified": false,
+    "verifyNotes": ""
+  },
+  {
+    "brand": "Rocky Patel",
+    "line": "ITC Limited Reserve",
+    "found": false,
+    "officialName": null,
+    "wrapperLeaf": null,
+    "wrapperCategory": null,
+    "wrapperOrigin": null,
+    "binder": null,
+    "filler": null,
+    "country": null,
+    "factory": null,
+    "strength": null,
+    "body": null,
+    "sizes": [],
+    "flavors": [],
+    "about": "",
+    "released": null,
+    "production": null,
+    "sources": [],
+    "notes": "Rocky Patel's catalog pages show no ITC line; Thompson, Cigars International and Cigar Page refused automated reading. No fetched page shows this cigar.",
+    "verified": false,
+    "verifyNotes": ""
+  },
+  {
+    "brand": "Rocky Patel",
+    "line": "ITC Limited Reserve Bear",
+    "found": false,
+    "officialName": null,
+    "wrapperLeaf": null,
+    "wrapperCategory": null,
+    "wrapperOrigin": null,
+    "binder": null,
+    "filler": null,
+    "country": null,
+    "factory": null,
+    "strength": null,
+    "body": null,
+    "sizes": [],
+    "flavors": [],
+    "about": "",
+    "released": null,
+    "production": null,
+    "sources": [],
+    "notes": "Rocky Patel's catalog pages show no ITC line; Thompson, Cigars International and Cigar Page refused automated reading. No fetched page shows this cigar.",
+    "verified": false,
+    "verifyNotes": ""
+  },
+  {
+    "brand": "Rocky Patel",
+    "line": "ITC Super Fuerte Maduro",
+    "found": false,
+    "officialName": null,
+    "wrapperLeaf": null,
+    "wrapperCategory": null,
+    "wrapperOrigin": null,
+    "binder": null,
+    "filler": null,
+    "country": null,
+    "factory": null,
+    "strength": null,
+    "body": null,
+    "sizes": [],
+    "flavors": [],
+    "about": "",
+    "released": null,
+    "production": null,
+    "sources": [],
+    "notes": "Rocky Patel's catalog pages show no ITC line; Thompson, Cigars International and Cigar Page refused automated reading. No fetched page shows this cigar.",
+    "verified": false,
+    "verifyNotes": ""
+  },
+  {
+    "brand": "Rocky Patel",
+    "line": "ITC Super Fuerte Natural",
+    "found": false,
+    "officialName": null,
+    "wrapperLeaf": null,
+    "wrapperCategory": null,
+    "wrapperOrigin": null,
+    "binder": null,
+    "filler": null,
+    "country": null,
+    "factory": null,
+    "strength": null,
+    "body": null,
+    "sizes": [],
+    "flavors": [],
+    "about": "",
+    "released": null,
+    "production": null,
+    "sources": [],
+    "notes": "Rocky Patel's catalog pages show no ITC line; Thompson, Cigars International and Cigar Page refused automated reading. No fetched page shows this cigar.",
+    "verified": false,
+    "verifyNotes": ""
+  },
+  {
+    "brand": "Rocky Patel",
+    "line": "Java",
+    "found": false,
+    "officialName": null,
+    "wrapperLeaf": null,
+    "wrapperCategory": null,
+    "wrapperOrigin": null,
+    "binder": null,
+    "filler": null,
+    "country": null,
+    "factory": null,
+    "strength": null,
+    "body": null,
+    "sizes": [],
+    "flavors": [],
+    "about": "",
+    "released": null,
+    "production": null,
+    "sources": [
+      "https://www.rockypatel.com/cigar/java-red/"
+    ],
+    "notes": "Sub-brand family only. Rocky Patel's site lists Java Latte, Java Maduro, Java Mint and Java Red as separate lines; no blend of its own for plain Java.",
+    "verified": false,
+    "verifyNotes": ""
+  },
+  {
+    "brand": "Rocky Patel",
+    "line": "Juniors",
+    "found": false,
+    "officialName": null,
+    "wrapperLeaf": null,
+    "wrapperCategory": null,
+    "wrapperOrigin": null,
+    "binder": null,
+    "filler": null,
+    "country": null,
+    "factory": null,
+    "strength": null,
+    "body": null,
+    "sizes": [],
+    "flavors": [],
+    "about": "",
+    "released": null,
+    "production": null,
+    "sources": [],
+    "notes": "Likely the same small cigar as Mulligans Juniors (researched separately); retailer page would not load and no other page shown.",
+    "verified": false,
+    "verifyNotes": ""
+  },
+  {
+    "brand": "Rocky Patel",
+    "line": "Mulligans 19th Hole",
+    "found": true,
+    "officialName": null,
+    "wrapperLeaf": "Connecticut Shade",
+    "wrapperCategory": "Connecticut",
+    "wrapperOrigin": null,
+    "binder": null,
+    "filler": "Dominican, Nicaraguan",
+    "country": null,
+    "factory": null,
+    "strength": "Mild-Medium",
+    "body": null,
+    "sizes": [
+      {
+        "name": "Driver",
+        "length": 7,
+        "ring": 50
+      },
+      {
+        "name": "Putter",
+        "length": 5,
+        "ring": 50
+      },
+      {
+        "name": "Sand Wedge",
+        "length": 6,
+        "ring": 50
+      }
+    ],
+    "flavors": [
+      "cashew",
+      "almond",
+      "cedar",
+      "spice"
+    ],
+    "about": "A mild-to-medium Mulligans-line cigar with a Connecticut Shade wrapper, sold in three sizes with golf-club names.",
+    "released": null,
+    "production": null,
+    "sources": [
+      "https://www.holts.com/cigars/all-cigar-brands/rocky-patel-mulligans-19th-hole.html"
+    ],
+    "notes": "Binder and rolling country not stated. Holt's Mulligans line, sold as bundles. Single retailer source.",
+    "verified": true,
+    "verifyNotes": "Rewrote about. Other fields match the Holt's page."
+  },
+  {
+    "brand": "Rocky Patel",
+    "line": "Mulligans Bogey Club",
+    "found": true,
+    "officialName": null,
+    "wrapperLeaf": "Connecticut Shade",
+    "wrapperCategory": "Connecticut",
+    "wrapperOrigin": null,
+    "binder": null,
+    "filler": "Dominican, Nicaraguan",
+    "country": null,
+    "factory": null,
+    "strength": "Mild-Medium",
+    "body": null,
+    "sizes": [
+      {
+        "name": "Fat Shot",
+        "length": 6,
+        "ring": 60
+      },
+      {
+        "name": "Hook",
+        "length": 5,
+        "ring": 50
+      },
+      {
+        "name": "Shank",
+        "length": 6.5,
+        "ring": 52
+      },
+      {
+        "name": "Slice",
+        "length": 6,
+        "ring": 50
+      },
+      {
+        "name": "Whiff",
+        "length": 7,
+        "ring": 50
+      }
+    ],
+    "flavors": [
+      "cashew",
+      "coffee bean",
+      "buttered toast",
+      "spice"
+    ],
+    "about": "A mild-to-medium Mulligans-line cigar with a Connecticut Shade wrapper, blended and made for the Mulligans franchise and sold in bundles of 20.",
+    "released": null,
+    "production": null,
+    "sources": [
+      "https://www.holts.com/cigars/all-cigar-brands/rocky-patel-mulligans-bogey-club.html"
+    ],
+    "notes": "Binder and rolling country not stated. Holt's Mulligans line, sold as bundles. Single retailer source.",
+    "verified": true,
+    "verifyNotes": "Rewrote about. Added flavors the page lists. Other fields match the Holt's page."
+  },
+  {
+    "brand": "Rocky Patel",
+    "line": "Mulligans Caddy's Choice",
+    "found": true,
+    "officialName": null,
+    "wrapperLeaf": "Sumatra",
+    "wrapperCategory": "Sumatra",
+    "wrapperOrigin": null,
+    "binder": null,
+    "filler": null,
+    "country": null,
+    "factory": null,
+    "strength": "Medium",
+    "body": null,
+    "sizes": [
+      {
+        "name": "Driver",
+        "length": 7,
+        "ring": 50
+      },
+      {
+        "name": "Putter",
+        "length": 5,
+        "ring": 50
+      },
+      {
+        "name": "Sand Wedge",
+        "length": 6,
+        "ring": 50
+      }
+    ],
+    "flavors": [
+      "coffee bean",
+      "nuts",
+      "leather",
+      "spice"
+    ],
+    "about": "A medium Mulligans-line cigar with a Sumatra wrapper, said to come from a blend Rocky Patel set aside because it was not to his taste.",
+    "released": null,
+    "production": null,
+    "sources": [
+      "https://www.holts.com/cigars/all-cigar-brands/rocky-patel-mulligans-caddy-s-choice.html"
+    ],
+    "notes": "Page names no binder or specific fillers. Holt's Mulligans line. Single retailer source.",
+    "verified": true,
+    "verifyNotes": "Rewrote about. Removed filler: page names no specific fillers. Other fields match the Holt's page."
+  },
+  {
+    "brand": "Rocky Patel",
+    "line": "Mulligans Calcutta",
+    "found": true,
+    "officialName": null,
+    "wrapperLeaf": "Connecticut Shade",
+    "wrapperCategory": "Connecticut",
+    "wrapperOrigin": null,
+    "binder": null,
+    "filler": "Dominican, Nicaraguan",
+    "country": null,
+    "factory": null,
+    "strength": "Mild-Medium",
+    "body": null,
+    "sizes": [
+      {
+        "name": "Fat Shot",
+        "length": 6,
+        "ring": 60
+      },
+      {
+        "name": "Hook",
+        "length": 5,
+        "ring": 50
+      },
+      {
+        "name": "Shank",
+        "length": 6.5,
+        "ring": 52
+      },
+      {
+        "name": "Slice",
+        "length": 6,
+        "ring": 50
+      },
+      {
+        "name": "Whiff",
+        "length": 7,
+        "ring": 50
+      }
+    ],
+    "flavors": [
+      "buttered toast",
+      "coffee with cream",
+      "creme brulee",
+      "black pepper"
+    ],
+    "about": "A mild-to-medium Mulligans-line cigar with a Connecticut Shade wrapper, sold in bundles of 20.",
+    "released": null,
+    "production": null,
+    "sources": [
+      "https://www.holts.com/cigars/all-cigar-brands/rocky-patel-mulligans-calcutta.html"
+    ],
+    "notes": "Binder and rolling country not stated. Holt's Mulligans line, sold as bundles. Single retailer source.",
+    "verified": true,
+    "verifyNotes": "Rewrote about. Other fields match the Holt's page."
+  },
+  {
+    "brand": "Rocky Patel",
+    "line": "Mulligans Clubhouse Select",
+    "found": true,
+    "officialName": null,
+    "wrapperLeaf": "Connecticut Shade",
+    "wrapperCategory": "Connecticut",
+    "wrapperOrigin": null,
+    "binder": null,
+    "filler": "Dominican, Nicaraguan",
+    "country": null,
+    "factory": null,
+    "strength": "Mild-Medium",
+    "body": null,
+    "sizes": [
+      {
+        "name": "Fat Shot",
+        "length": 6,
+        "ring": 60
+      },
+      {
+        "name": "Hook",
+        "length": 5,
+        "ring": 50
+      },
+      {
+        "name": "Shank",
+        "length": 6.5,
+        "ring": 52
+      },
+      {
+        "name": "Slice",
+        "length": 6,
+        "ring": 50
+      },
+      {
+        "name": "Whiff",
+        "length": 7,
+        "ring": 50
+      }
+    ],
+    "flavors": [
+      "creamy"
+    ],
+    "about": "A mild-to-medium Mulligans-line cigar with a Connecticut Shade wrapper, said to be a blend first planned as a national release.",
+    "released": null,
+    "production": null,
+    "sources": [
+      "https://www.holts.com/cigars/all-cigar-brands/rocky-patel-mulligans-clubhouse-select.html"
+    ],
+    "notes": "Binder and rolling country not stated. Holt's Mulligans line, sold as bundles. Single retailer source.",
+    "verified": true,
+    "verifyNotes": "Rewrote about. Other fields match the Holt's page."
+  },
+  {
+    "brand": "Rocky Patel",
+    "line": "Mulligans Crown Jewel",
+    "found": true,
+    "officialName": null,
+    "wrapperLeaf": "San Andrés",
+    "wrapperCategory": "San Andrés",
+    "wrapperOrigin": null,
+    "binder": "Dominican",
+    "filler": "Dominican, Nicaraguan",
+    "country": null,
+    "factory": null,
+    "strength": "Medium-Full",
+    "body": null,
+    "sizes": [
+      {
+        "name": "Diamond",
+        "length": 6,
+        "ring": 60
+      },
+      {
+        "name": "Moonstone",
+        "length": 7,
+        "ring": 50
+      },
+      {
+        "name": "Pearl",
+        "length": 5,
+        "ring": 50
+      },
+      {
+        "name": "Ruby",
+        "length": 6,
+        "ring": 50
+      },
+      {
+        "name": "Topaz",
+        "length": 6.5,
+        "ring": 52
+      }
+    ],
+    "flavors": [
+      "hickory",
+      "spice",
+      "cocoa",
+      "pepper",
+      "leather"
+    ],
+    "about": "A medium-to-full Mulligans-line cigar with a San Andres wrapper, sold in five sizes named for gems.",
+    "released": null,
+    "production": null,
+    "sources": [
+      "https://www.holts.com/cigars/all-cigar-brands/rocky-patel-mulligans-crown-jewel.html"
+    ],
+    "notes": "Binder and rolling country not stated. Holt's Mulligans line, sold as bundles. Single retailer source.",
+    "verified": true,
+    "verifyNotes": "Rewrote about. Other fields match the Holt's page."
+  },
+  {
+    "brand": "Rocky Patel",
+    "line": "Mulligans Eagle Reserve",
+    "found": true,
+    "officialName": null,
+    "wrapperLeaf": "San Andrés Maduro",
+    "wrapperCategory": "San Andrés",
+    "wrapperOrigin": null,
+    "binder": null,
+    "filler": "Dominican, Nicaraguan",
+    "country": null,
+    "factory": null,
+    "strength": "Medium",
+    "body": null,
+    "sizes": [
+      {
+        "name": "Fat Shot",
+        "length": 6,
+        "ring": 60
+      },
+      {
+        "name": "Hook",
+        "length": 5,
+        "ring": 50
+      },
+      {
+        "name": "Shank",
+        "length": 6.5,
+        "ring": 52
+      },
+      {
+        "name": "Slice",
+        "length": 6,
+        "ring": 50
+      },
+      {
+        "name": "Whiff",
+        "length": 7,
+        "ring": 50
+      }
+    ],
+    "flavors": [
+      "dark chocolate",
+      "hickory",
+      "toasted walnut",
+      "spice"
+    ],
+    "about": "A medium Mulligans-line cigar with a San Andres Maduro wrapper, sold in five sizes.",
+    "released": null,
+    "production": null,
+    "sources": [
+      "https://www.holts.com/cigars/all-cigar-brands/rocky-patel-mulligans-eagle-reserve.html"
+    ],
+    "notes": "Binder and rolling country not stated. Holt's Mulligans line, sold as bundles. Single retailer source.",
+    "verified": true,
+    "verifyNotes": "Rewrote about. Other fields match the Holt's page."
+  },
+  {
+    "brand": "Rocky Patel",
+    "line": "Mulligans Fairway Edition",
+    "found": true,
+    "officialName": null,
+    "wrapperLeaf": "Candela",
+    "wrapperCategory": "Candela",
+    "wrapperOrigin": null,
+    "binder": null,
+    "filler": null,
+    "country": null,
+    "factory": null,
+    "strength": "Mild",
+    "body": null,
+    "sizes": [
+      {
+        "name": "Fat Shot",
+        "length": 6,
+        "ring": 60
+      },
+      {
+        "name": "Hook",
+        "length": 5,
+        "ring": 50
+      },
+      {
+        "name": "Shank",
+        "length": 6.5,
+        "ring": 52
+      },
+      {
+        "name": "Slice",
+        "length": 6,
+        "ring": 50
+      },
+      {
+        "name": "Whiff",
+        "length": 7,
+        "ring": 50
+      }
+    ],
+    "flavors": [
+      "toasted butter",
+      "almond",
+      "white pepper",
+      "green tea"
+    ],
+    "about": "A mild Mulligans-line cigar with a Candela wrapper, sold in five sizes.",
+    "released": null,
+    "production": null,
+    "sources": [
+      "https://www.holts.com/cigars/all-cigar-brands/rocky-patel-mulligans-fairway-edition.html"
+    ],
+    "notes": "Binder and rolling country not stated. Holt's Mulligans line, sold as bundles. Single retailer source.",
+    "verified": true,
+    "verifyNotes": "Rewrote about. Other fields match the Holt's page."
+  },
+  {
+    "brand": "Rocky Patel",
+    "line": "Mulligans Golden Ferret",
+    "found": true,
+    "officialName": null,
+    "wrapperLeaf": "Connecticut Shade and Maduro",
+    "wrapperCategory": "Connecticut",
+    "wrapperOrigin": null,
+    "binder": null,
+    "filler": "Dominican, Nicaraguan",
+    "country": null,
+    "factory": null,
+    "strength": "Mild-Medium",
+    "body": null,
+    "sizes": [
+      {
+        "name": "Barberpole",
+        "length": 6,
+        "ring": 54
+      }
+    ],
+    "flavors": [
+      "nuts",
+      "dark chocolate",
+      "pepper"
+    ],
+    "about": "A mild-to-medium Mulligans-line barber-pole cigar pairing Connecticut Shade and Maduro wrappers, sold in one size.",
+    "released": null,
+    "production": null,
+    "sources": [
+      "https://www.holts.com/cigars/all-cigar-brands/rocky-patel-mulligans-golden-ferret.html"
+    ],
+    "notes": "Binder and rolling country not stated. Holt's Mulligans line, sold as bundles. Single retailer source.",
+    "verified": true,
+    "verifyNotes": "Rewrote about. Other fields match the Holt's page."
+  },
+  {
+    "brand": "Rocky Patel",
+    "line": "Mulligans Groundhog",
+    "found": true,
+    "officialName": null,
+    "wrapperLeaf": null,
+    "wrapperCategory": null,
+    "wrapperOrigin": null,
+    "binder": null,
+    "filler": null,
+    "country": null,
+    "factory": null,
+    "strength": "Medium",
+    "body": null,
+    "sizes": [
+      {
+        "name": "Groundhog 460",
+        "length": 4,
+        "ring": 60
+      }
+    ],
+    "flavors": [
+      "coffee bean",
+      "leather",
+      "cedar",
+      "nuts",
+      "spice"
+    ],
+    "about": "A short, thick 4 by 60 Mulligans-line cigar offered with Cameroon, Connecticut, Corojo, Habano or Maduro wrappers.",
+    "released": null,
+    "production": null,
+    "sources": [
+      "https://www.holts.com/cigars/all-cigar-brands/rocky-patel-mulligans-groundhog-series.html"
+    ],
+    "notes": "Wrapper varies by version (Cameroon, Connecticut, Corojo, Habano or Maduro), so wrapper left null. Binder and filler not stated. Sold through Holt's. Single retailer source.",
+    "verified": true,
+    "verifyNotes": "Rewrote about. Other fields match the Holt's page."
+  },
+  {
+    "brand": "Rocky Patel",
+    "line": "Mulligans Juniors",
+    "found": true,
+    "officialName": null,
+    "wrapperLeaf": "Ecuador Sumatra",
+    "wrapperCategory": "Sumatra",
+    "wrapperOrigin": "Ecuador",
+    "binder": null,
+    "filler": "Dominican",
+    "country": null,
+    "factory": null,
+    "strength": "Mild",
+    "body": null,
+    "sizes": [
+      {
+        "name": "Juniors",
+        "length": 4.125,
+        "ring": 32
+      }
+    ],
+    "flavors": [
+      "cedar",
+      "nuts",
+      "earth",
+      "leather",
+      "spice"
+    ],
+    "about": "A small, mild Mulligans-line cigar with an Ecuador Sumatra wrapper, made to be smoked in about ten minutes.",
+    "released": null,
+    "production": null,
+    "sources": [
+      "https://www.holts.com/cigars/all-cigar-brands/rocky-patel-mulligans-juniors.html"
+    ],
+    "notes": "Page lists Dominican tobaccos as filler; binder not stated. Holt's Mulligans line. Single retailer source.",
+    "verified": true,
+    "verifyNotes": "Rewrote about. Other fields match the Holt's page."
+  }
+]

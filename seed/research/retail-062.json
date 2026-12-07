@@ -1,0 +1,674 @@
+[
+  {
+    "brand": "Rocky Patel",
+    "line": "Mulligans Lost Ball",
+    "found": true,
+    "officialName": null,
+    "wrapperLeaf": null,
+    "wrapperCategory": null,
+    "wrapperOrigin": null,
+    "binder": null,
+    "filler": "Dominican, Nicaraguan",
+    "country": null,
+    "factory": null,
+    "strength": "Medium",
+    "body": null,
+    "sizes": [
+      {
+        "name": "Lost Ball",
+        "length": 7,
+        "ring": 50
+      }
+    ],
+    "flavors": [
+      "cedar",
+      "nuts",
+      "coffee",
+      "cocoa",
+      "maple",
+      "pepper",
+      "leather",
+      "cayenne",
+      "hay",
+      "tea"
+    ],
+    "about": "A Mulligans bundle offering sold in four wrapper versions (Connecticut Shade, Maduro, Sun Grown, Candela) in one 7 x 50 Churchill.",
+    "released": null,
+    "production": null,
+    "sources": [
+      "https://www.holts.com/cigars/all-cigar-brands/rocky-patel-mulligans-lost-ball.html"
+    ],
+    "notes": "Holts lists four wrapper variants, so no single wrapper is given. Binder and rolling country not published there. Flavors are pooled across the four wrappers.",
+    "verified": true,
+    "verifyNotes": "Matches the sources. Distinct named Mulligans blend, not the catalog's generic Mulligans line."
+  },
+  {
+    "brand": "Rocky Patel",
+    "line": "Mulligans Lumberjack",
+    "found": true,
+    "officialName": null,
+    "wrapperLeaf": "Sumatra",
+    "wrapperCategory": "Sumatra",
+    "wrapperOrigin": null,
+    "binder": null,
+    "filler": "Dominican, Nicaraguan",
+    "country": null,
+    "factory": null,
+    "strength": "Medium",
+    "body": null,
+    "sizes": [
+      {
+        "name": "Driver",
+        "length": 7,
+        "ring": 50
+      },
+      {
+        "name": "Putter",
+        "length": 5,
+        "ring": 50
+      },
+      {
+        "name": "Sand Wedge",
+        "length": 6,
+        "ring": 50
+      }
+    ],
+    "flavors": [
+      "leather",
+      "earth",
+      "pepper",
+      "mesquite",
+      "clove"
+    ],
+    "about": "A Sumatra-wrapped blend in the Rocky Patel Mulligans bundle line, made with Dominican and Nicaraguan tobaccos.",
+    "released": null,
+    "production": null,
+    "sources": [
+      "https://www.holts.com/cigars/all-cigar-brands/rocky-patel-mulligans-lumberjack.html"
+    ],
+    "notes": "Holts only; binder, country and release year not published. Page links it as most similar to Rocky Patel Vintage.",
+    "verified": true,
+    "verifyNotes": "Matches the sources. Distinct named Mulligans blend, not the catalog's generic Mulligans line."
+  },
+  {
+    "brand": "Rocky Patel",
+    "line": "Mulligans Masters Collection",
+    "found": true,
+    "officialName": null,
+    "wrapperLeaf": "Ecuador Habano",
+    "wrapperCategory": "Habano",
+    "wrapperOrigin": "Ecuador",
+    "binder": null,
+    "filler": null,
+    "country": null,
+    "factory": null,
+    "strength": "Medium",
+    "body": null,
+    "sizes": [
+      {
+        "name": "Black Knight",
+        "length": 6,
+        "ring": 50
+      },
+      {
+        "name": "Golden Bear",
+        "length": 6,
+        "ring": 60
+      },
+      {
+        "name": "Hawk",
+        "length": 5,
+        "ring": 50
+      },
+      {
+        "name": "King",
+        "length": 7,
+        "ring": 50
+      },
+      {
+        "name": "Slammer",
+        "length": 6.5,
+        "ring": 52
+      }
+    ],
+    "flavors": [
+      "english toffee",
+      "espresso bean",
+      "oak",
+      "pepper"
+    ],
+    "about": "A Mulligans blend with an Ecuadorian Cuban-seed wrapper, sold in bundles of 20 in five sizes.",
+    "released": null,
+    "production": null,
+    "sources": [
+      "https://www.holts.com/cigars/all-cigar-brands/rocky-patel-mulligans-masters-collection.html"
+    ],
+    "notes": "Holts only; binder, country and release year not published.",
+    "verified": true,
+    "verifyNotes": "Filler set to null (page says only vintage long-fillers, no origin). Rest matches the sources."
+  },
+  {
+    "brand": "Rocky Patel",
+    "line": "Mulligans Sand Trap",
+    "found": true,
+    "officialName": null,
+    "wrapperLeaf": "Sumatra",
+    "wrapperCategory": "Sumatra",
+    "wrapperOrigin": null,
+    "binder": null,
+    "filler": "Dominican, Nicaraguan",
+    "country": null,
+    "factory": null,
+    "strength": "Medium",
+    "body": null,
+    "sizes": [
+      {
+        "name": "Driver",
+        "length": 7,
+        "ring": 50
+      },
+      {
+        "name": "Putter",
+        "length": 5,
+        "ring": 50
+      },
+      {
+        "name": "Sand Wedge",
+        "length": 6,
+        "ring": 50
+      }
+    ],
+    "flavors": [
+      "coffee bean",
+      "leather",
+      "spice",
+      "raisin",
+      "wood"
+    ],
+    "about": "A Sumatra-wrapped blend in the Rocky Patel Mulligans bundle line, made with Dominican and Nicaraguan tobaccos.",
+    "released": null,
+    "production": null,
+    "sources": [
+      "https://www.holts.com/cigars/all-cigar-brands/rocky-patel-mulligans-sand-trap.html"
+    ],
+    "notes": "Holts only; binder, country and release year not published. Holts shows the same three sizes as Lumberjack, The Hacker and Wormburner.",
+    "verified": true,
+    "verifyNotes": "Matches the sources. Distinct named Mulligans blend, not the catalog's generic Mulligans line."
+  },
+  {
+    "brand": "Rocky Patel",
+    "line": "Mulligans Snowman",
+    "found": true,
+    "officialName": null,
+    "wrapperLeaf": "Ecuador Habano",
+    "wrapperCategory": "Habano",
+    "wrapperOrigin": "Ecuador",
+    "binder": null,
+    "filler": "Dominican",
+    "country": null,
+    "factory": null,
+    "strength": "Medium-Full",
+    "body": null,
+    "sizes": [
+      {
+        "name": "Eighty",
+        "length": 6,
+        "ring": 80
+      }
+    ],
+    "flavors": [
+      "turkish fig",
+      "pepper",
+      "coffee bean",
+      "nougat",
+      "leather"
+    ],
+    "about": "A big Gordo-shaped addition to the Rocky Patel Mulligans bundle line, with an Ecuador Habano wrapper and Dominican filler.",
+    "released": null,
+    "production": null,
+    "sources": [
+      "https://www.holts.com/cigars/all-cigar-brands/rocky-patel-mulligans-snowman.html"
+    ],
+    "notes": "Holts only. Page gives 6 x 80 without saying which number is length; Gordo shape suggests 6 long. Tasting words are from the profile text, not a flavor list. Bundles of 10.",
+    "verified": true,
+    "verifyNotes": "Matches the sources. Page lists 6 x 80 Gordo bundle of 10."
+  },
+  {
+    "brand": "Rocky Patel",
+    "line": "Mulligans The Hacker",
+    "found": true,
+    "officialName": null,
+    "wrapperLeaf": "Connecticut Shade",
+    "wrapperCategory": "Connecticut",
+    "wrapperOrigin": null,
+    "binder": null,
+    "filler": "Dominican, Nicaraguan",
+    "country": null,
+    "factory": null,
+    "strength": "Mild-Medium",
+    "body": null,
+    "sizes": [
+      {
+        "name": "Driver",
+        "length": 7,
+        "ring": 50
+      },
+      {
+        "name": "Putter",
+        "length": 5,
+        "ring": 50
+      },
+      {
+        "name": "Sand Wedge",
+        "length": 6,
+        "ring": 50
+      }
+    ],
+    "flavors": [
+      "cashew",
+      "cedar",
+      "toast",
+      "pepper"
+    ],
+    "about": "A Connecticut Shade-wrapped blend in the Rocky Patel Mulligans bundle line, made with Dominican and Nicaraguan tobaccos.",
+    "released": null,
+    "production": null,
+    "sources": [
+      "https://www.holts.com/cigars/all-cigar-brands/rocky-patel-mulligans-the-hacker.html"
+    ],
+    "notes": "Holts only; binder, country and release year not published.",
+    "verified": true,
+    "verifyNotes": "Matches the sources. Distinct named Mulligans blend, not the catalog's generic Mulligans line."
+  },
+  {
+    "brand": "Rocky Patel",
+    "line": "Mulligans Trophy Series",
+    "found": true,
+    "officialName": null,
+    "wrapperLeaf": "Connecticut Shade",
+    "wrapperCategory": "Connecticut",
+    "wrapperOrigin": null,
+    "binder": null,
+    "filler": "Dominican, Nicaraguan, Peruvian",
+    "country": null,
+    "factory": null,
+    "strength": "Mild-Medium",
+    "body": null,
+    "sizes": [
+      {
+        "name": "Fat Shot",
+        "length": 6,
+        "ring": 60
+      },
+      {
+        "name": "Hook",
+        "length": 5,
+        "ring": 50
+      },
+      {
+        "name": "Shank",
+        "length": 6.5,
+        "ring": 52
+      },
+      {
+        "name": "Slice",
+        "length": 6,
+        "ring": 50
+      },
+      {
+        "name": "Whiff",
+        "length": 7,
+        "ring": 50
+      }
+    ],
+    "flavors": [
+      "nuts",
+      "toast",
+      "cedar"
+    ],
+    "about": "A Connecticut Shade-wrapped Mulligans blend sold in bundles of 20 in five sizes.",
+    "released": null,
+    "production": null,
+    "sources": [
+      "https://www.holts.com/cigars/all-cigar-brands/rocky-patel-mulligans-trophy-series.html"
+    ],
+    "notes": "Holts only (page showed it out of stock); binder, country and release year not published.",
+    "verified": true,
+    "verifyNotes": "Matches the sources. Distinct named Mulligans blend, not the catalog's generic Mulligans line."
+  },
+  {
+    "brand": "Rocky Patel",
+    "line": "Mulligans Unicorn",
+    "found": true,
+    "officialName": null,
+    "wrapperLeaf": "San Andres",
+    "wrapperCategory": "San Andrés",
+    "wrapperOrigin": null,
+    "binder": null,
+    "filler": "Nicaraguan",
+    "country": null,
+    "factory": null,
+    "strength": "Medium-Full",
+    "body": null,
+    "sizes": [
+      {
+        "name": "Toro",
+        "length": 6.5,
+        "ring": 52
+      }
+    ],
+    "flavors": [
+      "espresso bean",
+      "cocoa",
+      "hickory",
+      "cedar",
+      "spice"
+    ],
+    "about": "A single-size Mulligans bundle blend with a San Andres wrapper and Nicaraguan long filler harvested in 2014.",
+    "released": null,
+    "production": null,
+    "sources": [
+      "https://www.holts.com/cigars/all-cigar-brands/rocky-patel-mulligans-unicorn.html"
+    ],
+    "notes": "Holts only. Wrapper is listed as San Andres; its growing country is not stated on the page. Binder, country and release year not published. Page calls the runner-up-recipe story a rumor.",
+    "verified": true,
+    "verifyNotes": "Matches the sources. Distinct named Mulligans blend, not the catalog's generic Mulligans line."
+  },
+  {
+    "brand": "Rocky Patel",
+    "line": "Mulligans Wormburner",
+    "found": true,
+    "officialName": null,
+    "wrapperLeaf": "Sumatra",
+    "wrapperCategory": "Sumatra",
+    "wrapperOrigin": null,
+    "binder": null,
+    "filler": "Dominican, Nicaraguan",
+    "country": null,
+    "factory": null,
+    "strength": "Medium",
+    "body": null,
+    "sizes": [
+      {
+        "name": "Driver",
+        "length": 7,
+        "ring": 50
+      },
+      {
+        "name": "Putter",
+        "length": 5,
+        "ring": 50
+      },
+      {
+        "name": "Sand Wedge",
+        "length": 6,
+        "ring": 50
+      }
+    ],
+    "flavors": [
+      "dark cocoa",
+      "molasses",
+      "wood",
+      "pepper"
+    ],
+    "about": "A Sumatra-wrapped blend in the Rocky Patel Mulligans bundle line, made with Dominican and Nicaraguan tobaccos.",
+    "released": null,
+    "production": null,
+    "sources": [
+      "https://www.holts.com/cigars/all-cigar-brands/rocky-patel-wormburner.html"
+    ],
+    "notes": "Holts only; binder, country and release year not published.",
+    "verified": true,
+    "verifyNotes": "Matches the sources. Distinct named Mulligans blend, not the catalog's generic Mulligans line."
+  },
+  {
+    "brand": "Rocky Patel",
+    "line": "Mulligans Yacht Club",
+    "found": true,
+    "officialName": null,
+    "wrapperLeaf": "Ecuador Habano",
+    "wrapperCategory": "Habano",
+    "wrapperOrigin": "Ecuador",
+    "binder": null,
+    "filler": "Dominican, Nicaraguan",
+    "country": null,
+    "factory": null,
+    "strength": "Medium",
+    "body": null,
+    "sizes": [
+      {
+        "name": "Bosun",
+        "length": 6,
+        "ring": 50
+      },
+      {
+        "name": "Captain",
+        "length": 6,
+        "ring": 60
+      },
+      {
+        "name": "Chief Steward",
+        "length": 6.5,
+        "ring": 52
+      },
+      {
+        "name": "Deckhand",
+        "length": 5,
+        "ring": 50
+      },
+      {
+        "name": "First Officer",
+        "length": 7,
+        "ring": 50
+      }
+    ],
+    "flavors": [
+      "cedar",
+      "nutmeg",
+      "coffee bean",
+      "sweet leather",
+      "spice"
+    ],
+    "about": "A Mulligans bundle blend with an oily Ecuadorian Cuban-seed wrapper and Dominican and Nicaraguan long filler, in five sizes.",
+    "released": null,
+    "production": null,
+    "sources": [
+      "https://www.holts.com/cigars/all-cigar-brands/rocky-patel-mulligans-yacht-club.html"
+    ],
+    "notes": "Holts only; binder, country and release year not published.",
+    "verified": true,
+    "verifyNotes": "Matches the sources. Distinct named Mulligans blend, not the catalog's generic Mulligans line."
+  },
+  {
+    "brand": "Rocky Patel",
+    "line": "New Baby",
+    "found": false,
+    "officialName": null,
+    "wrapperLeaf": null,
+    "wrapperCategory": null,
+    "wrapperOrigin": null,
+    "binder": null,
+    "filler": null,
+    "country": null,
+    "factory": null,
+    "strength": null,
+    "body": null,
+    "sizes": [],
+    "flavors": [],
+    "about": "",
+    "released": null,
+    "production": null,
+    "sources": [],
+    "notes": "Famous Smoke page would not load and no other source was reachable; not shown as a real line. May be a variant of the catalog's It's a Boy / It's a Girl, unconfirmed.",
+    "verified": false,
+    "verifyNotes": ""
+  },
+  {
+    "brand": "Rocky Patel",
+    "line": "Nicaragua Grand Reserve",
+    "found": false,
+    "officialName": null,
+    "wrapperLeaf": null,
+    "wrapperCategory": null,
+    "wrapperOrigin": null,
+    "binder": null,
+    "filler": null,
+    "country": null,
+    "factory": null,
+    "strength": null,
+    "body": null,
+    "sizes": [],
+    "flavors": [],
+    "about": "",
+    "released": null,
+    "production": null,
+    "sources": [],
+    "notes": "Thompson page refused (403) and no other source was reachable. Possibly the catalog's Grand Reserve or Nicaraguan under retailer wording, unconfirmed.",
+    "verified": false,
+    "verifyNotes": ""
+  },
+  {
+    "brand": "Rocky Patel",
+    "line": "Olde World Fumas",
+    "found": false,
+    "officialName": null,
+    "wrapperLeaf": null,
+    "wrapperCategory": null,
+    "wrapperOrigin": null,
+    "binder": null,
+    "filler": null,
+    "country": null,
+    "factory": null,
+    "strength": null,
+    "body": null,
+    "sizes": [],
+    "flavors": [],
+    "about": "",
+    "released": null,
+    "production": null,
+    "sources": [],
+    "notes": "Cigars International refused (403). Fumas appear to be a short-shape offering of Olde World; no fetched page shows a separate blend. Likely packaging/size of catalog Olde World lines.",
+    "verified": false,
+    "verifyNotes": ""
+  },
+  {
+    "brand": "Rocky Patel",
+    "line": "Olde World Reserve Fumas",
+    "found": false,
+    "officialName": null,
+    "wrapperLeaf": null,
+    "wrapperCategory": null,
+    "wrapperOrigin": null,
+    "binder": null,
+    "filler": null,
+    "country": null,
+    "factory": null,
+    "strength": null,
+    "body": null,
+    "sizes": [],
+    "flavors": [],
+    "about": "",
+    "released": null,
+    "production": null,
+    "sources": [],
+    "notes": "Thompson refused (403). Likely a shape of catalog Olde World Reserve; no fetched page shows a separate blend.",
+    "verified": false,
+    "verifyNotes": ""
+  },
+  {
+    "brand": "Rocky Patel",
+    "line": "Royale Fumas",
+    "found": false,
+    "officialName": null,
+    "wrapperLeaf": null,
+    "wrapperCategory": null,
+    "wrapperOrigin": null,
+    "binder": null,
+    "filler": null,
+    "country": null,
+    "factory": null,
+    "strength": null,
+    "body": null,
+    "sizes": [],
+    "flavors": [],
+    "about": "",
+    "released": null,
+    "production": null,
+    "sources": [],
+    "notes": "Cigora refused (403). Likely a shape of catalog Royale; no fetched page shows a separate blend.",
+    "verified": false,
+    "verifyNotes": ""
+  },
+  {
+    "brand": "Rocky Patel",
+    "line": "Seed to Smoke Classic",
+    "found": false,
+    "officialName": null,
+    "wrapperLeaf": null,
+    "wrapperCategory": null,
+    "wrapperOrigin": null,
+    "binder": null,
+    "filler": null,
+    "country": null,
+    "factory": null,
+    "strength": null,
+    "body": null,
+    "sizes": [],
+    "flavors": [],
+    "about": "",
+    "released": null,
+    "production": null,
+    "sources": [],
+    "notes": "Cigora refused (403); Rocky Patel site page 404. Likely a wrapper version of catalog Seed to Smoke; not confirmed as its own blend.",
+    "verified": false,
+    "verifyNotes": ""
+  },
+  {
+    "brand": "Rocky Patel",
+    "line": "Seed to Smoke Shade",
+    "found": false,
+    "officialName": null,
+    "wrapperLeaf": null,
+    "wrapperCategory": null,
+    "wrapperOrigin": null,
+    "binder": null,
+    "filler": null,
+    "country": null,
+    "factory": null,
+    "strength": null,
+    "body": null,
+    "sizes": [],
+    "flavors": [],
+    "about": "",
+    "released": null,
+    "production": null,
+    "sources": [],
+    "notes": "Cigora refused (403); Rocky Patel site page 404. Likely a wrapper version of catalog Seed to Smoke; not confirmed as its own blend.",
+    "verified": false,
+    "verifyNotes": ""
+  },
+  {
+    "brand": "Rocky Patel",
+    "line": "Special Reserve Sun Grown Maduro",
+    "found": false,
+    "officialName": null,
+    "wrapperLeaf": null,
+    "wrapperCategory": null,
+    "wrapperOrigin": null,
+    "binder": null,
+    "filler": null,
+    "country": null,
+    "factory": null,
+    "strength": null,
+    "body": null,
+    "sizes": [],
+    "flavors": [],
+    "about": "",
+    "released": null,
+    "production": null,
+    "sources": [],
+    "notes": "JR page returned no content. Possibly catalog Sun Grown Maduro under retailer wording; no page fetched shows it.",
+    "verified": false,
+    "verifyNotes": ""
+  }
+]
